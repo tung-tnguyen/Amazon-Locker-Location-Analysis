@@ -1,0 +1,27 @@
+{
+  "snapshot_date": "2026-12-02",
+  "origin": "/Users/tungnguyen/Documents/Game recommender via learned embeddings",
+  "note": "Local transfer date, not source collection time. Source observation times are unavailable.",
+  "files": [
+    {
+      "path": "data/raw/steam_app_ids.csv",
+      "bytes": 13408,
+      "sha256": "d79cfd6eb31a8fffdd31608b74d8936ed93e0bc53a3b7d0cc7df0c6b03de7d51"
+    },
+    {
+      "path": "data/raw/steam_metadata.csv",
+      "bytes": 149459,
+      "sha256": "9a28f3eae6c117bdc6d99e89050ef50fff77f630c1bc022d1a69f74a6babf0bd"
+    },
+    {
+      "path": "data/raw/steam_reviews.csv",
+      "bytes": 17101425,
+      "sha256": "a2b69bc39ab6de1677a2fc07d3ea556df5687085556435236b8066bc355fd01c"
+    },
+    {
+      "path": "data/raw/steamspy_metadata.jsonl",
+      "bytes": 138657,
+      "sha256": "e7499210e1b8c2cd3d7ae8143216f4b785d6ea4329b00569ee9e754f9a4a4e36"
+    }
+  ]
+}
