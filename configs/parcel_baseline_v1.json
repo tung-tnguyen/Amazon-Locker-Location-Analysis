@@ -1,0 +1,16 @@
+{
+  "analysis_version": "walking-baseline-v1",
+  "primary_access_scenario": "all_collected",
+  "primary_walking_speed_m_min": 80,
+  "primary_walking_minutes": 10,
+  "primary_max_connector_m": 75,
+  "walking_speeds_m_min": [60, 80, 100],
+  "connector_limits_m": [25, 75, 150],
+  "access_scenarios": ["all_collected", "source_flag_false_only"],
+  "household_allocation": "Within each wholly in-city 2024 block group, allocate its 2020-2024 ACS household estimate across 2020 block interior points in proportion to 2020 housing units. Uniform occupancy within each block group is an assumption, not observed household locations.",
+  "border_policy": "Exclude four border-crossing block groups from the primary denominator; do not allocate their entire household totals to Detroit.",
+  "access_policy": "No locker has independently verified public access. all_collected is a conditional scenario assuming listed lockers can be used. source_flag_false_only is a sensitivity subset, not a verified-public network or confidence bound. Opening hours are not enforced in this baseline.",
+  "routing_policy": "Use explicitly mapped paths and permitted road centerlines. Exclude motorway/trunk, non-operational ways, explicit foot prohibitions, private access unless foot permitted, foot=use_sidepath, and sidewalk=no/separate on road centerlines. Omit pedestrian one-way ways, locked gates, and conditional access where foot permission is not unconditional. Model straight connectors to nearest eligible segment; connector safety, crossings, building entrances, and gate opening are not independently validated.",
+  "unknown_policy": "Points exceeding the connector limit or on components with no included locker remain unresolved, not proven unserved.",
+  "financial_policy": "No utilization, parcel demand, revenue, profit, or installation recommendation inferred."
+}

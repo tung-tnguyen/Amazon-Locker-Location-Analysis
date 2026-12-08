@@ -1,0 +1,21 @@
+{
+  "analysis_version": "host-shortlist-v1",
+  "site_count": 5,
+  "shops": ["convenience", "supermarket", "variety_store", "grocery"],
+  "amenities": ["fuel"],
+  "scope": "Commercial host proxies inside Detroit's official city boundary; frozen public map records, not confirmed operating/available businesses",
+  "minimum_distance_from_listed_locker_m": 100,
+  "same_address_merge_distance_m": 60,
+  "same_name_merge_distance_m": 20,
+  "coincident_merge_distance_m": 1,
+  "network_connector_limit_m": 75,
+  "walking_minutes": 10,
+  "walking_speeds_m_min": [60, 80, 100],
+  "access_scenarios": ["all_collected", "source_flag_false_only"],
+  "primary_speed_m_min": 80,
+  "primary_access": "all_collected",
+  "selection_method": "Greedy maximum incremental household coverage: select the site with the largest remaining gain at each of five steps. Equal installation count, not equal actual costs; no global optimum claim.",
+  "gain_definition": "Previously covered household weights are excluded; baseline-unresolved weights are excluded from the primary objective and shown separately. Household allocation and street model remain as in the accepted baseline.",
+  "deduplication": "Merge coincident records, identical normalized full street addresses within 60 m, or identical normalized names within 20 m. Keep all source IDs and merge reasons. Physical identity and separate tenants remain unverified.",
+  "uncertainty": "No host approval, space, operational status, physical access, contract eligibility, capacity, site costs, parcel volumes or revenue verified. Existing source flags and reported opening hours do not establish public availability; hours are not enforced."
+}

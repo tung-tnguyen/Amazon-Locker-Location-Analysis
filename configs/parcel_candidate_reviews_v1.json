@@ -1,0 +1,36 @@
+{
+  "checked_on": "2026-12-06",
+  "scope": "Public listing corroboration only. Coordinates and numerical scores retain the frozen map data. No physical inspection, owner approval, availability, cost, or revenue verification.",
+  "sites": {
+    "way/397500874": {
+      "address_for_review": "8005 / 8009 East Jefferson Avenue",
+      "sources": ["https://www.sunoco.com/locations/city/detroit-mi", "https://detroitmi.gov/sites/detroitmi.localhost/files/2024-02/FEB.%2012%2C%202024.pdf"],
+      "finding": "Sunoco's directory lists 8005 E Jefferson. The frozen map says 8009. A February 2024 city board record identifies 8005 aka 8009; preserve the discrepancy for parcel/entrance review.",
+      "confidence_scope": "Brand/address corroborated; exact locker pad and current host participation unknown"
+    },
+    "node/11771154019": {
+      "address_for_review": "4125 Second Avenue",
+      "sources": ["https://www.seasonsmarketdetroit.com/"],
+      "finding": "The business's website corroborates the address and lists daily 8 am to 8 pm. The map hours omit Tuesday. Neither schedule has been enforced in the coverage model.",
+      "confidence_scope": "Business listing corroborated; host space and participation unknown"
+    },
+    "way/442375980": {
+      "address_for_review": "7934 West Vernor Highway",
+      "sources": ["https://swdetroitbid.com/business-directory-2/wpbdp_category/grocery-store-es/"],
+      "finding": "A district business directory lists La Mexicana Supermercado at 7934 W Vernor, supplying an address absent from the map record. Listing update date is unclear; current operation is not independently established.",
+      "confidence_scope": "Directory address corroboration; current business and entrance require review"
+    },
+    "node/9135726086": {
+      "address_for_review": "3714 Trumbull Street",
+      "sources": ["https://pub-detroitmi.escribemeetings.com/filestream.ashx?DocumentId=77341", "https://www.loc8nearme.com/michigan/detroit/trumbull-and-selden-market/2436064/"],
+      "finding": "An older historic inventory reproduced in city records and a third-party listing corroborate the name/address. The historic record does not establish present operation; direct owner confirmation is absent.",
+      "confidence_scope": "Address corroboration only; present operation and eligibility unverified"
+    },
+    "node/8786627125": {
+      "address_for_review": "15510 Fenkell Street",
+      "sources": ["https://www.exxonmobilfuels.com/en/find-gas-station/fenkell-gas-mart-detroit-mi-200312090"],
+      "finding": "The brand's station page lists Mobil / Fenkell Gas Mart at the same address, with daily 5 am to midnight hours, consistent with the map schedule.",
+      "confidence_scope": "Brand/address listing corroborated; host space and participation unknown"
+    }
+  }
+}

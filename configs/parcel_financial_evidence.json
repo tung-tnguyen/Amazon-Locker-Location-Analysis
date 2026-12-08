@@ -1,0 +1,50 @@
+{
+  "purpose": "Financial evidence watchlist for parcel locker placement research",
+  "review_date_local": "2026-12-05",
+  "currency_conversion_or_inflation_adjustment_applied": false,
+  "detroit_site_revenue_or_parcel_volume_obtained": false,
+  "financial_forecast_produced": false,
+  "sources": [
+    {
+      "source": "USPS Office of Inspector General, RISC-WP-20-008",
+      "url": "https://www.uspsoig.gov/sites/default/files/reports/2023-01/RISC-WP-20-008.pdf",
+      "publication_year": 2020,
+      "pdf_page": 17,
+      "context": "Illustrative indoor apartment-building delivery scenario, not an automated public Amazon station",
+      "hardware_usd": 1025,
+      "installation_usd": 150,
+      "compartments": 10,
+      "use": "Identify relevant cost categories and historical delivery-efficiency rationale",
+      "restriction": "Do not apply these historical figures as a Detroit automated-station quote or infer actual savings; the report's simplified example omits other costs."
+    },
+    {
+      "source": "Pitney Bowes, Smart (Electronic) Parcel lockers: How much will it cost your organization?",
+      "url": "https://www.pitneybowes.com/us/blog/parcel-locker-price-how-much-will-it-cost-your-organization.html",
+      "publication_date": "2021-07-16",
+      "hardware_low_usd": 6000,
+      "hardware_high_usd": 21000,
+      "context": "Vendor's broad electronic locker hardware guidance; customization, installation, and service contracts additional",
+      "use": "Historical equipment-cost context only",
+      "restriction": "Not a current quotation, not a fixed capacity, and not an Amazon installation cost."
+    },
+    {
+      "source": "InPost UK, Locker host FAQs",
+      "url": "https://inpost.co.uk/resources/locker-host-faqs",
+      "payment_amount": null,
+      "context": "UK operator says it pays host rent depending on installation size and location count; public page does not state an amount",
+      "use": "Include host rent as a possible operating cost when a contract supplies the actual terms",
+      "restriction": "Do not transfer InPost UK terms or claimed retail benefits to Amazon Detroit."
+    }
+  ],
+  "future_scenario_inputs_required": [
+    "Installed cost and equipment capacity for a comparable public automated locker",
+    "Site rent, power, software, maintenance, servicing and useful life",
+    "Incremental parcels per day, with diversion from existing lockers accounted for",
+    "Contribution per incremental parcel, or independently supported delivery cost avoided"
+  ],
+  "candidate_financial_metrics": [
+    "Annualized incremental cost per additionally covered household, conditional on valid cost and coverage estimates",
+    "Break-even incremental parcels per day, conditional on valid contribution and cost inputs",
+    "Payback only where supported incremental cash flows are positive"
+  ]
+}
