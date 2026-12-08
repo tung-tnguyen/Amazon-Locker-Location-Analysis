@@ -1,0 +1,115 @@
+{
+  "analysis_run_id": "a6deb2e35f6d708983702c2060f8cc51bfc804c5d537e653b3bfdd1a8f174cfc",
+  "inputs": {
+    "dataset_id": "4ffb1eb081298c6c60520a76e7a52c7f9a54aeba99f4a8e9596ad4260b238a9a",
+    "locker_snapshot_id": "eaf54f83b69733be0358ece4305c50ee4616127aa177b8ec8429efcaaf49d9ad",
+    "city_geoid": "2622000"
+  },
+  "report_builder_sha256": "dc34b6afe1c4d673b384c10c47b73a050f8cf1895b4db9ff2236c3759fed8e2f",
+  "walking_route_example": {
+    "block_geoid": "261635370002002",
+    "locker_id": "70506841",
+    "locker_name": "Amazon Locker - Surname",
+    "distance_m": 651.7160363727719,
+    "walking_minutes": 8.146450454659648,
+    "walking_speed_m_min": 80,
+    "street_distance_m": 601.8413975995928,
+    "household_connection_m": 32.83738899232328,
+    "locker_connection_m": 17.037249780855745,
+    "straight_line_distance_m": 422.80951400307504,
+    "max_connection_m": 75,
+    "covered": true,
+    "network_nodes": 396335,
+    "network_edges": 507366,
+    "network_node_path": [
+      313046,
+      42889,
+      11025,
+      42888,
+      198065,
+      66290,
+      66291
+    ],
+    "street_path_lonlat": [
+      [
+        -83.18245439273835,
+        42.40835921206822
+      ],
+      [
+        -83.1824173,
+        42.4075164
+      ],
+      [
+        -83.1825147,
+        42.4075135
+      ],
+      [
+        -83.1825101,
+        42.4074439
+      ],
+      [
+        -83.1824271,
+        42.4056366
+      ],
+      [
+        -83.181409,
+        42.40566
+      ],
+      [
+        -83.180357,
+        42.405691
+      ],
+      [
+        -83.1797939,
+        42.4057077
+      ],
+      [
+        -83.17977507643235,
+        42.40504180384451
+      ]
+    ],
+    "household_lonlat": [
+      -83.1820554,
+      42.4083688
+    ],
+    "locker_lonlat": [
+      -83.179568,
+      42.405045
+    ],
+    "selection_note": "Illustrative covered route chosen for legibility; not a typical-route or demand estimate."
+  },
+  "figures_sha256": {
+    "02_expansion_map.png": "084bc68e18c603f4f11f804fc0d036821708fb60addb264c5c6b44aef4228919",
+    "03_portfolio_value.png": "3cbae8a0ee0c8aa8bbd32825857ffca56685e9e51b4a16ee87e662124611c3b1",
+    "04_sensitivity.png": "1a10e319840ecd455accabed9e483f2f4cb5892f176e69ac1a493b1190b74c08",
+    "05_household_method.png": "4fbe094ad8d0149a69a47631c7dde011ee6fa0563afe4343e3fdb38ed4209903",
+    "06_candidate_screening.png": "885e5beecdc9fd99b179028807d14146426a11c0b2a7fb352af60502003b6932",
+    "07_pipeline.png": "4689ab4bd40ae6c89181f77bccbe52d08988aae987b51f809fe1cd7155c1b518",
+    "08_source_schema.png": "8bf26205470bdbef7efe9cd4b5dfcdb61c1bdc8e9257ac5de0d481440c96092c",
+    "09_analysis_schema.png": "4358a31c32bb35742cbac3d293acee1c44708f1f38f6cf1da86625e52a3472be",
+    "10_walking_route.png": "14c163a81c9af6b4d06b1c1857646bc7b5574198ef88fa98dbf25108eb97812e"
+  },
+  "modeled_households": 256848.0,
+  "baseline_covered_households": 26329.592844426832,
+  "additional_households": 12354.792060431126,
+  "baseline_coverage_pct": 10.251040632758219,
+  "combined_coverage_pct": 15.061197636289931,
+  "percentage_point_gain": 4.81015700353171,
+  "unresolved_households": 5939.44399719644,
+  "naive_unique_gain_households": 9186.891370110003,
+  "overlap_aware_improvement_pct": 34.482836061695934,
+  "fixed_portfolio_speed_gain_min": 7987.572688099452,
+  "fixed_portfolio_speed_gain_max": 15981.102184176852,
+  "origin_sensitivity_min_pct": 9.899976781609446,
+  "origin_sensitivity_max_pct": 11.363331875668006,
+  "source_files_sha256": {
+    "data/processed/analysis/baseline/baseline.json": "8719722e664ad7166f78f3fc4a4ec9a2f623628e22cbb86d9603e28091b9e12f",
+    "data/processed/analysis/baseline/block_coverage.json": "2410383fa1197520614d8fd0df521dd78c759984d14c6b5896cdc5ed1762131d",
+    "data/processed/analysis/candidates/shortlist.json": "6242ce2b0f4afbeab889f58fa56f79f7e47c1f2c30e8599b59f43ae35d3e638c",
+    "data/processed/analysis/publication.json": "013e457dc47134c191760d131773a27d1243ac4bcf8bb89b31fd4ba5ea368227",
+    "reports/validation/workflow.json": "809b5813448d7fedf10a7229d5d3a9dc2df7d2e0bd26fd9c9431489be3da2b1b",
+    "reports/origin_sensitivity/sensitivity.json": "362c9c8f323cb296d7d011139eb9f9fbd3dc35947829b269420adb6232883ec3",
+    "locker_location/analysis/baseline.py": "032dd02e5eb94791d4d07a61fec07a4de5b083ced40858a82c4c0980f47a7e7c",
+    "locker_location/visualization/walking_route.py": "f1632f422063e64ed13b13b910fbefd384044174f7f0df6104682fdaef428b5d"
+  }
+}

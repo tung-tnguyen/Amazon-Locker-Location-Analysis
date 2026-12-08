@@ -1,0 +1,225 @@
+{
+  "status": "passed",
+  "finished_at_utc": "2026-12-08T07:51:11.415176+00:00",
+  "model_code_sha256": {
+    "pipelines/dbt/dbt_project.yml": "56d2b82005196d101c6f58ba9e5733dfafbdee4e124b0a42b268535fe3ff7542",
+    "pipelines/dbt/macros/input_id.sql": "6542048dba84c1e72d9198b98382f11f12936e488bf1089cfba3a02eb1c782d6",
+    "pipelines/dbt/models/intermediate/int_block_membership.sql": "e5dafca1b73ebb876fede21e5fb4f9ff090d656886fcc6d9a2d0ca24967db64e",
+    "pipelines/dbt/models/intermediate/int_blockgroup_households.sql": "3242f480d4d8710b6b81e9fc1bb66aa9e6a6c960e53c84bfa3c09c0ef42f5bb9",
+    "pipelines/dbt/models/marts/mart_city_lockers.sql": "e6f99261ac73ae604c418d98fe634d05e169b6b2a0629d1ca1b215b46070a1e0",
+    "pipelines/dbt/models/marts/mart_household_origins.sql": "bb11be4a9ebd9d86b70e40636eba01ef3fc5faaa1c81c647e83908511ea41b19",
+    "pipelines/dbt/models/marts/mart_study_summary.sql": "e257a64b50eee5b910251dc9cfb499eebbcddbbd2aa938600e31d95ebd2496d0",
+    "pipelines/dbt/models/schema.yml": "f5f447e13d8ad22a6943f223b5c2f2306e614250dba238fa74ee09058cd62590",
+    "pipelines/dbt/models/sources.yml": "4f46919092ea6bdd9be026526667fe53c76e5534384372f5c4a73badbefff01d",
+    "pipelines/dbt/models/staging/stg_areas.sql": "a83527d4066e99f6543e6d819efa20fd2ad8cbe2059c139ec3b5c66ee8df3f92",
+    "pipelines/dbt/models/staging/stg_blocks.sql": "14ec03f68ffd08b28abf00d8c27eacfbd2d07f451e9dc795ff1fe03a538f18e3",
+    "pipelines/dbt/models/staging/stg_demographics.sql": "8a66b04d5d0bab442c172cce0ea85bfcc883cd51c03ab56137f3f004b1494e2a",
+    "pipelines/dbt/models/staging/stg_lockers.sql": "b44fc2de69d3964a76b88a68e4dcf97ef32c7713d728168e13597b37fbf6a552",
+    "pipelines/dbt/models/staging/stg_map_features.sql": "5bcb1d9a056537a6d0a06e2cd3280e14444247bed59c13ad87a7ab9ee496e489",
+    "pipelines/dbt/profiles.yml": "6614624a33a213881683f823e128bcbfc6db00bc8b69dd72d2ce4c46122a1721",
+    "pipelines/dbt/tests/allocation_invariants.sql": "69e14493a9a5e678ea098e89f90d85740d6517eb8299b3b86bf7478d37394f02",
+    "pipelines/dbt/tests/household_conservation.sql": "04edd1e3ed99fb5d8ccadeaf7f282930f0768a9ae8fae237d8fba37ac8cbbba0",
+    "pipelines/dbt/tests/pinned_inputs_published.sql": "81b45b3ce97883dd62235d23ae215e1975354df76966eefbc95412381cc5e547",
+    "pipelines/dbt/tests/staging_reconciliation.sql": "bc9b51f75a1123fc4d797b9dc1f3c8ec62b34b60b427397fdf6f0e290afe3ee0"
+  },
+  "inputs": {
+    "dataset_id": "4ffb1eb081298c6c60520a76e7a52c7f9a54aeba99f4a8e9596ad4260b238a9a",
+    "locker_snapshot_id": "eaf54f83b69733be0358ece4305c50ee4616127aa177b8ec8429efcaaf49d9ad",
+    "city_geoid": "2622000"
+  },
+  "dbt_version": "1.11.17",
+  "results": [
+    {
+      "node": "model.locker_location.stg_areas",
+      "status": "success"
+    },
+    {
+      "node": "model.locker_location.stg_blocks",
+      "status": "success"
+    },
+    {
+      "node": "model.locker_location.stg_demographics",
+      "status": "success"
+    },
+    {
+      "node": "model.locker_location.stg_lockers",
+      "status": "success"
+    },
+    {
+      "node": "test.locker_location.pinned_inputs_published",
+      "status": "pass"
+    },
+    {
+      "node": "model.locker_location.stg_map_features",
+      "status": "success"
+    },
+    {
+      "node": "test.locker_location.not_null_stg_blocks_geoid.b8b6504db7",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_stg_blocks_housing_units.8a7141780f",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.unique_stg_blocks_geoid.8862a52875",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_stg_blocks_interior_point.93a48a9c74",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.accepted_values_stg_lockers_public_access_status__unverified.4f3c8cbeda",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_stg_lockers_locker_id.f0d03fadb5",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_stg_lockers_public_access_status.6ef2910ad3",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.unique_stg_lockers_locker_id.429d6b5199",
+      "status": "pass"
+    },
+    {
+      "node": "model.locker_location.int_block_membership",
+      "status": "success"
+    },
+    {
+      "node": "test.locker_location.not_null_int_block_membership_block_geoid.9346353939",
+      "status": "pass"
+    },
+    {
+      "node": "model.locker_location.mart_city_lockers",
+      "status": "success"
+    },
+    {
+      "node": "test.locker_location.unique_int_block_membership_block_geoid.765b8900f7",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_mart_city_lockers_city_geoid.ac51c5e4bc",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_mart_city_lockers_dataset_id.0d9c5e7f42",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_int_block_membership_block_group_geoid.f5a0fd0e43",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_mart_city_lockers_locker_id.e87d3e866a",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_mart_city_lockers_locker_snapshot_id.8c70d1b419",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.unique_mart_city_lockers_locker_id.861c2121c5",
+      "status": "pass"
+    },
+    {
+      "node": "model.locker_location.int_blockgroup_households",
+      "status": "success"
+    },
+    {
+      "node": "test.locker_location.not_null_int_blockgroup_households_block_group_geoid.bc31b6023d",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_int_blockgroup_households_block_housing_units.a726abc5a2",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_int_blockgroup_households_households.8f17f6ac02",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_int_blockgroup_households_release_id.a9c5429c7b",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_int_blockgroup_households_wholly_in_city.e1a3046743",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.relationships_int_block_membership_block_group_geoid__block_group_geoid__ref_int_blockgroup_households_.52bc36da13",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.unique_int_blockgroup_households_block_group_geoid.b4a9c015ea",
+      "status": "pass"
+    },
+    {
+      "node": "model.locker_location.mart_household_origins",
+      "status": "success"
+    },
+    {
+      "node": "test.locker_location.accepted_values_mart_household_origins_allocation_status__allocated__excluded_border__no_housing_weights.fa1feb26d5",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.allocation_invariants",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_mart_household_origins_block_geoid.e4a629bd41",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_mart_household_origins_modeled_households.facffd5616",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.household_conservation",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.staging_reconciliation",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.unique_mart_household_origins_block_geoid.b1072f4abc",
+      "status": "pass"
+    },
+    {
+      "node": "model.locker_location.mart_study_summary",
+      "status": "success"
+    },
+    {
+      "node": "test.locker_location.not_null_mart_study_summary_dataset_id.dddc413f70",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.not_null_mart_study_summary_modeled_households.46282cbf56",
+      "status": "pass"
+    },
+    {
+      "node": "test.locker_location.unique_mart_study_summary_dataset_id.79f4273940",
+      "status": "pass"
+    }
+  ],
+  "summary": {
+    "dataset_id": "4ffb1eb081298c6c60520a76e7a52c7f9a54aeba99f4a8e9596ad4260b238a9a",
+    "locker_snapshot_id": "eaf54f83b69733be0358ece4305c50ee4616127aa177b8ec8429efcaaf49d9ad",
+    "city_geoid": "2622000",
+    "regional_lockers": 91,
+    "city_lockers": 28,
+    "block_groups": 625,
+    "eligible_block_groups": 621,
+    "excluded_border_groups": 4,
+    "census_blocks": 14357,
+    "demographic_estimates": 17558,
+    "map_features": 153449,
+    "modeled_households": 256848.0,
+    "households_without_housing_weights": 0.0,
+    "unmatched_blocks": 0
+  }
+}

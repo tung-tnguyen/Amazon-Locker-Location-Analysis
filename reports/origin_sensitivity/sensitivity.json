@@ -1,0 +1,441 @@
+{
+  "status": "completed origin-location sensitivity; conditional access model",
+  "block_sizes": {
+    "city_blocks": 14357,
+    "blocks_containing_2020_housing_units": 11282,
+    "short_dimension_m_housing_blocks": {
+      "p10": 81.07014669609845,
+      "p25": 87.85760174839221,
+      "median": 96.6734920540037,
+      "p75": 103.7889819563361,
+      "p90": 124.15523726144018,
+      "p95": 156.82632515767446,
+      "p99": 328.0049158317329,
+      "max": 1125.2071198708913
+    },
+    "long_dimension_m_housing_blocks": {
+      "p10": 151.9017142636505,
+      "p25": 198.30979855721546,
+      "median": 221.85189864510977,
+      "p75": 272.3058294263785,
+      "p90": 347.7486785032501,
+      "p95": 408.6183762915566,
+      "p99": 726.1582699348685,
+      "max": 3518.8131994291343
+    },
+    "polygon_area_m2_housing_blocks": {
+      "p10": 11956.155380181082,
+      "p25": 17329.949490829233,
+      "median": 20639.994960846845,
+      "p75": 26266.39385475357,
+      "p90": 33831.634950000815,
+      "p95": 44158.39282338156,
+      "p99": 129584.41899516965,
+      "max": 1445955.1336533078
+    },
+    "housing_units_per_housing_block": {
+      "p10": 5.0,
+      "p25": 12.0,
+      "median": 22.0,
+      "p75": 31.0,
+      "p90": 46.0,
+      "p95": 60.0,
+      "p99": 172.1900000000005,
+      "max": 1836.0
+    },
+    "housing_blocks_longer_than_400m_pct": 6.3818471902145015,
+    "housing_blocks_longer_than_1000m_pct": 0.3013650062045737,
+    "modeled_households_in_blocks_longer_than_400m_pct": 15.18192633955368,
+    "dimension_method": "Minimum rotated bounding rectangle; area is full polygon, including any water; local planar meters"
+  },
+  "modeled_households": 256848.0,
+  "seed": 20261206,
+  "random_replicates": 20,
+  "scenarios": [
+    {
+      "origin": "census_interior",
+      "covered_households_estimate": 26329.59284442683,
+      "covered_pct": 10.251040632758217,
+      "unresolved_households": 5939.44399719644,
+      "unresolved_pct": 2.3124353692442376,
+      "beyond_threshold_households": 224578.96315837675,
+      "household_weight_changing_coverage_vs_baseline": 0.0
+    },
+    {
+      "origin": "geometric_centroid",
+      "covered_households_estimate": 26374.220472054458,
+      "covered_pct": 10.268415744741816,
+      "unresolved_households": 6183.397008233532,
+      "unresolved_pct": 2.4074148945031815,
+      "beyond_threshold_households": 224290.38251971203,
+      "household_weight_changing_coverage_vs_baseline": 44.627627627627625
+    },
+    {
+      "origin": "north_80pct",
+      "covered_households_estimate": 27655.769644754353,
+      "covered_pct": 10.767368110615754,
+      "unresolved_households": 2715.940628410197,
+      "unresolved_pct": 1.0574116319419256,
+      "beyond_threshold_households": 226476.28972683544,
+      "household_weight_changing_coverage_vs_baseline": 10797.028997535235
+    },
+    {
+      "origin": "east_80pct",
+      "covered_households_estimate": 28326.486134890358,
+      "covered_pct": 11.028501734446193,
+      "unresolved_households": 4630.662852731078,
+      "unresolved_pct": 1.8028806347454829,
+      "beyond_threshold_households": 223890.85101237855,
+      "household_weight_changing_coverage_vs_baseline": 7103.743140636627
+    },
+    {
+      "origin": "south_80pct",
+      "covered_households_estimate": 28998.856095363073,
+      "covered_pct": 11.290279112690413,
+      "unresolved_households": 4768.140094176746,
+      "unresolved_pct": 1.8564053814616996,
+      "beyond_threshold_households": 223081.00381046018,
+      "household_weight_changing_coverage_vs_baseline": 7593.730146217416
+    },
+    {
+      "origin": "west_80pct",
+      "covered_households_estimate": 27844.87791079966,
+      "covered_pct": 10.840994639163887,
+      "unresolved_households": 3457.586456225458,
+      "unresolved_pct": 1.3461605526324745,
+      "beyond_threshold_households": 225545.53563297488,
+      "household_weight_changing_coverage_vs_baseline": 8105.143450993259
+    },
+    {
+      "origin": "random_01",
+      "covered_households_estimate": 27729.16361247342,
+      "covered_pct": 10.795942975017685,
+      "unresolved_households": 5502.130437178323,
+      "unresolved_pct": 2.142173751471035,
+      "beyond_threshold_households": 223616.7059503483,
+      "household_weight_changing_coverage_vs_baseline": 7210.6624517693745
+    },
+    {
+      "origin": "random_02",
+      "covered_households_estimate": 27042.856739364157,
+      "covered_pct": 10.528739464338502,
+      "unresolved_households": 3134.2857727557216,
+      "unresolved_pct": 1.2202881754016857,
+      "beyond_threshold_households": 226670.8574878801,
+      "household_weight_changing_coverage_vs_baseline": 9155.252379749363
+    },
+    {
+      "origin": "random_03",
+      "covered_households_estimate": 27545.04379877755,
+      "covered_pct": 10.724258627194898,
+      "unresolved_households": 3881.4324835465604,
+      "unresolved_pct": 1.5111787841628357,
+      "beyond_threshold_households": 225421.52371767588,
+      "household_weight_changing_coverage_vs_baseline": 7470.949801251958
+    },
+    {
+      "origin": "random_04",
+      "covered_households_estimate": 25905.66579091142,
+      "covered_pct": 10.085990854868022,
+      "unresolved_households": 2744.442965200248,
+      "unresolved_pct": 1.0685085985486547,
+      "beyond_threshold_households": 228197.89124388833,
+      "household_weight_changing_coverage_vs_baseline": 9581.316284970611
+    },
+    {
+      "origin": "random_05",
+      "covered_households_estimate": 28638.251867765925,
+      "covered_pct": 11.149883147918583,
+      "unresolved_households": 4463.070014849251,
+      "unresolved_pct": 1.7376308224511192,
+      "beyond_threshold_households": 223746.67811738484,
+      "household_weight_changing_coverage_vs_baseline": 8083.03346202307
+    },
+    {
+      "origin": "random_06",
+      "covered_households_estimate": 28832.230062954914,
+      "covered_pct": 11.225405711921026,
+      "unresolved_households": 3009.6609039820905,
+      "unresolved_pct": 1.171767311398995,
+      "beyond_threshold_households": 225006.109033063,
+      "household_weight_changing_coverage_vs_baseline": 7944.766715389424
+    },
+    {
+      "origin": "random_07",
+      "covered_households_estimate": 28132.626836923442,
+      "covered_pct": 10.953025461332555,
+      "unresolved_households": 2642.6435377170396,
+      "unresolved_pct": 1.0288744851885316,
+      "beyond_threshold_households": 226072.72962535953,
+      "household_weight_changing_coverage_vs_baseline": 6023.974386502361
+    },
+    {
+      "origin": "random_08",
+      "covered_households_estimate": 29186.49065601576,
+      "covered_pct": 11.363331875668006,
+      "unresolved_households": 4120.210166011497,
+      "unresolved_pct": 1.6041433711812032,
+      "beyond_threshold_households": 223541.29917797275,
+      "household_weight_changing_coverage_vs_baseline": 7811.899171389734
+    },
+    {
+      "origin": "random_09",
+      "covered_households_estimate": 28572.513654766797,
+      "covered_pct": 11.124288939281907,
+      "unresolved_households": 3682.887325303509,
+      "unresolved_pct": 1.4338781401075769,
+      "beyond_threshold_households": 224592.59901992968,
+      "household_weight_changing_coverage_vs_baseline": 6775.209869575634
+    },
+    {
+      "origin": "random_10",
+      "covered_households_estimate": 25427.89236402823,
+      "covered_pct": 9.899976781609446,
+      "unresolved_households": 3618.9673944057517,
+      "unresolved_pct": 1.4089918529269263,
+      "beyond_threshold_households": 227801.140241566,
+      "household_weight_changing_coverage_vs_baseline": 9713.801643910729
+    },
+    {
+      "origin": "random_11",
+      "covered_households_estimate": 26692.83009049815,
+      "covered_pct": 10.392461724637977,
+      "unresolved_households": 5219.779065943524,
+      "unresolved_pct": 2.0322443880986123,
+      "beyond_threshold_households": 224935.39084355833,
+      "household_weight_changing_coverage_vs_baseline": 6376.4285379178245
+    },
+    {
+      "origin": "random_12",
+      "covered_households_estimate": 28757.58807192748,
+      "covered_pct": 11.196344947956566,
+      "unresolved_households": 2420.0439507422175,
+      "unresolved_pct": 0.9422086022636802,
+      "beyond_threshold_households": 225670.3679773303,
+      "household_weight_changing_coverage_vs_baseline": 5837.075415953643
+    },
+    {
+      "origin": "random_13",
+      "covered_households_estimate": 28639.657564641017,
+      "covered_pct": 11.150430435370732,
+      "unresolved_households": 3540.8279504228426,
+      "unresolved_pct": 1.3785694069733236,
+      "beyond_threshold_households": 224667.51448493614,
+      "household_weight_changing_coverage_vs_baseline": 6227.26213264826
+    },
+    {
+      "origin": "random_14",
+      "covered_households_estimate": 26809.76388984418,
+      "covered_pct": 10.437988183612168,
+      "unresolved_households": 2892.720609980251,
+      "unresolved_pct": 1.1262383238258624,
+      "beyond_threshold_households": 227145.51550017556,
+      "household_weight_changing_coverage_vs_baseline": 9183.979825636205
+    },
+    {
+      "origin": "random_15",
+      "covered_households_estimate": 28273.837957717966,
+      "covered_pct": 11.00800393918503,
+      "unresolved_households": 5234.7753920495525,
+      "unresolved_pct": 2.0380829876228557,
+      "beyond_threshold_households": 223339.38665023248,
+      "household_weight_changing_coverage_vs_baseline": 5897.916646357655
+    },
+    {
+      "origin": "random_16",
+      "covered_households_estimate": 26904.881925144276,
+      "covered_pct": 10.475020994963666,
+      "unresolved_households": 3377.381780955541,
+      "unresolved_pct": 1.3149340391809714,
+      "beyond_threshold_households": 226565.73629390018,
+      "household_weight_changing_coverage_vs_baseline": 8608.728556271371
+    },
+    {
+      "origin": "random_17",
+      "covered_households_estimate": 27890.761818526888,
+      "covered_pct": 10.858858865370525,
+      "unresolved_households": 6468.841167364753,
+      "unresolved_pct": 2.518548389461765,
+      "beyond_threshold_households": 222488.39701410837,
+      "household_weight_changing_coverage_vs_baseline": 7968.866692516026
+    },
+    {
+      "origin": "random_18",
+      "covered_households_estimate": 26159.23341458886,
+      "covered_pct": 10.18471368848068,
+      "unresolved_households": 6191.885354682401,
+      "unresolved_pct": 2.4107197076412517,
+      "beyond_threshold_households": 224496.88123072873,
+      "household_weight_changing_coverage_vs_baseline": 8689.838670063718
+    },
+    {
+      "origin": "random_19",
+      "covered_households_estimate": 27532.34199933084,
+      "covered_pct": 10.719313367957252,
+      "unresolved_households": 4537.953333032669,
+      "unresolved_pct": 1.7667855436027027,
+      "beyond_threshold_households": 224777.70466763648,
+      "household_weight_changing_coverage_vs_baseline": 8890.421894000632
+    },
+    {
+      "origin": "random_20",
+      "covered_households_estimate": 27128.403588416288,
+      "covered_pct": 10.562045874764953,
+      "unresolved_households": 3152.062475703533,
+      "unresolved_pct": 1.2272092738520577,
+      "beyond_threshold_households": 226567.53393588017,
+      "household_weight_changing_coverage_vs_baseline": 10366.337296772115
+    }
+  ],
+  "random_coverage_pct": {
+    "min": 9.899976781609446,
+    "median": 10.76010080110629,
+    "max": 11.363331875668006
+  },
+  "all_tested_coverage_pct": {
+    "min": 9.899976781609446,
+    "max": 11.363331875668006
+  },
+  "neighborhood_stability": {
+    "block_groups_with_households": 594,
+    "baseline_groups_below_10pct": 488,
+    "groups_below_10pct_in_all_tested_origins": 461,
+    "groups_zero_coverage_in_all_tested_origins": 435,
+    "groups_coverage_range_over_5pp": 146,
+    "groups_coverage_range_over_10pp": 123,
+    "min_low_coverage_group_set_jaccard": 0.9554655870445344,
+    "household_weight_in_blocks_that_change_covered_status_any_test": 24250.7750588919,
+    "household_weight_changing_covered_status_any_test_pct": 9.441683431014413
+  },
+  "most_origin_sensitive_groups": [
+    {
+      "geoid": "261635169002",
+      "households": 624.0,
+      "baseline_coverage_pct": 100.0,
+      "tested_min_coverage_pct": 0.0,
+      "tested_max_coverage_pct": 100.0,
+      "range_percentage_points": 100.0,
+      "always_zero_modeled_coverage": false,
+      "always_below_10pct": false
+    },
+    {
+      "geoid": "261635170001",
+      "households": 1596.0,
+      "baseline_coverage_pct": 100.0,
+      "tested_min_coverage_pct": 0.05443658138268916,
+      "tested_max_coverage_pct": 100.0,
+      "range_percentage_points": 99.94556341861731,
+      "always_zero_modeled_coverage": false,
+      "always_below_10pct": false
+    },
+    {
+      "geoid": "261635166001",
+      "households": 431.0,
+      "baseline_coverage_pct": 100.0,
+      "tested_min_coverage_pct": 0.4008016032064128,
+      "tested_max_coverage_pct": 100.0,
+      "range_percentage_points": 99.59919839679358,
+      "always_zero_modeled_coverage": false,
+      "always_below_10pct": false
+    },
+    {
+      "geoid": "261635171001",
+      "households": 1005.0,
+      "baseline_coverage_pct": 0.2597402597402597,
+      "tested_min_coverage_pct": 0.2597402597402597,
+      "tested_max_coverage_pct": 94.54545454545453,
+      "range_percentage_points": 94.28571428571428,
+      "always_zero_modeled_coverage": false,
+      "always_below_10pct": false
+    },
+    {
+      "geoid": "261635051001",
+      "households": 941.0000000000002,
+      "baseline_coverage_pct": 35.703918722786646,
+      "tested_min_coverage_pct": 1.8867924528301885,
+      "tested_max_coverage_pct": 94.92017416545715,
+      "range_percentage_points": 93.03338171262696,
+      "always_zero_modeled_coverage": false,
+      "always_below_10pct": false
+    },
+    {
+      "geoid": "261635170002",
+      "households": 605.0000000000001,
+      "baseline_coverage_pct": 89.20741989881954,
+      "tested_min_coverage_pct": 0.0,
+      "tested_max_coverage_pct": 89.20741989881954,
+      "range_percentage_points": 89.20741989881954,
+      "always_zero_modeled_coverage": false,
+      "always_below_10pct": false
+    },
+    {
+      "geoid": "261635233003",
+      "households": 244.99999999999997,
+      "baseline_coverage_pct": 81.21212121212122,
+      "tested_min_coverage_pct": 18.181818181818187,
+      "tested_max_coverage_pct": 100.0,
+      "range_percentage_points": 81.81818181818181,
+      "always_zero_modeled_coverage": false,
+      "always_below_10pct": false
+    },
+    {
+      "geoid": "261635075002",
+      "households": 469.0,
+      "baseline_coverage_pct": 70.43189368770764,
+      "tested_min_coverage_pct": 31.395348837209298,
+      "tested_max_coverage_pct": 89.53488372093022,
+      "range_percentage_points": 58.13953488372093,
+      "always_zero_modeled_coverage": false,
+      "always_below_10pct": false
+    },
+    {
+      "geoid": "261635410001",
+      "households": 549.0,
+      "baseline_coverage_pct": 77.05977382875605,
+      "tested_min_coverage_pct": 31.66397415185783,
+      "tested_max_coverage_pct": 89.33764135702745,
+      "range_percentage_points": 57.67366720516962,
+      "always_zero_modeled_coverage": false,
+      "always_below_10pct": false
+    },
+    {
+      "geoid": "261635404002",
+      "households": 554.0,
+      "baseline_coverage_pct": 24.61059190031152,
+      "tested_min_coverage_pct": 15.887850467289722,
+      "tested_max_coverage_pct": 71.65109034267913,
+      "range_percentage_points": 55.7632398753894,
+      "always_zero_modeled_coverage": false,
+      "always_below_10pct": false
+    }
+  ],
+  "method": {
+    "fixed_assumptions": {
+      "speed_m_min": 80,
+      "minutes": 10,
+      "max_connector_m": 75,
+      "access": "All collected lockers assumed available; hours not enforced"
+    },
+    "origin_cases": "Official Census interior point, geometric centroid (interior fallback), 80% toward the first N/E/S/W boundary, and 20 seeded uniform-in-area point sets",
+    "point_domains": "Intersection of each 2020 block and its assigned 2024 study block group; household weights held fixed"
+  },
+  "limitations": [
+    "Alternative points are stress tests, not measured homes or entrances",
+    "Random area sampling can place points in yards or non-residential parts of a housing-bearing block",
+    "Tested minima/maxima are neither rigorous bounds nor statistical confidence intervals",
+    "Household allocation, occupancy changes since 2020, access, hours and route safety remain unvalidated",
+    "This tests stability of area screening, not site rankings or investment returns"
+  ],
+  "checks": [
+    "All city block geometries matched source IDs",
+    "Official points inside their block polygons",
+    "All shifted/random points stay in their block and study group",
+    "Household weights conserved in every case",
+    "Original-point case reproduces published baseline"
+  ],
+  "inputs_sha256": {
+    "locker_location/analysis/origin_sensitivity.py": "bc9ecc3614037ff6a507828d6d13cb6d10da6f1a596102140266f8bb44b7dfa4",
+    "data/raw/census/wayne_blocks_geometry.geojson": "34db9b8a246208fc53e5f480b4f5d6149da7dcd846ea7accc5dc1ada8bae7b01",
+    "data/processed/analysis/baseline/baseline.json": "8719722e664ad7166f78f3fc4a4ec9a2f623628e22cbb86d9603e28091b9e12f"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "postgis_version": "POSTGIS=\"3.4.6 82fd454\" [EXTENSION] PGSQL=\"160\" GEOS=\"3.12.3-CAPI-1.18.3\" PROJ=\"9.2.1 NETWORK_ENABLED=OFF URL_ENDPOINT=https://cdn.proj.org USER_WRITABLE_DIRECTORY=/Users/tungnguyen/Library/Application Support/proj DATABASE_PATH=/Users/tungnguyen/Documents/amazon-locker-location/.tools/Postgres.app/Contents/Versions/16/share/proj/proj.db\" LIBXML=\"2.11.9\" LIBJSON=\"0.17\" LIBPROTOBUF=\"1.4.1\" WAGYU=\"0.5.0 (Internal)\"",
+  "real_dataset_load": {
+    "run_id": "27c5cdbe-75be-4fbd-9057-41f757ccb0ea",
+    "status": "succeeded",
+    "dataset_id": "4ffb1eb081298c6c60520a76e7a52c7f9a54aeba99f4a8e9596ad4260b238a9a",
+    "preserved_package": "/tmp/parcel-spatial-lwr9iwgn/archive/4ffb1eb081298c6c60520a76e7a52c7f9a54aeba99f4a8e9596ad4260b238a9a",
+    "counts": {
+      "entities": {
+        "areas": 14983,
+        "blocks": 14357,
+        "variables": 58,
+        "estimates": 17558,
+        "map_features": 153449
+      },
+      "source_record_counts": {
+        "city": 1,
+        "block_group": 625,
+        "block_shape": 14357,
+        "block": 14357,
+        "variable": 58,
+        "estimate": 17558,
+        "street": 137558,
+        "host": 3035,
+        "barrier": 12856
+      }
+    }
+  },
+  "checks": [
+    "Fresh/repeat schema install",
+    "Version-1 installer remains compatible",
+    "Real package count reconciliation",
+    "Identical rerun skip",
+    "28 lockers spatially joined to Detroit",
+    "14,357 block-to-neighborhood spatial joins",
+    "2020 population control",
+    "Restricted application role",
+    "Snapshot concurrency lock",
+    "Rollback after inserts",
+    "Failed snapshot retry",
+    "Constraint-error rollback",
+    "Invalid geometry rejection",
+    "Missing geometry rejection",
+    "Missing street topology rejection",
+    "Archive tamper detection"
+  ]
+}

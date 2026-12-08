@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "real_snapshot": {
+    "run_id": "2f513f1a-8631-47be-953f-973eda140003",
+    "status": "succeeded",
+    "snapshot_id": "eaf54f83b69733be0358ece4305c50ee4616127aa177b8ec8429efcaaf49d9ad",
+    "raw_snapshot_path": "/tmp/parcel-loader-nxc2calj/archive/eaf54f83b69733be0358ece4305c50ee4616127aa177b8ec8429efcaaf49d9ad",
+    "counts": {
+      "records_processed": 791,
+      "nonlocker_records_excluded": 128,
+      "locker_source_records": 663,
+      "duplicate_locker_records_collapsed": 572,
+      "locker_observations": 91,
+      "source_files": 41
+    }
+  },
+  "checks": [
+    "Fresh/repeat install",
+    "Real 41-file load",
+    "Repeat load no duplicates",
+    "Lock contention",
+    "Restricted curated permissions",
+    "Invalid coordinate rejection",
+    "Conflicting duplicate rejection",
+    "Query-context duplicate collapse",
+    "Rollback after inserts",
+    "Database-error rollback and run recovery",
+    "Retry failed snapshot",
+    "New snapshot history",
+    "Archive tamper detection"
+  ]
+}

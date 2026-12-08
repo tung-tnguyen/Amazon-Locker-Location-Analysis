@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "analysis_run_id": "a6deb2e35f6d708983702c2060f8cc51bfc804c5d537e653b3bfdd1a8f174cfc",
+  "airflow_run_id": "manual__2026-12-08T07:50:49.832677+00:00",
+  "airflow_tasks": {
+    "baseline": "success",
+    "dbt": "success",
+    "export": "success",
+    "ingest": "success",
+    "publish": "success",
+    "shortlist": "success"
+  },
+  "published_counts": {
+    "block_coverage": 14357,
+    "candidate_portfolio": 5
+  },
+  "metrics": {
+    "baseline_covered_households": 26329.592844426832,
+    "additional_households": 12354.792060431126,
+    "combined_coverage_pct": 15.061197636289931
+  },
+  "reference_comparison": "passed: household coverage, block outcomes, portfolio gain, and ordered sites match"
+}

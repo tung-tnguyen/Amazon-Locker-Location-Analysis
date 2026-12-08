@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "block_weights_compared": 14357,
+  "maximum_absolute_household_difference": 3.552713678800501e-15,
+  "checks": [
+    "All 14,357 block household weights match the frozen Python analysis",
+    "Source inventories, city spatial join, and study denominator reconcile",
+    "Transformation role reads inputs but cannot modify them or create source objects",
+    "Conservation test detects an inflated household weight; fixture rolled back",
+    "Allocation test detects a negative household weight; fixture rolled back",
+    "Ingestion role remains separate from transformation ownership"
+  ]
+}

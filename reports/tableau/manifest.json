@@ -1,0 +1,32 @@
+{
+  "status": "validated data export",
+  "analysis_run_id": "a6deb2e35f6d708983702c2060f8cc51bfc804c5d537e653b3bfdd1a8f174cfc",
+  "inputs": {
+    "dataset_id": "4ffb1eb081298c6c60520a76e7a52c7f9a54aeba99f4a8e9596ad4260b238a9a",
+    "locker_snapshot_id": "eaf54f83b69733be0358ece4305c50ee4616127aa177b8ec8429efcaaf49d9ad",
+    "city_geoid": "2622000"
+  },
+  "data_rows": 45,
+  "map_areas": 625,
+  "selected_sites": 5,
+  "csv_views": {
+    "Comparison": 2,
+    "Existing lockers": 28,
+    "Headlines": 4,
+    "Sites": 5,
+    "Walking speed": 6
+  },
+  "extra_households": 12354.792060431126,
+  "combined_coverage_pct": 15.061197636289931,
+  "source_sha256": {
+    "data/processed/analysis/publication.json": "013e457dc47134c191760d131773a27d1243ac4bcf8bb89b31fd4ba5ea368227",
+    "data/processed/analysis/baseline/block_coverage.json": "2410383fa1197520614d8fd0df521dd78c759984d14c6b5896cdc5ed1762131d",
+    "data/processed/analysis/baseline/neighborhood_coverage.json": "4aced876d7d5364430d4becae97bf065da909f822a84cdb9be5e4f4dd8fc6c7c",
+    "data/processed/analysis/candidates/shortlist.json": "6242ce2b0f4afbeab889f58fa56f79f7e47c1f2c30e8599b59f43ae35d3e638c",
+    "data/processed/analysis/candidates/primary_portfolio_coverage.npz": "826808b1504cee2d23d000119ba1063011335028d95c7adfbb862cfc5e6b86ed"
+  },
+  "output_sha256": {
+    "dashboard_data.csv": "4cac39cf3a7b2a675cb470c2bee6cab6bcc91657ab43e9dae624b0554307e46d",
+    "coverage_areas.geojson": "964b7bf77c1cc23f39fba2ec81a0e5276775a6f9df2d1fa1c7777a38ee8e1943"
+  }
+}

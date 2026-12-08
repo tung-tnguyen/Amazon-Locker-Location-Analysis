@@ -1,0 +1,5942 @@
+[
+  {
+    "geoid": "261635452001",
+    "households": 213.99999999999997,
+    "baseline_coverage_pct": 16.50485436893204,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 24.59546925566343,
+    "range_percentage_points": 24.59546925566343,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635457001",
+    "households": 513.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635441002",
+    "households": 631.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635441001",
+    "households": 413.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635424002",
+    "households": 521.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635425001",
+    "households": 453.99999999999994,
+    "baseline_coverage_pct": 45.25386313465785,
+    "tested_min_coverage_pct": 31.34657836644592,
+    "tested_max_coverage_pct": 65.78366445916117,
+    "range_percentage_points": 34.43708609271525,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635425002",
+    "households": 548.0,
+    "baseline_coverage_pct": 2.2452504317789295,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 8.290155440414507,
+    "range_percentage_points": 8.290155440414507,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635426001",
+    "households": 557.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635439001",
+    "households": 435.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635455001",
+    "households": 255.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635460002",
+    "households": 456.99999999999994,
+    "baseline_coverage_pct": 27.417027417027416,
+    "tested_min_coverage_pct": 25.396825396825395,
+    "tested_max_coverage_pct": 45.310245310245314,
+    "range_percentage_points": 19.91341991341992,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635373001",
+    "households": 179.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635451001",
+    "households": 134.00000000000003,
+    "baseline_coverage_pct": 16.304347826086957,
+    "tested_min_coverage_pct": 8.333333333333332,
+    "tested_max_coverage_pct": 22.101449275362317,
+    "range_percentage_points": 13.768115942028984,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635459002",
+    "households": 600.0,
+    "baseline_coverage_pct": 12.700369913686805,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 25.893958076448826,
+    "range_percentage_points": 25.893958076448826,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635458003",
+    "households": 292.0,
+    "baseline_coverage_pct": 88.27751196172248,
+    "tested_min_coverage_pct": 88.27751196172248,
+    "tested_max_coverage_pct": 100.0,
+    "range_percentage_points": 11.722488038277518,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635452002",
+    "households": 340.0,
+    "baseline_coverage_pct": 10.682492581602373,
+    "tested_min_coverage_pct": 9.495548961424332,
+    "tested_max_coverage_pct": 16.32047477744807,
+    "range_percentage_points": 6.824925816023738,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635455002",
+    "households": 466.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635456001",
+    "households": 659.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635458001",
+    "households": 792.0,
+    "baseline_coverage_pct": 12.132352941176473,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 25.612745098039216,
+    "range_percentage_points": 25.612745098039216,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635373003",
+    "households": 510.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635457002",
+    "households": 520.0000000000001,
+    "baseline_coverage_pct": 51.703406813627254,
+    "tested_min_coverage_pct": 49.49899799599197,
+    "tested_max_coverage_pct": 68.937875751503,
+    "range_percentage_points": 19.43887775551103,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635378002",
+    "households": 175.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635463011",
+    "households": 626.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.8333333333333335,
+    "range_percentage_points": 0.8333333333333335,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635470003",
+    "households": 396.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635472004",
+    "households": 858.0,
+    "baseline_coverage_pct": 9.902067464635474,
+    "tested_min_coverage_pct": 9.793253536452667,
+    "tested_max_coverage_pct": 52.77475516866159,
+    "range_percentage_points": 42.981501632208925,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635456002",
+    "households": 504.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635455003",
+    "households": 745.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635458002",
+    "households": 524.0,
+    "baseline_coverage_pct": 81.44000000000001,
+    "tested_min_coverage_pct": 71.2,
+    "tested_max_coverage_pct": 100.0,
+    "range_percentage_points": 28.799999999999997,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635448001",
+    "households": 220.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635462011",
+    "households": 964.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635462012",
+    "households": 382.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 2.9411764705882346,
+    "range_percentage_points": 2.9411764705882346,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635433004",
+    "households": 301.99999999999994,
+    "baseline_coverage_pct": 60.57441253263709,
+    "tested_min_coverage_pct": 50.3916449086162,
+    "tested_max_coverage_pct": 84.3342036553525,
+    "range_percentage_points": 33.942558746736296,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635471004",
+    "households": 247.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 6.730769230769231,
+    "range_percentage_points": 6.730769230769231,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635470001",
+    "households": 473.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635470002",
+    "households": 417.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635437001",
+    "households": 110.99999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635433002",
+    "households": 202.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 16.242038216560513,
+    "range_percentage_points": 16.242038216560513,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635433001",
+    "households": 281.0,
+    "baseline_coverage_pct": 27.360774818401936,
+    "tested_min_coverage_pct": 17.675544794188863,
+    "tested_max_coverage_pct": 50.36319612590799,
+    "range_percentage_points": 32.687651331719124,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635471003",
+    "households": 1130.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 4.301075268817204,
+    "range_percentage_points": 4.301075268817204,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635471002",
+    "households": 442.0,
+    "baseline_coverage_pct": 100.0,
+    "tested_min_coverage_pct": 83.98357289527722,
+    "tested_max_coverage_pct": 100.0,
+    "range_percentage_points": 16.01642710472278,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635466001",
+    "households": 306.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635433003",
+    "households": 340.99999999999994,
+    "baseline_coverage_pct": 70.19867549668875,
+    "tested_min_coverage_pct": 61.258278145695364,
+    "tested_max_coverage_pct": 89.73509933774837,
+    "range_percentage_points": 28.476821192053002,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635472002",
+    "households": 166.00000000000003,
+    "baseline_coverage_pct": 55.185185185185176,
+    "tested_min_coverage_pct": 55.185185185185176,
+    "tested_max_coverage_pct": 68.88888888888887,
+    "range_percentage_points": 13.703703703703695,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635452003",
+    "households": 125.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635452004",
+    "households": 172.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635472001",
+    "households": 298.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 11.944444444444443,
+    "range_percentage_points": 11.944444444444443,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635472003",
+    "households": 218.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635456003",
+    "households": 342.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635459001",
+    "households": 573.0,
+    "baseline_coverage_pct": 61.01694915254237,
+    "tested_min_coverage_pct": 50.6053268765133,
+    "tested_max_coverage_pct": 100.0,
+    "range_percentage_points": 49.3946731234867,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635461002",
+    "households": 909.0000000000002,
+    "baseline_coverage_pct": 7.292954264524101,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 21.631644004944373,
+    "range_percentage_points": 21.631644004944373,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635451002",
+    "households": 205.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635460001",
+    "households": 736.0000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635461001",
+    "households": 559.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635466002",
+    "households": 459.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635467001",
+    "households": 641.9999999999998,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635467002",
+    "households": 441.0,
+    "baseline_coverage_pct": 36.31484794275492,
+    "tested_min_coverage_pct": 29.159212880143116,
+    "tested_max_coverage_pct": 45.08050089445439,
+    "range_percentage_points": 15.921288014311273,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635353003",
+    "households": 310.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635426002",
+    "households": 665.0000000000002,
+    "baseline_coverage_pct": 36.4705882352941,
+    "tested_min_coverage_pct": 25.44117647058823,
+    "tested_max_coverage_pct": 45.88235294117645,
+    "range_percentage_points": 20.44117647058822,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635437002",
+    "households": 485.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635358004",
+    "households": 234.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635358003",
+    "households": 432.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635424001",
+    "households": 361.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635415002",
+    "households": 852.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635392002",
+    "households": 273.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635403002",
+    "households": 411.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 3.7401574803149606,
+    "range_percentage_points": 3.7401574803149606,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635404002",
+    "households": 554.0,
+    "baseline_coverage_pct": 24.61059190031152,
+    "tested_min_coverage_pct": 15.887850467289722,
+    "tested_max_coverage_pct": 71.65109034267913,
+    "range_percentage_points": 55.7632398753894,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635402002",
+    "households": 247.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635430002",
+    "households": 382.00000000000006,
+    "baseline_coverage_pct": 53.75722543352601,
+    "tested_min_coverage_pct": 48.26589595375723,
+    "tested_max_coverage_pct": 62.42774566473988,
+    "range_percentage_points": 14.16184971098265,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635442001",
+    "households": 276.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635443001",
+    "households": 483.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635417001",
+    "households": 680.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635417002",
+    "households": 482.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635418001",
+    "households": 461.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635421002",
+    "households": 724.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635423002",
+    "households": 869.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635429001",
+    "households": 269.0,
+    "baseline_coverage_pct": 61.31386861313869,
+    "tested_min_coverage_pct": 61.31386861313869,
+    "tested_max_coverage_pct": 93.06569343065694,
+    "range_percentage_points": 31.751824817518248,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635429003",
+    "households": 505.00000000000006,
+    "baseline_coverage_pct": 55.79710144927535,
+    "tested_min_coverage_pct": 30.615942028985504,
+    "tested_max_coverage_pct": 67.57246376811594,
+    "range_percentage_points": 36.95652173913044,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635432002",
+    "households": 304.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635432001",
+    "households": 524.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635432003",
+    "households": 373.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635434001",
+    "households": 339.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635434002",
+    "households": 496.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635434003",
+    "households": 472.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635397001",
+    "households": 1030.0,
+    "baseline_coverage_pct": 57.6470588235294,
+    "tested_min_coverage_pct": 56.862745098039206,
+    "tested_max_coverage_pct": 79.2156862745098,
+    "range_percentage_points": 22.3529411764706,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635411001",
+    "households": 448.0,
+    "baseline_coverage_pct": 6.239737274220033,
+    "tested_min_coverage_pct": 4.926108374384237,
+    "tested_max_coverage_pct": 23.316912972085387,
+    "range_percentage_points": 18.39080459770115,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635422001",
+    "households": 931.9999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635423001",
+    "households": 299.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 2.1798365122615806,
+    "range_percentage_points": 2.1798365122615806,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635401002",
+    "households": 391.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635402001",
+    "households": 340.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 5.299539170506912,
+    "range_percentage_points": 5.299539170506912,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635402003",
+    "households": 592.9999999999999,
+    "baseline_coverage_pct": 59.23076923076925,
+    "tested_min_coverage_pct": 51.538461538461554,
+    "tested_max_coverage_pct": 75.69230769230772,
+    "range_percentage_points": 24.153846153846168,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635443002",
+    "households": 670.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635422002",
+    "households": 661.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 13.99229781771502,
+    "range_percentage_points": 13.99229781771502,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635376001",
+    "households": 343.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635377003",
+    "households": 479.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635375001",
+    "households": 338.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635375003",
+    "households": 494.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635401001",
+    "households": 556.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 7.317073170731709,
+    "range_percentage_points": 7.317073170731709,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635408002",
+    "households": 499.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635430001",
+    "households": 264.0,
+    "baseline_coverage_pct": 28.925619834710748,
+    "tested_min_coverage_pct": 19.28374655647383,
+    "tested_max_coverage_pct": 49.58677685950413,
+    "range_percentage_points": 30.303030303030297,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635396002",
+    "households": 679.0,
+    "baseline_coverage_pct": 40.79670329670329,
+    "tested_min_coverage_pct": 30.63186813186813,
+    "tested_max_coverage_pct": 54.12087912087912,
+    "range_percentage_points": 23.489010989010985,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635409002",
+    "households": 581.0000000000001,
+    "baseline_coverage_pct": 24.958949096880122,
+    "tested_min_coverage_pct": 24.958949096880122,
+    "tested_max_coverage_pct": 47.12643678160917,
+    "range_percentage_points": 22.16748768472905,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635404001",
+    "households": 592.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635395003",
+    "households": 402.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635418002",
+    "households": 618.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635410003",
+    "households": 830.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635405002",
+    "households": 245.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635405003",
+    "households": 497.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 10.46770601336303,
+    "range_percentage_points": 10.46770601336303,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635406001",
+    "households": 336.0,
+    "baseline_coverage_pct": 15.833333333333334,
+    "tested_min_coverage_pct": 8.166666666666666,
+    "tested_max_coverage_pct": 31.33333333333334,
+    "range_percentage_points": 23.16666666666667,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635407001",
+    "households": 274.99999999999994,
+    "baseline_coverage_pct": 44.623655913978496,
+    "tested_min_coverage_pct": 40.322580645161295,
+    "tested_max_coverage_pct": 51.34408602150538,
+    "range_percentage_points": 11.021505376344088,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635407002",
+    "households": 511.00000000000006,
+    "baseline_coverage_pct": 9.512761020881669,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 31.554524361948953,
+    "range_percentage_points": 31.554524361948953,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635421001",
+    "households": 996.9999999999999,
+    "baseline_coverage_pct": 3.4994697773064694,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 6.0445387062566285,
+    "range_percentage_points": 6.0445387062566285,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635409001",
+    "households": 405.0,
+    "baseline_coverage_pct": 49.5575221238938,
+    "tested_min_coverage_pct": 32.30088495575222,
+    "tested_max_coverage_pct": 56.19469026548673,
+    "range_percentage_points": 23.89380530973451,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635412001",
+    "households": 525.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635442002",
+    "households": 430.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635448002",
+    "households": 418.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635401003",
+    "households": 511.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635409003",
+    "households": 417.00000000000006,
+    "baseline_coverage_pct": 75.39682539682539,
+    "tested_min_coverage_pct": 68.78306878306879,
+    "tested_max_coverage_pct": 92.85714285714286,
+    "range_percentage_points": 24.074074074074076,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635410001",
+    "households": 549.0,
+    "baseline_coverage_pct": 77.05977382875605,
+    "tested_min_coverage_pct": 31.66397415185783,
+    "tested_max_coverage_pct": 89.33764135702745,
+    "range_percentage_points": 57.67366720516962,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635412002",
+    "households": 336.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635413001",
+    "households": 490.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635413002",
+    "households": 639.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635414001",
+    "households": 255.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635414002",
+    "households": 486.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635414003",
+    "households": 193.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635415001",
+    "households": 687.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635403003",
+    "households": 544.9999999999999,
+    "baseline_coverage_pct": 33.448873483535536,
+    "tested_min_coverage_pct": 24.26343154246101,
+    "tested_max_coverage_pct": 45.40727902946276,
+    "range_percentage_points": 21.143847487001747,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635376003",
+    "households": 557.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635408001",
+    "households": 406.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635410002",
+    "households": 269.0,
+    "baseline_coverage_pct": 34.18013856812934,
+    "tested_min_coverage_pct": 29.56120092378753,
+    "tested_max_coverage_pct": 57.967667436489606,
+    "range_percentage_points": 28.406466512702075,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635417003",
+    "households": 218.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635405001",
+    "households": 444.99999999999994,
+    "baseline_coverage_pct": 0.1805054151624549,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 41.15523465703972,
+    "range_percentage_points": 41.15523465703972,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635431001",
+    "households": 417.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 4.5787545787545785,
+    "range_percentage_points": 4.5787545787545785,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635411002",
+    "households": 464.0000000000001,
+    "baseline_coverage_pct": 34.340222575516684,
+    "tested_min_coverage_pct": 29.570747217806037,
+    "tested_max_coverage_pct": 51.66931637519871,
+    "range_percentage_points": 22.098569157392674,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635406002",
+    "households": 687.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635407003",
+    "households": 414.00000000000017,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635435001",
+    "households": 433.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635431002",
+    "households": 568.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635429002",
+    "households": 616.0000000000001,
+    "baseline_coverage_pct": 11.38059701492537,
+    "tested_min_coverage_pct": 5.783582089552238,
+    "tested_max_coverage_pct": 39.738805970149244,
+    "range_percentage_points": 33.955223880597,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635403001",
+    "households": 490.0000000000001,
+    "baseline_coverage_pct": 7.2657743785850855,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 12.237093690248564,
+    "range_percentage_points": 12.237093690248564,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635238001",
+    "households": 337.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635243003",
+    "households": 513.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635245002",
+    "households": 15.999999999999996,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635246001",
+    "households": 590.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635242003",
+    "households": 539.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635240011",
+    "households": 364.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635243001",
+    "households": 287.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635247003",
+    "households": 390.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635247002",
+    "households": 644.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635242001",
+    "households": 346.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635242002",
+    "households": 610.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635238002",
+    "households": 453.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635247001",
+    "households": 516.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635248002",
+    "households": 397.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635248001",
+    "households": 713.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635238004",
+    "households": 319.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635332002",
+    "households": 184.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635279003",
+    "households": 156.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635279002",
+    "households": 242.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635257004",
+    "households": 371.99999999999994,
+    "baseline_coverage_pct": 77.1362586605081,
+    "tested_min_coverage_pct": 64.43418013856814,
+    "tested_max_coverage_pct": 88.68360277136259,
+    "range_percentage_points": 24.24942263279445,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635279001",
+    "households": 167.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635257003",
+    "households": 818.9999999999999,
+    "baseline_coverage_pct": 25.30755711775045,
+    "tested_min_coverage_pct": 16.34446397188049,
+    "tested_max_coverage_pct": 50.087873462214425,
+    "range_percentage_points": 33.74340949033393,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635312002",
+    "households": 611.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635326002",
+    "households": 618.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635223002",
+    "households": 144.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635356001",
+    "households": 169.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635189001",
+    "households": 850.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635215001",
+    "households": 255.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635231001",
+    "households": 547.0,
+    "baseline_coverage_pct": 2.956521739130435,
+    "tested_min_coverage_pct": 2.956521739130435,
+    "tested_max_coverage_pct": 24.695652173913047,
+    "range_percentage_points": 21.739130434782613,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635234001",
+    "households": 603.0000000000001,
+    "baseline_coverage_pct": 8.433734939759034,
+    "tested_min_coverage_pct": 1.9277108433734935,
+    "tested_max_coverage_pct": 34.93975903614457,
+    "range_percentage_points": 33.012048192771076,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635263003",
+    "households": 354.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635356004",
+    "households": 507.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635357001",
+    "households": 495.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635365001",
+    "households": 436.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635304001",
+    "households": 206.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635265002",
+    "households": 210.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635338001",
+    "households": 233.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635334003",
+    "households": 155.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635234002",
+    "households": 269.0,
+    "baseline_coverage_pct": 24.88372093023256,
+    "tested_min_coverage_pct": 24.88372093023256,
+    "tested_max_coverage_pct": 57.2093023255814,
+    "range_percentage_points": 32.325581395348834,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635314001",
+    "households": 237.0,
+    "baseline_coverage_pct": 78.01724137931033,
+    "tested_min_coverage_pct": 57.97413793103449,
+    "tested_max_coverage_pct": 91.37931034482759,
+    "range_percentage_points": 33.405172413793096,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635356003",
+    "households": 745.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635112001",
+    "households": 675.0,
+    "baseline_coverage_pct": 9.645390070921986,
+    "tested_min_coverage_pct": 4.397163120567376,
+    "tested_max_coverage_pct": 22.411347517730498,
+    "range_percentage_points": 18.01418439716312,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635336001",
+    "households": 196.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635316001",
+    "households": 269.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635232002",
+    "households": 428.0,
+    "baseline_coverage_pct": 25.829383886255926,
+    "tested_min_coverage_pct": 10.663507109004739,
+    "tested_max_coverage_pct": 51.8957345971564,
+    "range_percentage_points": 41.23222748815166,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635224001",
+    "households": 488.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635173002",
+    "households": 831.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635202002",
+    "households": 334.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635218001",
+    "households": 1070.9999999999998,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635258002",
+    "households": 373.0,
+    "baseline_coverage_pct": 94.03409090909089,
+    "tested_min_coverage_pct": 83.52272727272727,
+    "tested_max_coverage_pct": 99.43181818181817,
+    "range_percentage_points": 15.909090909090907,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635208001",
+    "households": 889.9999999999999,
+    "baseline_coverage_pct": 12.696941612604265,
+    "tested_min_coverage_pct": 7.599629286376276,
+    "tested_max_coverage_pct": 12.882298424467102,
+    "range_percentage_points": 5.282669138090826,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635211001",
+    "households": 490.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635214001",
+    "households": 447.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635260001",
+    "households": 489.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635260002",
+    "households": 394.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635114001",
+    "households": 476.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635223001",
+    "households": 526.0000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635233003",
+    "households": 244.99999999999997,
+    "baseline_coverage_pct": 81.21212121212122,
+    "tested_min_coverage_pct": 18.181818181818187,
+    "tested_max_coverage_pct": 100.0,
+    "range_percentage_points": 81.81818181818181,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635202001",
+    "households": 517.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635203002",
+    "households": 421.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635225002",
+    "households": 337.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635207002",
+    "households": 1300.0,
+    "baseline_coverage_pct": 89.92,
+    "tested_min_coverage_pct": 61.76,
+    "tested_max_coverage_pct": 99.92,
+    "range_percentage_points": 38.160000000000004,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635353001",
+    "households": 593.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635365002",
+    "households": 492.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635366002",
+    "households": 778.9999999999998,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635372001",
+    "households": 216.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 7.142857142857144,
+    "range_percentage_points": 7.142857142857144,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635366001",
+    "households": 268.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635339002",
+    "households": 671.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635327001",
+    "households": 195.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635330001",
+    "households": 223.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635262001",
+    "households": 328.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635173001",
+    "households": 428.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635175001",
+    "households": 823.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635175002",
+    "households": 997.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635180001",
+    "households": 344.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635330002",
+    "households": 321.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635331001",
+    "households": 228.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635331002",
+    "households": 339.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635316002",
+    "households": 378.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635317001",
+    "households": 267.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635332001",
+    "households": 283.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635264002",
+    "households": 167.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635333002",
+    "households": 168.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635342002",
+    "households": 401.99999999999983,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635339003",
+    "households": 603.0,
+    "baseline_coverage_pct": 22.741764080765147,
+    "tested_min_coverage_pct": 22.741764080765147,
+    "tested_max_coverage_pct": 33.156216790648244,
+    "range_percentage_points": 10.414452709883097,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635259002",
+    "households": 198.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 36.72727272727272,
+    "range_percentage_points": 36.72727272727272,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635373002",
+    "households": 82.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635378001",
+    "households": 415.0,
+    "baseline_coverage_pct": 11.971830985915494,
+    "tested_min_coverage_pct": 2.8169014084507045,
+    "tested_max_coverage_pct": 43.42723004694836,
+    "range_percentage_points": 40.610328638497656,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635348003",
+    "households": 276.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635358002",
+    "households": 256.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635347001",
+    "households": 212.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635348002",
+    "households": 462.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635261001",
+    "households": 292.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635342003",
+    "households": 116.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635341001",
+    "households": 307.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635315012",
+    "households": 625.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 10.38961038961039,
+    "range_percentage_points": 10.38961038961039,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635315011",
+    "households": 87.0,
+    "baseline_coverage_pct": 38.94736842105264,
+    "tested_min_coverage_pct": 9.473684210526315,
+    "tested_max_coverage_pct": 41.89473684210526,
+    "range_percentage_points": 32.421052631578945,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635254001",
+    "households": 360.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635119002",
+    "households": 265.0,
+    "baseline_coverage_pct": 83.05084745762713,
+    "tested_min_coverage_pct": 71.045197740113,
+    "tested_max_coverage_pct": 87.71186440677965,
+    "range_percentage_points": 16.666666666666657,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635119001",
+    "households": 541.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635233001",
+    "households": 441.0,
+    "baseline_coverage_pct": 100.0,
+    "tested_min_coverage_pct": 100.0,
+    "tested_max_coverage_pct": 100.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635232001",
+    "households": 234.0,
+    "baseline_coverage_pct": 27.95389048991354,
+    "tested_min_coverage_pct": 14.985590778097983,
+    "tested_max_coverage_pct": 48.99135446685879,
+    "range_percentage_points": 34.00576368876081,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635304002",
+    "households": 273.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635238003",
+    "households": 242.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635114002",
+    "households": 338.0000000000001,
+    "baseline_coverage_pct": 7.679999999999998,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 37.11999999999998,
+    "range_percentage_points": 37.11999999999998,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635180002",
+    "households": 1051.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635264001",
+    "households": 304.0,
+    "baseline_coverage_pct": 6.85483870967742,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 8.064516129032258,
+    "range_percentage_points": 8.064516129032258,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635204001",
+    "households": 492.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261639853001",
+    "households": 237.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635350003",
+    "households": 394.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635191002",
+    "households": 111.99999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635058002",
+    "households": 405.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635203003",
+    "households": 521.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635203001",
+    "households": 298.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635204002",
+    "households": 322.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635214002",
+    "households": 437.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635207003",
+    "households": 183.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635341002",
+    "households": 456.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635342001",
+    "households": 412.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635339001",
+    "households": 435.0,
+    "baseline_coverage_pct": 78.77906976744185,
+    "tested_min_coverage_pct": 39.97093023255814,
+    "tested_max_coverage_pct": 82.84883720930233,
+    "range_percentage_points": 42.87790697674419,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635334002",
+    "households": 436.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635336002",
+    "households": 339.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635215002",
+    "households": 301.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635305002",
+    "households": 450.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 3.5326086956521734,
+    "range_percentage_points": 3.5326086956521734,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635308001",
+    "households": 282.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635308002",
+    "households": 314.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635311001",
+    "households": 581.0,
+    "baseline_coverage_pct": 37.467700258397926,
+    "tested_min_coverage_pct": 16.27906976744186,
+    "tested_max_coverage_pct": 45.34883720930233,
+    "range_percentage_points": 29.06976744186047,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635312001",
+    "households": 256.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635313001",
+    "households": 519.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635314002",
+    "households": 340.0,
+    "baseline_coverage_pct": 89.92974238875878,
+    "tested_min_coverage_pct": 80.56206088992974,
+    "tested_max_coverage_pct": 100.0,
+    "range_percentage_points": 19.43793911007026,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635265001",
+    "households": 333.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635261002",
+    "households": 378.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635262003",
+    "households": 195.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635263002",
+    "households": 254.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635263001",
+    "households": 442.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 1.7595307917888563,
+    "range_percentage_points": 1.7595307917888563,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635233002",
+    "households": 217.0,
+    "baseline_coverage_pct": 100.0,
+    "tested_min_coverage_pct": 90.98591549295776,
+    "tested_max_coverage_pct": 100.0,
+    "range_percentage_points": 9.014084507042242,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635228002",
+    "households": 303.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635321002",
+    "households": 558.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635220002",
+    "households": 324.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635204003",
+    "households": 164.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635172001",
+    "households": 260.0,
+    "baseline_coverage_pct": 76.27118644067795,
+    "tested_min_coverage_pct": 74.57627118644066,
+    "tested_max_coverage_pct": 98.64406779661017,
+    "range_percentage_points": 24.06779661016951,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635190002",
+    "households": 191.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635225001",
+    "households": 586.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635207004",
+    "households": 345.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.15128593040847202,
+    "range_percentage_points": 0.15128593040847202,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635318001",
+    "households": 258.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635279004",
+    "households": 223.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635333001",
+    "households": 246.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635262002",
+    "households": 238.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635305001",
+    "households": 367.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635254002",
+    "households": 341.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 9.660574412532636,
+    "range_percentage_points": 9.660574412532636,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635257001",
+    "households": 339.99999999999994,
+    "baseline_coverage_pct": 49.58333333333335,
+    "tested_min_coverage_pct": 45.00000000000001,
+    "tested_max_coverage_pct": 70.83333333333336,
+    "range_percentage_points": 25.83333333333335,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635309003",
+    "households": 151.0,
+    "baseline_coverage_pct": 23.73271889400922,
+    "tested_min_coverage_pct": 21.658986175115206,
+    "tested_max_coverage_pct": 29.493087557603687,
+    "range_percentage_points": 7.83410138248848,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635353002",
+    "households": 411.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635347002",
+    "households": 476.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635347003",
+    "households": 532.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635350001",
+    "households": 214.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635351001",
+    "households": 198.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635351002",
+    "households": 434.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635352001",
+    "households": 259.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635352002",
+    "households": 571.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635334001",
+    "households": 198.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635170002",
+    "households": 605.0000000000001,
+    "baseline_coverage_pct": 89.20741989881954,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 89.20741989881954,
+    "range_percentage_points": 89.20741989881954,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635219001",
+    "households": 508.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635207001",
+    "households": 903.0,
+    "baseline_coverage_pct": 100.0,
+    "tested_min_coverage_pct": 88.36251287332647,
+    "tested_max_coverage_pct": 100.0,
+    "range_percentage_points": 11.637487126673534,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635309002",
+    "households": 140.00000000000003,
+    "baseline_coverage_pct": 93.89067524115755,
+    "tested_min_coverage_pct": 79.42122186495176,
+    "tested_max_coverage_pct": 93.89067524115755,
+    "range_percentage_points": 14.469453376205792,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635309001",
+    "households": 356.0,
+    "baseline_coverage_pct": 44.69696969696969,
+    "tested_min_coverage_pct": 3.977272727272727,
+    "tested_max_coverage_pct": 48.674242424242415,
+    "range_percentage_points": 44.69696969696969,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635211002",
+    "households": 286.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635220001",
+    "households": 504.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635356002",
+    "households": 181.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635258001",
+    "households": 89.0,
+    "baseline_coverage_pct": 82.29166666666666,
+    "tested_min_coverage_pct": 50.69444444444446,
+    "tested_max_coverage_pct": 96.52777777777779,
+    "range_percentage_points": 45.83333333333333,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635343001",
+    "households": 434.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635344002",
+    "households": 315.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635344001",
+    "households": 467.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635350002",
+    "households": 199.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635358005",
+    "households": 286.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635358001",
+    "households": 304.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635338002",
+    "households": 241.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635315021",
+    "households": 294.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635241012",
+    "households": 876.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635241011",
+    "households": 544.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635259003",
+    "households": 285.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635259001",
+    "households": 188.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635240012",
+    "households": 389.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635228001",
+    "households": 316.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635240013",
+    "households": 164.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635232003",
+    "households": 293.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635321001",
+    "households": 311.0,
+    "baseline_coverage_pct": 4.661016949152542,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 9.957627118644067,
+    "range_percentage_points": 9.957627118644067,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635326001",
+    "households": 519.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635339004",
+    "households": 199.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635219004",
+    "households": 542.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635219005",
+    "households": 340.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635348001",
+    "households": 152.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635338003",
+    "households": 115.00000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635338004",
+    "households": 161.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635318002",
+    "households": 335.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635319001",
+    "households": 254.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635324001",
+    "households": 568.0,
+    "baseline_coverage_pct": 76.64233576642337,
+    "tested_min_coverage_pct": 45.04692387904067,
+    "tested_max_coverage_pct": 89.7810218978102,
+    "range_percentage_points": 44.73409801876954,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635027004",
+    "households": 238.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635027002",
+    "households": 163.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635128003",
+    "households": 178.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635132001",
+    "households": 294.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635165002",
+    "households": 1003.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635169002",
+    "households": 624.0,
+    "baseline_coverage_pct": 100.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 100.0,
+    "range_percentage_points": 100.0,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635193002",
+    "households": 279.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635167002",
+    "households": 404.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635192002",
+    "households": 150.0,
+    "baseline_coverage_pct": 2.73037542662116,
+    "tested_min_coverage_pct": 2.73037542662116,
+    "tested_max_coverage_pct": 12.28668941979522,
+    "range_percentage_points": 9.55631399317406,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635138002",
+    "households": 650.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635138001",
+    "households": 514.0000000000001,
+    "baseline_coverage_pct": 10.274790919952206,
+    "tested_min_coverage_pct": 5.137395459976104,
+    "tested_max_coverage_pct": 17.204301075268813,
+    "range_percentage_points": 12.066905615292708,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635166003",
+    "households": 625.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635167003",
+    "households": 840.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635157003",
+    "households": 1079.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635157002",
+    "households": 944.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635191001",
+    "households": 299.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635137003",
+    "households": 501.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635141001",
+    "households": 697.0000000000002,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635152001",
+    "households": 277.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635026005",
+    "households": 187.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635020001",
+    "households": 798.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635145001",
+    "households": 308.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635157001",
+    "households": 853.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635167001",
+    "households": 462.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635170001",
+    "households": 1596.0,
+    "baseline_coverage_pct": 100.0,
+    "tested_min_coverage_pct": 0.05443658138268916,
+    "tested_max_coverage_pct": 100.0,
+    "range_percentage_points": 99.94556341861731,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635172002",
+    "households": 453.0,
+    "baseline_coverage_pct": 99.38080495356037,
+    "tested_min_coverage_pct": 99.38080495356037,
+    "tested_max_coverage_pct": 99.8452012383901,
+    "range_percentage_points": 0.46439628482973205,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635019002",
+    "households": 501.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635143002",
+    "households": 232.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635164001",
+    "households": 405.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635165001",
+    "households": 650.9999999999999,
+    "baseline_coverage_pct": 4.332552693208432,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 4.332552693208432,
+    "range_percentage_points": 4.332552693208432,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635166001",
+    "households": 431.0,
+    "baseline_coverage_pct": 100.0,
+    "tested_min_coverage_pct": 0.4008016032064128,
+    "tested_max_coverage_pct": 100.0,
+    "range_percentage_points": 99.59919839679358,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635168001",
+    "households": 156.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635169001",
+    "households": 722.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 8.805668016194332,
+    "range_percentage_points": 8.805668016194332,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635139001",
+    "households": 160.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635139002",
+    "households": 343.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635141002",
+    "households": 253.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635154002",
+    "households": 463.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635132002",
+    "households": 308.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635133002",
+    "households": 475.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635133001",
+    "households": 548.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635137002",
+    "households": 494.0,
+    "baseline_coverage_pct": 45.29262086513995,
+    "tested_min_coverage_pct": 37.404580152671755,
+    "tested_max_coverage_pct": 65.64885496183206,
+    "range_percentage_points": 28.244274809160302,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635142002",
+    "households": 260.0,
+    "baseline_coverage_pct": 11.013215859030836,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 20.26431718061674,
+    "range_percentage_points": 20.26431718061674,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635142001",
+    "households": 737.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635160002",
+    "households": 309.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635152002",
+    "households": 344.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635153001",
+    "households": 997.9999999999998,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635153002",
+    "households": 770.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635154001",
+    "households": 222.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635171001",
+    "households": 1005.0,
+    "baseline_coverage_pct": 0.2597402597402597,
+    "tested_min_coverage_pct": 0.2597402597402597,
+    "tested_max_coverage_pct": 94.54545454545453,
+    "range_percentage_points": 94.28571428571428,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635190001",
+    "households": 183.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635057004",
+    "households": 215.99999999999997,
+    "baseline_coverage_pct": 13.253012048192774,
+    "tested_min_coverage_pct": 9.638554216867472,
+    "tested_max_coverage_pct": 22.289156626506028,
+    "range_percentage_points": 12.650602409638555,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635192001",
+    "households": 195.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635192003",
+    "households": 186.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635193001",
+    "households": 256.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635027003",
+    "households": 248.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635027001",
+    "households": 261.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635143001",
+    "households": 530.9999999999997,
+    "baseline_coverage_pct": 20.661157024793404,
+    "tested_min_coverage_pct": 19.504132231404974,
+    "tested_max_coverage_pct": 26.942148760330596,
+    "range_percentage_points": 7.438016528925623,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635128001",
+    "households": 447.99999999999983,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635137001",
+    "households": 477.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635128002",
+    "households": 189.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635160001",
+    "households": 518.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635058003",
+    "households": 101.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635385004",
+    "households": 393.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635385002",
+    "households": 413.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635058004",
+    "households": 214.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635070001",
+    "households": 281.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635091005",
+    "households": 182.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635302001",
+    "households": 616.9999999999999,
+    "baseline_coverage_pct": 24.849215922798553,
+    "tested_min_coverage_pct": 11.70084439083233,
+    "tested_max_coverage_pct": 38.2388419782871,
+    "range_percentage_points": 26.537997587454768,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635362001",
+    "households": 249.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635361001",
+    "households": 390.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635361002",
+    "households": 602.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635363003",
+    "households": 412.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635364001",
+    "households": 282.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635364003",
+    "households": 205.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635073001",
+    "households": 834.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635069002",
+    "households": 480.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635106002",
+    "households": 606.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635106003",
+    "households": 536.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635069003",
+    "households": 317.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635065001",
+    "households": 381.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635385001",
+    "households": 534.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635386001",
+    "households": 638.0,
+    "baseline_coverage_pct": 11.45631067961165,
+    "tested_min_coverage_pct": 5.825242718446602,
+    "tested_max_coverage_pct": 23.88349514563107,
+    "range_percentage_points": 18.058252427184467,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635391001",
+    "households": 784.0,
+    "baseline_coverage_pct": 40.174129353233816,
+    "tested_min_coverage_pct": 28.606965174129357,
+    "tested_max_coverage_pct": 57.71144278606965,
+    "range_percentage_points": 29.10447761194029,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635392001",
+    "households": 994.0000000000001,
+    "baseline_coverage_pct": 63.572679509632216,
+    "tested_min_coverage_pct": 31.085814360770573,
+    "tested_max_coverage_pct": 86.77758318739055,
+    "range_percentage_points": 55.69176882661998,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635387002",
+    "households": 746.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635388001",
+    "households": 767.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635389001",
+    "households": 806.9999999999998,
+    "baseline_coverage_pct": 14.017660044150114,
+    "tested_min_coverage_pct": 8.38852097130243,
+    "tested_max_coverage_pct": 19.757174392935987,
+    "range_percentage_points": 11.368653421633557,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635389002",
+    "households": 660.9999999999999,
+    "baseline_coverage_pct": 40.02808988764046,
+    "tested_min_coverage_pct": 40.02808988764046,
+    "tested_max_coverage_pct": 52.387640449438216,
+    "range_percentage_points": 12.359550561797754,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635390001",
+    "households": 733.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635390002",
+    "households": 456.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635392003",
+    "households": 925.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635394002",
+    "households": 488.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635395001",
+    "households": 284.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635395002",
+    "households": 578.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635396001",
+    "households": 765.0000000000001,
+    "baseline_coverage_pct": 6.451612903225806,
+    "tested_min_coverage_pct": 2.8862478777589127,
+    "tested_max_coverage_pct": 18.84550084889643,
+    "range_percentage_points": 15.95925297113752,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635065002",
+    "households": 341.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635069001",
+    "households": 514.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635369001",
+    "households": 398.0000000000001,
+    "baseline_coverage_pct": 6.266666666666665,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 16.799999999999997,
+    "range_percentage_points": 16.799999999999997,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635377001",
+    "households": 320.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 15.801886792452828,
+    "range_percentage_points": 15.801886792452828,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635384002",
+    "households": 678.0000000000001,
+    "baseline_coverage_pct": 36.95090439276485,
+    "tested_min_coverage_pct": 13.049095607235142,
+    "tested_max_coverage_pct": 46.899224806201545,
+    "range_percentage_points": 33.8501291989664,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635387001",
+    "households": 677.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635106001",
+    "households": 361.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635113002",
+    "households": 402.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635081001",
+    "households": 235.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635362002",
+    "households": 685.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635382002",
+    "households": 293.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635317002",
+    "households": 228.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635301001",
+    "households": 776.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635368001",
+    "households": 610.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635371001",
+    "households": 518.9999999999999,
+    "baseline_coverage_pct": 42.50871080139374,
+    "tested_min_coverage_pct": 39.54703832752614,
+    "tested_max_coverage_pct": 55.9233449477352,
+    "range_percentage_points": 16.376306620209064,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635394001",
+    "households": 375.0,
+    "baseline_coverage_pct": 9.60698689956332,
+    "tested_min_coverage_pct": 9.60698689956332,
+    "tested_max_coverage_pct": 27.947598253275107,
+    "range_percentage_points": 18.340611353711786,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635377002",
+    "households": 335.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635381001",
+    "households": 629.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635070002",
+    "households": 703.0000000000002,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635071001",
+    "households": 550.0000000000002,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635071002",
+    "households": 188.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635072001",
+    "households": 446.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635073002",
+    "households": 110.00000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635074001",
+    "households": 358.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635075002",
+    "households": 469.0,
+    "baseline_coverage_pct": 70.43189368770764,
+    "tested_min_coverage_pct": 31.395348837209298,
+    "tested_max_coverage_pct": 89.53488372093022,
+    "range_percentage_points": 58.13953488372093,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635068001",
+    "households": 853.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635068002",
+    "households": 797.0000000000001,
+    "baseline_coverage_pct": 36.717827626918535,
+    "tested_min_coverage_pct": 31.168831168831165,
+    "tested_max_coverage_pct": 51.239669421487605,
+    "range_percentage_points": 20.07083825265644,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635383001",
+    "households": 598.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635383002",
+    "households": 263.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635382001",
+    "households": 370.9999999999999,
+    "baseline_coverage_pct": 29.128440366972484,
+    "tested_min_coverage_pct": 29.128440366972484,
+    "tested_max_coverage_pct": 59.40366972477066,
+    "range_percentage_points": 30.275229357798175,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635064001",
+    "households": 301.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635066001",
+    "households": 884.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635066002",
+    "households": 288.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635067001",
+    "households": 418.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635363001",
+    "households": 231.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635364002",
+    "households": 328.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635361003",
+    "households": 290.0,
+    "baseline_coverage_pct": 6.288032454361055,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 19.675456389452332,
+    "range_percentage_points": 19.675456389452332,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635301002",
+    "households": 598.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635090001",
+    "households": 240.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635090002",
+    "households": 122.00000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635090004",
+    "households": 113.99999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635075001",
+    "households": 352.0,
+    "baseline_coverage_pct": 7.872340425531914,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 23.19148936170213,
+    "range_percentage_points": 23.19148936170213,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635074002",
+    "households": 528.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635080001",
+    "households": 521.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635367001",
+    "households": 455.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635375002",
+    "households": 267.0,
+    "baseline_coverage_pct": 22.46376811594203,
+    "tested_min_coverage_pct": 22.46376811594203,
+    "tested_max_coverage_pct": 70.65217391304347,
+    "range_percentage_points": 48.18840579710144,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635394003",
+    "households": 655.0,
+    "baseline_coverage_pct": 75.13513513513514,
+    "tested_min_coverage_pct": 69.36936936936937,
+    "tested_max_coverage_pct": 85.58558558558559,
+    "range_percentage_points": 16.216216216216225,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635369002",
+    "households": 572.0,
+    "baseline_coverage_pct": 12.618296529968456,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 23.817034700315457,
+    "range_percentage_points": 23.817034700315457,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635081002",
+    "households": 189.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635363002",
+    "households": 259.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635370002",
+    "households": 207.00000000000003,
+    "baseline_coverage_pct": 94.6524064171123,
+    "tested_min_coverage_pct": 94.38502673796789,
+    "tested_max_coverage_pct": 100.0,
+    "range_percentage_points": 5.614973262032109,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635113001",
+    "households": 453.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635386004",
+    "households": 516.0000000000001,
+    "baseline_coverage_pct": 55.594405594405565,
+    "tested_min_coverage_pct": 49.65034965034963,
+    "tested_max_coverage_pct": 62.587412587412565,
+    "range_percentage_points": 12.937062937062933,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635385003",
+    "households": 692.9999999999999,
+    "baseline_coverage_pct": 3.469079939668175,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 8.748114630467574,
+    "range_percentage_points": 8.748114630467574,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635386003",
+    "households": 299.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635302002",
+    "households": 518.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 28.349788434414673,
+    "range_percentage_points": 28.349788434414673,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635303002",
+    "households": 229.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635371002",
+    "households": 238.99999999999997,
+    "baseline_coverage_pct": 43.718592964824126,
+    "tested_min_coverage_pct": 43.718592964824126,
+    "tested_max_coverage_pct": 83.66834170854273,
+    "range_percentage_points": 39.9497487437186,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635384001",
+    "households": 604.9999999999999,
+    "baseline_coverage_pct": 20.86092715231788,
+    "tested_min_coverage_pct": 11.092715231788082,
+    "tested_max_coverage_pct": 28.642384105960268,
+    "range_percentage_points": 17.549668874172184,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635393002",
+    "households": 1039.9999999999998,
+    "baseline_coverage_pct": 44.53333333333334,
+    "tested_min_coverage_pct": 34.40000000000001,
+    "tested_max_coverage_pct": 57.333333333333336,
+    "range_percentage_points": 22.933333333333323,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635381002",
+    "households": 354.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635370003",
+    "households": 539.0000000000001,
+    "baseline_coverage_pct": 55.06329113924049,
+    "tested_min_coverage_pct": 49.36708860759493,
+    "tested_max_coverage_pct": 66.93037974683543,
+    "range_percentage_points": 17.563291139240498,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635370001",
+    "households": 446.0,
+    "baseline_coverage_pct": 42.769857433808546,
+    "tested_min_coverage_pct": 35.43788187372708,
+    "tested_max_coverage_pct": 61.91446028513238,
+    "range_percentage_points": 26.4765784114053,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635376002",
+    "households": 334.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635303001",
+    "households": 290.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635090003",
+    "households": 177.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635393001",
+    "households": 722.9999999999998,
+    "baseline_coverage_pct": 28.349282296650728,
+    "tested_min_coverage_pct": 25.358851674641155,
+    "tested_max_coverage_pct": 45.933014354067005,
+    "range_percentage_points": 20.57416267942585,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635386002",
+    "households": 566.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635091001",
+    "households": 209.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635091003",
+    "households": 344.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635091004",
+    "households": 355.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635091002",
+    "households": 78.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635056003",
+    "households": 297.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635026003",
+    "households": 181.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635026001",
+    "households": 301.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635008002",
+    "households": 417.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635015002",
+    "households": 292.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635016002",
+    "households": 250.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635033002",
+    "households": 495.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 10.213414634146341,
+    "range_percentage_points": 10.213414634146341,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635019001",
+    "households": 370.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635026002",
+    "households": 590.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635041001",
+    "households": 232.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635057001",
+    "households": 135.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635006004",
+    "households": 78.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635007004",
+    "households": 445.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635013002",
+    "households": 411.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635061001",
+    "households": 705.0,
+    "baseline_coverage_pct": 51.747311827956985,
+    "tested_min_coverage_pct": 38.70967741935484,
+    "tested_max_coverage_pct": 66.12903225806451,
+    "range_percentage_points": 27.419354838709673,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635009001",
+    "households": 836.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635008001",
+    "households": 468.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635051001",
+    "households": 941.0000000000002,
+    "baseline_coverage_pct": 35.703918722786646,
+    "tested_min_coverage_pct": 1.8867924528301885,
+    "tested_max_coverage_pct": 94.92017416545715,
+    "range_percentage_points": 93.03338171262696,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635010002",
+    "households": 365.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635011003",
+    "households": 142.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635044002",
+    "households": 209.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635001002",
+    "households": 856.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 2.4793388429752063,
+    "range_percentage_points": 2.4793388429752063,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635018001",
+    "households": 1059.0,
+    "baseline_coverage_pct": 8.860759493670887,
+    "tested_min_coverage_pct": 4.868549172346641,
+    "tested_max_coverage_pct": 16.163583252190843,
+    "range_percentage_points": 11.295034079844203,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635017002",
+    "households": 314.00000000000006,
+    "baseline_coverage_pct": 23.821339950372206,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 36.47642679900744,
+    "range_percentage_points": 36.47642679900744,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635018002",
+    "households": 897.0000000000002,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635031002",
+    "households": 651.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 5.614035087719298,
+    "range_percentage_points": 5.614035087719298,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635032001",
+    "households": 736.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635032002",
+    "households": 397.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635015001",
+    "households": 527.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635016001",
+    "households": 487.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635017001",
+    "households": 404.0,
+    "baseline_coverage_pct": 35.046728971962615,
+    "tested_min_coverage_pct": 35.046728971962615,
+    "tested_max_coverage_pct": 64.48598130841121,
+    "range_percentage_points": 29.439252336448597,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635051002",
+    "households": 218.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635051003",
+    "households": 329.0,
+    "baseline_coverage_pct": 52.70270270270271,
+    "tested_min_coverage_pct": 43.24324324324324,
+    "tested_max_coverage_pct": 71.62162162162161,
+    "range_percentage_points": 28.378378378378372,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635042001",
+    "households": 591.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635043002",
+    "households": 252.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635052001",
+    "households": 445.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635062001",
+    "households": 811.0,
+    "baseline_coverage_pct": 47.04370179948586,
+    "tested_min_coverage_pct": 33.80462724935733,
+    "tested_max_coverage_pct": 59.64010282776349,
+    "range_percentage_points": 25.83547557840616,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635063001",
+    "households": 462.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635063002",
+    "households": 274.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635036001",
+    "households": 696.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635039001",
+    "households": 593.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635040002",
+    "households": 239.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635041002",
+    "households": 314.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635007003",
+    "households": 544.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635054001",
+    "households": 292.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635014001",
+    "households": 401.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635031001",
+    "households": 446.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 5.253623188405798,
+    "range_percentage_points": 5.253623188405798,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635009002",
+    "households": 599.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635010001",
+    "households": 578.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635011001",
+    "households": 524.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635011002",
+    "households": 273.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635011004",
+    "households": 291.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635013003",
+    "households": 471.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635013001",
+    "households": 282.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635014002",
+    "households": 475.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635014003",
+    "households": 416.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635015003",
+    "households": 752.9999999999998,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635035003",
+    "households": 19.0,
+    "baseline_coverage_pct": 26.00896860986547,
+    "tested_min_coverage_pct": 21.076233183856505,
+    "tested_max_coverage_pct": 39.46188340807175,
+    "range_percentage_points": 18.385650224215244,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635043001",
+    "households": 266.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635012001",
+    "households": 536.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635033001",
+    "households": 708.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635034001",
+    "households": 438.00000000000017,
+    "baseline_coverage_pct": 75.50607287449392,
+    "tested_min_coverage_pct": 65.99190283400806,
+    "tested_max_coverage_pct": 89.06882591093117,
+    "range_percentage_points": 23.07692307692311,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635035002",
+    "households": 217.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635057005",
+    "households": 332.0,
+    "baseline_coverage_pct": 58.66050808314088,
+    "tested_min_coverage_pct": 48.267898383371836,
+    "tested_max_coverage_pct": 62.124711316397224,
+    "range_percentage_points": 13.856812933025388,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635002001",
+    "households": 324.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635002002",
+    "households": 845.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635003001",
+    "households": 397.9999999999999,
+    "baseline_coverage_pct": 30.543933054393307,
+    "tested_min_coverage_pct": 11.506276150627619,
+    "tested_max_coverage_pct": 45.606694560669474,
+    "range_percentage_points": 34.100418410041854,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635003002",
+    "households": 290.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635004001",
+    "households": 152.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635004002",
+    "households": 172.00000000000003,
+    "baseline_coverage_pct": 12.337662337662337,
+    "tested_min_coverage_pct": 12.337662337662337,
+    "tested_max_coverage_pct": 18.831168831168828,
+    "range_percentage_points": 6.493506493506491,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": false
+  },
+  {
+    "geoid": "261635005001",
+    "households": 279.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635005002",
+    "households": 339.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635006001",
+    "households": 501.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635006002",
+    "households": 186.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635006003",
+    "households": 272.0,
+    "baseline_coverage_pct": 6.796116504854369,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 9.70873786407767,
+    "range_percentage_points": 9.70873786407767,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635007001",
+    "households": 292.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635007002",
+    "households": 229.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635058001",
+    "households": 232.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635026004",
+    "households": 244.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635001001",
+    "households": 477.9999999999999,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635057003",
+    "households": 340.0,
+    "baseline_coverage_pct": 3.76984126984127,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 7.539682539682541,
+    "range_percentage_points": 7.539682539682541,
+    "always_zero_modeled_coverage": false,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635052002",
+    "households": 848.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635035001",
+    "households": 469.99999999999994,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635004003",
+    "households": 98.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635040001",
+    "households": 158.99999999999997,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635056002",
+    "households": 925.0000000000001,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635056001",
+    "households": 377.00000000000006,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635054002",
+    "households": 596.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635043003",
+    "households": 199.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635044001",
+    "households": 166.00000000000003,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  },
+  {
+    "geoid": "261635044003",
+    "households": 171.0,
+    "baseline_coverage_pct": 0.0,
+    "tested_min_coverage_pct": 0.0,
+    "tested_max_coverage_pct": 0.0,
+    "range_percentage_points": 0.0,
+    "always_zero_modeled_coverage": true,
+    "always_below_10pct": true
+  }
+]
