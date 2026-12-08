@@ -1,0 +1,13 @@
+version: 2
+sources:
+- name: parcel
+  schema: parcel
+  description: Immutable collected inputs; models explicitly select published versions.
+  tables:
+  - name: source_snapshots
+  - name: dataset_snapshots
+  - name: published_locker_observations
+  - name: geographic_areas
+  - name: census_blocks
+  - name: demographic_estimates
+  - name: map_features

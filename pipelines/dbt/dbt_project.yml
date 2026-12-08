@@ -1,0 +1,16 @@
+name: locker_location
+version: '1.0.0'
+config-version: 2
+profile: locker_location
+require-dbt-version: [">=1.11.0", "<1.12.0"]
+model-paths: [models]
+test-paths: [tests]
+macro-paths: [macros]
+clean-targets: [target, dbt_packages]
+flags:
+  send_anonymous_usage_stats: false
+models:
+  locker_location:
+    +materialized: view
+    marts:
+      +materialized: table

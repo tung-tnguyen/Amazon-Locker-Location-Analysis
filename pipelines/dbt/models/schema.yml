@@ -1,0 +1,108 @@
+version: 2
+models:
+- name: stg_lockers
+  description: One locker in the pinned published locator snapshot.
+  columns:
+  - name: locker_id
+    data_tests:
+    - unique
+    - not_null
+  - name: public_access_status
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - unverified
+- name: stg_blocks
+  description: One 2020 Census block in the pinned published package.
+  columns:
+  - name: geoid
+    data_tests:
+    - unique
+    - not_null
+  - name: housing_units
+    data_tests:
+    - not_null
+  - name: interior_point
+    data_tests:
+    - not_null
+- name: int_block_membership
+  description: Unique spatial block-to-2024-block-group relationship.
+  columns:
+  - name: block_geoid
+    data_tests:
+    - unique
+    - not_null
+  - name: block_group_geoid
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('int_blockgroup_households')
+          field: block_group_geoid
+- name: int_blockgroup_households
+  description: ACS households and the housing-unit denominator used to allocate them.
+  columns:
+  - name: block_group_geoid
+    data_tests:
+    - unique
+    - not_null
+  - name: wholly_in_city
+    data_tests:
+    - not_null
+  - name: households
+    data_tests:
+    - not_null
+  - name: release_id
+    data_tests:
+    - not_null
+  - name: block_housing_units
+    data_tests:
+    - not_null
+- name: mart_household_origins
+  description: Estimated household weights at representative Census block points;
+    no walking outcomes yet.
+  columns:
+  - name: block_geoid
+    data_tests:
+    - unique
+    - not_null
+  - name: modeled_households
+    data_tests:
+    - not_null
+  - name: allocation_status
+    data_tests:
+    - accepted_values:
+        arguments:
+          values:
+          - allocated
+          - excluded_border
+          - no_housing_weights
+- name: mart_city_lockers
+  description: Lockers spatially inside the pinned city; public availability is unverified.
+  columns:
+  - name: locker_id
+    data_tests:
+    - unique
+    - not_null
+  - name: dataset_id
+    data_tests:
+    - not_null
+  - name: locker_snapshot_id
+    data_tests:
+    - not_null
+  - name: city_geoid
+    data_tests:
+    - not_null
+- name: mart_study_summary
+  description: Input inventory and modeled household denominator; not a coverage or
+    revenue result.
+  columns:
+  - name: dataset_id
+    data_tests:
+    - unique
+    - not_null
+  - name: modeled_households
+    data_tests:
+    - not_null

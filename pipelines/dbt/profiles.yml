@@ -1,0 +1,14 @@
+# Environment values are supplied by locker_location/transform.py.
+locker_location:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('DBT_PGHOST') }}"
+      port: "{{ env_var('DBT_PGPORT', '55442') | int }}"
+      user: locker_transform
+      password: "{{ env_var('DBT_ENV_SECRET_PGPASSWORD', '') }}"
+      dbname: locker_analytics
+      schema: analytics
+      threads: 2
+      connect_timeout: 10
