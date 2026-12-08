@@ -1,0 +1,28 @@
+-- Separate transformation role: read collected inputs, own only analysis objects.
+\set ON_ERROR_STOP on
+BEGIN;
+DO $$ BEGIN
+ IF current_database()<>'locker_analytics' THEN RAISE EXCEPTION 'Connect to locker_analytics'; END IF;
+ IF NOT EXISTS(SELECT FROM pg_roles WHERE rolname='locker_transform') THEN
+  CREATE ROLE locker_transform LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION NOBYPASSRLS;
+ END IF;
+ IF EXISTS(SELECT FROM pg_roles WHERE rolname='locker_transform'
+  AND (NOT rolcanlogin OR rolsuper OR rolcreatedb OR rolcreaterole OR rolreplication OR rolbypassrls))
+  OR EXISTS(SELECT FROM pg_auth_members m JOIN pg_roles r ON r.oid=m.member WHERE r.rolname='locker_transform') THEN
+  RAISE EXCEPTION 'Unexpected transformation role privileges';
+ END IF;
+END $$;
+GRANT CONNECT,TEMPORARY ON DATABASE locker_analytics TO locker_transform;
+GRANT USAGE ON SCHEMA parcel TO locker_transform;
+GRANT SELECT ON parcel.source_snapshots,parcel.dataset_snapshots,
+ parcel.published_locker_observations,parcel.geographic_areas,parcel.census_blocks,
+ parcel.demographic_estimates,parcel.map_features TO locker_transform;
+CREATE SCHEMA IF NOT EXISTS analytics AUTHORIZATION locker_transform;
+DO $$ BEGIN
+ IF (SELECT nspowner FROM pg_namespace WHERE nspname='analytics')<>
+    (SELECT oid FROM pg_roles WHERE rolname='locker_transform') THEN
+  RAISE EXCEPTION 'Analysis schema has an unexpected owner';
+ END IF;
+END $$;
+REVOKE ALL ON SCHEMA analytics FROM PUBLIC;
+COMMIT;

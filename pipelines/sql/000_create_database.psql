@@ -1,0 +1,16 @@
+-- Run against the postgres maintenance database as a role with CREATEDB.
+-- This is a psql script, not a schema migration. No tables are created.
+\set ON_ERROR_STOP on
+
+SELECT current_user AS authenticated_role, current_database() AS connected_database;
+
+-- Create only the project database, and leave an existing database intact.
+-- Execute outside a transaction because CREATE DATABASE requires it.
+SELECT format('CREATE DATABASE %I', 'locker_analytics')
+WHERE NOT EXISTS (
+    SELECT 1 FROM pg_database WHERE datname = 'locker_analytics'
+)
+\gexec
+
+\connect locker_analytics
+SELECT current_database() AS project_database, current_user AS connected_role;

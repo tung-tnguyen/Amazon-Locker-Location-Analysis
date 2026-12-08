@@ -1,0 +1,34 @@
+\set ON_ERROR_STOP on
+\ir 002_install_parcel.psql
+BEGIN;
+-- PostGIS binaries must be available to this PostgreSQL installation.
+CREATE EXTENSION IF NOT EXISTS postgis WITH SCHEMA public;
+DO $$ BEGIN
+ IF (SELECT extnamespace FROM pg_extension WHERE extname='postgis') <> 'public'::regnamespace THEN
+  RAISE EXCEPTION 'PostGIS must be installed in public for this migration';
+ END IF;
+END $$;
+SET LOCAL ROLE locker_owner;
+SELECT EXISTS(SELECT FROM parcel.schema_migrations WHERE version=2) AS spatial_installed \gset
+\if :spatial_installed
+ \echo 'Parcel spatial schema version 2 already installed.'
+\else
+ \ir migrations/003_parcel_spatial.sql
+\endif
+SELECT EXISTS(SELECT FROM parcel.schema_migrations WHERE version=3) AS spatial_constraints_installed \gset
+\if :spatial_constraints_installed
+ \echo 'Parcel spatial constraints version 3 already installed.'
+\else
+ \ir migrations/004_parcel_spatial_constraints.sql
+\endif
+REVOKE ALL ON ALL TABLES IN SCHEMA parcel FROM PUBLIC;
+GRANT SELECT ON ALL TABLES IN SCHEMA parcel TO locker_loader;
+GRANT INSERT ON parcel.dataset_snapshots,parcel.dataset_files,parcel.dataset_runs,
+ parcel.geographic_areas,parcel.census_blocks,parcel.demographic_variables,
+ parcel.demographic_estimates,parcel.map_features TO locker_loader;
+GRANT UPDATE(status,published_at) ON parcel.dataset_snapshots TO locker_loader;
+GRANT UPDATE(status,finished_at,error_code,counts) ON parcel.dataset_runs TO locker_loader;
+RESET ROLE;
+COMMIT;
+SELECT postgis_full_version();
+SELECT version FROM parcel.schema_migrations ORDER BY version;

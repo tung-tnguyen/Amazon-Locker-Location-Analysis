@@ -1,0 +1,28 @@
+{
+  "contract_version": "amazon-lockers-v1",
+  "transform_version": "locker-normalization-v1",
+  "source": "Amazon public location-selector responses",
+  "input_files": ["grid_*.json", "offset_*.json", "verify_*.json"],
+  "response_requirements": {"isErrored": false, "locationList": "array of pickup objects"},
+  "entity_scope": "Only accessPointType=LOCKER; all returned locations including suburban context",
+  "primary_key": ["snapshot_id", "locker_id"],
+  "fields": {
+    "locker_id": "Required positive decimal string; never converted to a number",
+    "locker_name": "Required nonblank string",
+    "coordinates": "Required finite numeric latitude [-90,90] and longitude [-180,180]",
+    "address": "Three nullable source address lines, retained in source order",
+    "city_label": "Nullable source text; not authoritative city-boundary membership",
+    "postal_code": "Nullable source text",
+    "reported_hours": "Array of source weekday/hour objects; empty allowed, without imputing hours",
+    "source_restriction_flag": "Nullable boolean, preserved without inferring public/private access",
+    "public_access_status": "Always unverified in this ingestion version",
+    "collected_first_at": "Earliest source file timestamp for this locker in this snapshot",
+    "collected_last_at": "Latest source file timestamp for this locker in this snapshot"
+  },
+  "timestamp_caveat": "Existing collection lacks explicit HTTP observation timestamps. Source file modification times are preserved as proxies, not exact observation times. Future collector changes require a new contract version.",
+  "duplicate_policy": "Same locker ID and normalized fields collapse, retaining every source reference; differing normalized fields block publication. Search-specific fields such as distance are excluded from comparison but retained in raw files.",
+  "failure_policy": "Reject the entire snapshot on contract/constraint/count failure; keep raw bundle and run metadata; roll back staging and observations",
+  "publication_policy": "One transaction publishes all observations, provenance links, snapshot status, and successful run status",
+  "rerun_policy": "Same manifest and contract/transform identity skips an already published snapshot; changed content or timestamps creates a new historical snapshot",
+  "reporting_scope": "91 regional lockers expected in current source sample. Detroit-only membership belongs to a later spatial transformation."
+}

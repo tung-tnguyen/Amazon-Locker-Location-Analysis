@@ -1,0 +1,33 @@
+-- Run as the database administrator against locker_analytics.
+-- Re-runnable; does not set or print passwords. Stop before any password prompt
+-- if installation fails. This transaction includes role creation.
+\set ON_ERROR_STOP on
+BEGIN;
+DO $$
+BEGIN
+    IF current_database() <> 'locker_analytics' THEN
+        RAISE EXCEPTION 'Connect to locker_analytics before installing';
+    END IF;
+    IF NOT EXISTS (SELECT FROM pg_roles WHERE rolname = 'locker_owner') THEN
+        CREATE ROLE locker_owner NOLOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION NOBYPASSRLS;
+    END IF;
+    IF NOT EXISTS (SELECT FROM pg_roles WHERE rolname = 'locker_loader') THEN
+        CREATE ROLE locker_loader LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION NOBYPASSRLS;
+    END IF;
+    -- Refuse to silently adopt privileged or differently configured roles.
+    IF EXISTS (
+        SELECT FROM pg_roles
+        WHERE rolname IN ('locker_owner', 'locker_loader')
+        AND (rolsuper OR rolcreatedb OR rolcreaterole OR rolreplication OR rolbypassrls
+             OR rolcanlogin <> (rolname = 'locker_loader'))
+    ) OR EXISTS (
+        SELECT FROM pg_auth_members m JOIN pg_roles r ON r.oid = m.member
+        WHERE r.rolname IN ('locker_owner', 'locker_loader')
+    ) THEN
+        RAISE EXCEPTION 'Existing locker role configuration needs manual review';
+    END IF;
+END $$;
+
+-- No changes to PUBLIC, existing database ownership, authentication, or other databases.
+GRANT CONNECT, TEMPORARY ON DATABASE locker_analytics TO locker_loader;
+COMMIT;

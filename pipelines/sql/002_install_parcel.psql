@@ -1,0 +1,44 @@
+-- Idempotent locker-observation schema installation.
+\set ON_ERROR_STOP on
+BEGIN;
+DO $$ BEGIN
+    IF current_database() <> 'locker_analytics' THEN
+        RAISE EXCEPTION 'Connect to locker_analytics';
+    END IF;
+    IF NOT EXISTS (SELECT FROM pg_roles WHERE rolname='locker_owner')
+       OR NOT EXISTS (SELECT FROM pg_roles WHERE rolname='locker_loader') THEN
+        RAISE EXCEPTION 'Install the existing project roles with 001_install.psql first';
+    END IF;
+END $$;
+CREATE SCHEMA IF NOT EXISTS parcel AUTHORIZATION locker_owner;
+DO $$ BEGIN
+    IF (SELECT nspowner FROM pg_namespace WHERE nspname='parcel') <>
+       (SELECT oid FROM pg_roles WHERE rolname='locker_owner') THEN
+        RAISE EXCEPTION 'Parcel schema has an unexpected owner';
+    END IF;
+END $$;
+SET LOCAL ROLE locker_owner;
+SELECT to_regclass('parcel.schema_migrations') IS NOT NULL AS parcel_initialized \gset
+\if :parcel_initialized
+    DO $$ BEGIN
+        IF (SELECT array_agg(version ORDER BY version) FROM parcel.schema_migrations) IS DISTINCT FROM ARRAY[1]
+           AND (SELECT array_agg(version ORDER BY version) FROM parcel.schema_migrations) IS DISTINCT FROM ARRAY[1,2]
+           AND (SELECT array_agg(version ORDER BY version) FROM parcel.schema_migrations) IS DISTINCT FROM ARRAY[1,2,3] THEN
+            RAISE EXCEPTION 'Unexpected parcel schema version';
+        END IF;
+    END $$;
+\else
+    \ir migrations/002_parcel_initial.sql
+\endif
+REVOKE ALL ON SCHEMA parcel FROM PUBLIC;
+REVOKE ALL ON ALL TABLES IN SCHEMA parcel FROM PUBLIC;
+GRANT USAGE ON SCHEMA parcel TO locker_loader;
+GRANT SELECT ON ALL TABLES IN SCHEMA parcel TO locker_loader;
+GRANT INSERT ON parcel.source_snapshots, parcel.source_files, parcel.ingestion_runs,
+    parcel.staging_records, parcel.locker_observations, parcel.observation_sources TO locker_loader;
+GRANT UPDATE(status, published_at) ON parcel.source_snapshots TO locker_loader;
+GRANT UPDATE(status, finished_at, error_code, counts) ON parcel.ingestion_runs TO locker_loader;
+GRANT DELETE ON parcel.staging_records TO locker_loader;
+RESET ROLE;
+COMMIT;
+SELECT version, applied_at FROM parcel.schema_migrations;
