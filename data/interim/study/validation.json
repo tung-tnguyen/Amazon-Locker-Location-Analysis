@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "checks": [
+    "City polygon valid",
+    "Census source sizes and SHA-256 checksums match manifest",
+    "All block-group estimates/MOEs present, nonnegative, and accounting identities reconcile",
+    "Locker IDs unique; city membership and neighborhood joins valid; access uncertainty retained",
+    "2020 block population reconciles to Census QuickFacts city control: 639,111",
+    "Map geometries/IDs valid; street topology retained; host eligibility not invented"
+  ],
+  "population_control_url": "https://www.census.gov/quickfacts/fact/table/detroitcitymichigan/HSG860223",
+  "not_validated": [
+    "Inventory completeness",
+    "Public access",
+    "Physical business deduplication",
+    "Walking crossing/connector safety",
+    "Host availability",
+    "Financial forecasts"
+  ]
+}

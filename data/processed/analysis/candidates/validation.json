@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "checks": [
+    "Published baseline reproduced",
+    "Portfolio gain excludes baseline-covered and unresolved weights",
+    "Household coverage counted once across sites",
+    "Merged records keep every source ID",
+    "Selected source IDs are distinct"
+  ],
+  "synthetic_tests_command": ".venv/bin/python -m unittest tests/test_parcel_candidates.py",
+  "not_verified": [
+    "Host approvals",
+    "Available space",
+    "Current operating status",
+    "Public access",
+    "Costs",
+    "Revenue",
+    "Global optimization"
+  ]
+}

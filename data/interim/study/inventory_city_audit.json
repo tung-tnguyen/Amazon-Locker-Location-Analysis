@@ -1,0 +1,13 @@
+{
+  "source": "https://shippinginfo.us/city/detroit/",
+  "directory_names": 28,
+  "directory_names_found_in_wider_scrape": 28,
+  "names_shared_with_official_city_inventory": 27,
+  "city_names_not_in_directory": [
+    "Amazon Locker - Cahir"
+  ],
+  "directory_names_outside_official_city": [
+    "Amazon Locker - Vasyl"
+  ],
+  "interpretation": "The directory corroborates names but its city-label scope differs. It is not proof of a complete current city inventory."
+}

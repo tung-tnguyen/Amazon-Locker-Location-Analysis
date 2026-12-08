@@ -1,0 +1,10 @@
+{
+  "url": "https://data.bbbike.org/osm/pbf/region/north-america/us/michigan.osm.pbf",
+  "bytes": 351319873,
+  "sha256": "f9b5964531789313f6b2c4141f404e998d279d61b9bdc4674194cb2fee524af4",
+  "last_modified": "Sun, 06 Dec 2026 02:50:04 GMT",
+  "etag": "\"1162519199\"",
+  "seconds": 429.7,
+  "provider": "BBBike; OpenStreetMap data",
+  "provider_page": "https://data.bbbike.org/osm/region/north-america/us/michigan/"
+}

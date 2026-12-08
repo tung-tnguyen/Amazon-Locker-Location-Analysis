@@ -1,0 +1,457 @@
+{
+  "data": {
+    "16000US2622000": {
+      "B01003": {
+        "error": {
+          "B01003001": 62.0
+        },
+        "estimate": {
+          "B01003001": 638530.0
+        }
+      },
+      "B08201": {
+        "error": {
+          "B08201001": 2206.0,
+          "B08201002": 1699.0,
+          "B08201003": 2471.0,
+          "B08201004": 1994.0,
+          "B08201005": 1058.0,
+          "B08201006": 606.0,
+          "B08201007": 2193.0,
+          "B08201008": 1572.0,
+          "B08201009": 1923.0,
+          "B08201010": 774.0,
+          "B08201011": 434.0,
+          "B08201012": 190.0,
+          "B08201013": 1947.0,
+          "B08201014": 1031.0,
+          "B08201015": 1297.0,
+          "B08201016": 1302.0,
+          "B08201017": 431.0,
+          "B08201018": 295.0,
+          "B08201019": 1480.0,
+          "B08201020": 469.0,
+          "B08201021": 979.0,
+          "B08201022": 812.0,
+          "B08201023": 667.0,
+          "B08201024": 276.0,
+          "B08201025": 1566.0,
+          "B08201026": 630.0,
+          "B08201027": 966.0,
+          "B08201028": 996.0,
+          "B08201029": 733.0,
+          "B08201030": 477.0
+        },
+        "estimate": {
+          "B08201001": 257998.0,
+          "B08201002": 51883.0,
+          "B08201003": 124438.0,
+          "B08201004": 58822.0,
+          "B08201005": 16978.0,
+          "B08201006": 5877.0,
+          "B08201007": 110364.0,
+          "B08201008": 33034.0,
+          "B08201009": 65687.0,
+          "B08201010": 8881.0,
+          "B08201011": 2171.0,
+          "B08201012": 591.0,
+          "B08201013": 65196.0,
+          "B08201014": 9589.0,
+          "B08201015": 28174.0,
+          "B08201016": 23178.0,
+          "B08201017": 3082.0,
+          "B08201018": 1173.0,
+          "B08201019": 35039.0,
+          "B08201020": 3977.0,
+          "B08201021": 14208.0,
+          "B08201022": 10944.0,
+          "B08201023": 5013.0,
+          "B08201024": 897.0,
+          "B08201025": 47399.0,
+          "B08201026": 5283.0,
+          "B08201027": 16369.0,
+          "B08201028": 15819.0,
+          "B08201029": 6712.0,
+          "B08201030": 3216.0
+        }
+      },
+      "B11001": {
+        "error": {
+          "B11001001": 2206.0,
+          "B11001002": 2017.0,
+          "B11001003": 1544.0,
+          "B11001004": 1596.0,
+          "B11001005": 1081.0,
+          "B11001006": 1626.0,
+          "B11001007": 2312.0,
+          "B11001008": 2193.0,
+          "B11001009": 1038.0
+        },
+        "estimate": {
+          "B11001001": 257998.0,
+          "B11001002": 133308.0,
+          "B11001003": 48936.0,
+          "B11001004": 84372.0,
+          "B11001005": 17307.0,
+          "B11001006": 67065.0,
+          "B11001007": 124690.0,
+          "B11001008": 110364.0,
+          "B11001009": 14326.0
+        }
+      },
+      "B25001": {
+        "error": {
+          "B25001001": 1892.0
+        },
+        "estimate": {
+          "B25001001": 329393.0
+        }
+      },
+      "B25002": {
+        "error": {
+          "B25002001": 1892.0,
+          "B25002002": 2206.0,
+          "B25002003": 1136.0
+        },
+        "estimate": {
+          "B25002001": 329393.0,
+          "B25002002": 257998.0,
+          "B25002003": 71395.0
+        }
+      },
+      "B25003": {
+        "error": {
+          "B25003001": 2206.0,
+          "B25003002": 2307.0,
+          "B25003003": 2297.0
+        },
+        "estimate": {
+          "B25003001": 257998.0,
+          "B25003002": 129895.0,
+          "B25003003": 128103.0
+        }
+      },
+      "B25024": {
+        "error": {
+          "B25024001": 1892.0,
+          "B25024002": 2301.0,
+          "B25024003": 1247.0,
+          "B25024004": 982.0,
+          "B25024005": 687.0,
+          "B25024006": 776.0,
+          "B25024007": 1029.0,
+          "B25024008": 897.0,
+          "B25024009": 1359.0,
+          "B25024010": 327.0,
+          "B25024011": 69.0
+        },
+        "estimate": {
+          "B25024001": 329393.0,
+          "B25024002": 211819.0,
+          "B25024003": 23305.0,
+          "B25024004": 21214.0,
+          "B25024005": 8034.0,
+          "B25024006": 7811.0,
+          "B25024007": 11637.0,
+          "B25024008": 13118.0,
+          "B25024009": 30978.0,
+          "B25024010": 1381.0,
+          "B25024011": 96.0
+        }
+      }
+    }
+  },
+  "geography": {
+    "16000US2622000": {
+      "name": "Detroit, MI"
+    }
+  },
+  "release": {
+    "id": "acs2024_5yr",
+    "name": "ACS 2024 5-year",
+    "years": "2020-2024"
+  },
+  "tables": {
+    "B01003": {
+      "columns": {
+        "B01003001": {
+          "indent": 0,
+          "name": "Total"
+        }
+      },
+      "denominator_column_id": null,
+      "title": "Total Population",
+      "universe": "Total population"
+    },
+    "B08201": {
+      "columns": {
+        "B08201001": {
+          "indent": 0,
+          "name": "Total:"
+        },
+        "B08201002": {
+          "indent": 1,
+          "name": "No vehicle available"
+        },
+        "B08201003": {
+          "indent": 1,
+          "name": "1 vehicle available"
+        },
+        "B08201004": {
+          "indent": 1,
+          "name": "2 vehicles available"
+        },
+        "B08201005": {
+          "indent": 1,
+          "name": "3 vehicles available"
+        },
+        "B08201006": {
+          "indent": 1,
+          "name": "4 or more vehicles available"
+        },
+        "B08201007": {
+          "indent": 1,
+          "name": "1-person household:"
+        },
+        "B08201008": {
+          "indent": 2,
+          "name": "No vehicle available"
+        },
+        "B08201009": {
+          "indent": 2,
+          "name": "1 vehicle available"
+        },
+        "B08201010": {
+          "indent": 2,
+          "name": "2 vehicles available"
+        },
+        "B08201011": {
+          "indent": 2,
+          "name": "3 vehicles available"
+        },
+        "B08201012": {
+          "indent": 2,
+          "name": "4 or more vehicles available"
+        },
+        "B08201013": {
+          "indent": 1,
+          "name": "2-person household:"
+        },
+        "B08201014": {
+          "indent": 2,
+          "name": "No vehicle available"
+        },
+        "B08201015": {
+          "indent": 2,
+          "name": "1 vehicle available"
+        },
+        "B08201016": {
+          "indent": 2,
+          "name": "2 vehicles available"
+        },
+        "B08201017": {
+          "indent": 2,
+          "name": "3 vehicles available"
+        },
+        "B08201018": {
+          "indent": 2,
+          "name": "4 or more vehicles available"
+        },
+        "B08201019": {
+          "indent": 1,
+          "name": "3-person household:"
+        },
+        "B08201020": {
+          "indent": 2,
+          "name": "No vehicle available"
+        },
+        "B08201021": {
+          "indent": 2,
+          "name": "1 vehicle available"
+        },
+        "B08201022": {
+          "indent": 2,
+          "name": "2 vehicles available"
+        },
+        "B08201023": {
+          "indent": 2,
+          "name": "3 vehicles available"
+        },
+        "B08201024": {
+          "indent": 2,
+          "name": "4 or more vehicles available"
+        },
+        "B08201025": {
+          "indent": 1,
+          "name": "4-or-more-person household:"
+        },
+        "B08201026": {
+          "indent": 2,
+          "name": "No vehicle available"
+        },
+        "B08201027": {
+          "indent": 2,
+          "name": "1 vehicle available"
+        },
+        "B08201028": {
+          "indent": 2,
+          "name": "2 vehicles available"
+        },
+        "B08201029": {
+          "indent": 2,
+          "name": "3 vehicles available"
+        },
+        "B08201030": {
+          "indent": 2,
+          "name": "4 or more vehicles available"
+        }
+      },
+      "denominator_column_id": "B08201001",
+      "title": "Household Size by Vehicles Available",
+      "universe": "Households"
+    },
+    "B11001": {
+      "columns": {
+        "B11001001": {
+          "indent": 0,
+          "name": "Total:"
+        },
+        "B11001002": {
+          "indent": 1,
+          "name": "Family households:"
+        },
+        "B11001003": {
+          "indent": 2,
+          "name": "Married-couple family"
+        },
+        "B11001004": {
+          "indent": 2,
+          "name": "Other family:"
+        },
+        "B11001005": {
+          "indent": 3,
+          "name": "Male householder, no spouse present"
+        },
+        "B11001006": {
+          "indent": 3,
+          "name": "Female householder, no spouse present"
+        },
+        "B11001007": {
+          "indent": 1,
+          "name": "Nonfamily households:"
+        },
+        "B11001008": {
+          "indent": 2,
+          "name": "Householder living alone"
+        },
+        "B11001009": {
+          "indent": 2,
+          "name": "Householder not living alone"
+        }
+      },
+      "denominator_column_id": "B11001001",
+      "title": "Household Type (Including Living Alone)",
+      "universe": "Households"
+    },
+    "B25001": {
+      "columns": {
+        "B25001001": {
+          "indent": 0,
+          "name": "Total"
+        }
+      },
+      "denominator_column_id": null,
+      "title": "Housing Units",
+      "universe": "Housing units"
+    },
+    "B25002": {
+      "columns": {
+        "B25002001": {
+          "indent": 0,
+          "name": "Total:"
+        },
+        "B25002002": {
+          "indent": 1,
+          "name": "Occupied"
+        },
+        "B25002003": {
+          "indent": 1,
+          "name": "Vacant"
+        }
+      },
+      "denominator_column_id": "B25002001",
+      "title": "Occupancy Status",
+      "universe": "Housing units"
+    },
+    "B25003": {
+      "columns": {
+        "B25003001": {
+          "indent": 0,
+          "name": "Total:"
+        },
+        "B25003002": {
+          "indent": 1,
+          "name": "Owner occupied"
+        },
+        "B25003003": {
+          "indent": 1,
+          "name": "Renter occupied"
+        }
+      },
+      "denominator_column_id": "B25003001",
+      "title": "Tenure",
+      "universe": "Occupied housing units"
+    },
+    "B25024": {
+      "columns": {
+        "B25024001": {
+          "indent": 0,
+          "name": "Total:"
+        },
+        "B25024002": {
+          "indent": 1,
+          "name": "1, detached"
+        },
+        "B25024003": {
+          "indent": 1,
+          "name": "1, attached"
+        },
+        "B25024004": {
+          "indent": 1,
+          "name": "2"
+        },
+        "B25024005": {
+          "indent": 1,
+          "name": "3 or 4"
+        },
+        "B25024006": {
+          "indent": 1,
+          "name": "5 to 9"
+        },
+        "B25024007": {
+          "indent": 1,
+          "name": "10 to 19"
+        },
+        "B25024008": {
+          "indent": 1,
+          "name": "20 to 49"
+        },
+        "B25024009": {
+          "indent": 1,
+          "name": "50 or more"
+        },
+        "B25024010": {
+          "indent": 1,
+          "name": "Mobile home"
+        },
+        "B25024011": {
+          "indent": 1,
+          "name": "Boat, RV, van, etc."
+        }
+      },
+      "denominator_column_id": "B25024001",
+      "title": "Units in Structure",
+      "universe": "Housing units"
+    }
+  }
+}

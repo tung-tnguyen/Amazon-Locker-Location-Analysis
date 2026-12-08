@@ -1,0 +1,672 @@
+{
+  "version": 1,
+  "inputs": {
+    "dataset_id": "4ffb1eb081298c6c60520a76e7a52c7f9a54aeba99f4a8e9596ad4260b238a9a",
+    "locker_snapshot_id": "eaf54f83b69733be0358ece4305c50ee4616127aa177b8ec8429efcaaf49d9ad",
+    "city_geoid": "2622000"
+  },
+  "files": [
+    {
+      "path": "data/interim/study/barriers.geojsonl",
+      "bytes": 2922987,
+      "sha256": "8f67cf71b5a2060eec38f959afb2cf82ef71fbb6299b7e6a1c6aa0da30af42cd"
+    },
+    {
+      "path": "data/interim/study/blockgroup_demographics.json",
+      "bytes": 1449719,
+      "sha256": "cfb2f758bdd8897b14e1ddacb47cab36ce1e2940be896425888862ef4e369501"
+    },
+    {
+      "path": "data/interim/study/city_demographics.json",
+      "bytes": 11159,
+      "sha256": "c41e1125f0de14376ad1dda98f7a0f5b244791e63ca907b13796b7271fa68d0b"
+    },
+    {
+      "path": "data/interim/study/dataset_overview.json",
+      "bytes": 8198,
+      "sha256": "b4af237dbba3d946a70515b9d8f53e26c213a868a42a43608b43a7ca140b7357"
+    },
+    {
+      "path": "data/interim/study/demographic_table_dictionary.json",
+      "bytes": 3228,
+      "sha256": "15622b2058bf0bf889f6efca18a35db9f9a1bbfb9c446d3fc036952f826c4804"
+    },
+    {
+      "path": "data/interim/study/detroit_blockgroups.geojson",
+      "bytes": 2737027,
+      "sha256": "81d40416fe67afefa76f133797ce6457035320a2dea435b7228450ab25fb3e3b"
+    },
+    {
+      "path": "data/interim/study/detroit_blocks2020.json",
+      "bytes": 2213847,
+      "sha256": "3b252850a037d74ffedafad9f8e0aa43f45be464cbdaf1e441254b3e95e7d069"
+    },
+    {
+      "path": "data/interim/study/detroit_boundary.geojson",
+      "bytes": 189914,
+      "sha256": "6138e325a89526ff08e79f7c0ddc261ec68e0a60605e6ecef3f7bd8dd24a8725"
+    },
+    {
+      "path": "data/interim/study/host_pois.geojsonl",
+      "bytes": 1140789,
+      "sha256": "d73594115074f16fc3f872dbce31b5e278bc07304ce72bc898c92b38a069c651"
+    },
+    {
+      "path": "data/interim/study/inventory_city_audit.json",
+      "bytes": 468,
+      "sha256": "5ee309b25ae9b0aa5ea6f0f943b0528b874cfa6bea3d9fa545002f718fbf2d5d"
+    },
+    {
+      "path": "data/interim/study/lockers.json",
+      "bytes": 119751,
+      "sha256": "eaf410123dcae9f5490d424fc28932bba43f3b83cc1f750641a04ee397dd35f3"
+    },
+    {
+      "path": "data/interim/study/map_context_boundary.geojson",
+      "bytes": 63009,
+      "sha256": "11851b898680af523b770fa80753805e23ac881ccd746a4b5343204c32d8d764"
+    },
+    {
+      "path": "data/interim/study/map_extract_summary.json",
+      "bytes": 3871,
+      "sha256": "bb192f51e1a2c20b39064aaa8796b2a601514c1aced27f2b1b93f5c447cb1b0a"
+    },
+    {
+      "path": "data/interim/study/neighborhoods.json",
+      "bytes": 255579,
+      "sha256": "8b677673c00fab954be093924a67b9c1381d8f67d0eb8ede9424f11e1955f7bb"
+    },
+    {
+      "path": "data/interim/study/osm_lockers.geojsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/interim/study/snapshot_manifest.json",
+      "bytes": 11677,
+      "sha256": "c4777cce0ad3eb2890c104a7716059217ee5c64b80d46c01d917c67a68e12bab"
+    },
+    {
+      "path": "data/interim/study/source_manifest.json",
+      "bytes": 2098,
+      "sha256": "f36328e38be6734af3f7e75b24f2fbf30e3e3d9602c013cc5d6601e424c671f8"
+    },
+    {
+      "path": "data/interim/study/streets.geojsonl",
+      "bytes": 59669474,
+      "sha256": "3900b736cba6363d193ee9b2f3070f60f87b09698257f9c20c3548f2be64ec71"
+    },
+    {
+      "path": "data/interim/study/validation.json",
+      "bytes": 814,
+      "sha256": "3d91fefd69334aa37cfe913cc7de5bea46e73c987872edfc1bcf80e629ca56e5"
+    },
+    {
+      "path": "data/processed/analysis/baseline/baseline.json",
+      "bytes": 17014,
+      "sha256": "8719722e664ad7166f78f3fc4a4ec9a2f623628e22cbb86d9603e28091b9e12f"
+    },
+    {
+      "path": "data/processed/analysis/baseline/block_coverage.json",
+      "bytes": 3913086,
+      "sha256": "2410383fa1197520614d8fd0df521dd78c759984d14c6b5896cdc5ed1762131d"
+    },
+    {
+      "path": "data/processed/analysis/baseline/locker_access_review.json",
+      "bytes": 116847,
+      "sha256": "7a8dc7aa678eb3dbfbd2cc89dd5fed24b8f456b6f1aaf9f72272c0cce97fad88"
+    },
+    {
+      "path": "data/processed/analysis/baseline/neighborhood_coverage.json",
+      "bytes": 379311,
+      "sha256": "4aced876d7d5364430d4becae97bf065da909f822a84cdb9be5e4f4dd8fc6c7c"
+    },
+    {
+      "path": "data/processed/analysis/baseline/route_review_queue.json",
+      "bytes": 4138,
+      "sha256": "6c68107be6c195e721a57fb027d09bb32e0e0064eb4cf02f674d8f3409fd42ee"
+    },
+    {
+      "path": "data/processed/analysis/baseline/validation.json",
+      "bytes": 621,
+      "sha256": "896fc16919bfccfd31d8c608702e3354260ceb2f1d9e803857b94c90930594aa"
+    },
+    {
+      "path": "data/processed/analysis/candidates/candidate_route_distances.npz",
+      "bytes": 495722,
+      "sha256": "0d061148a90d517c11cc4e3444dabd1f03a36bb5f8c5a09ea5f2ae6cccbe511c"
+    },
+    {
+      "path": "data/processed/analysis/candidates/primary_portfolio_coverage.npz",
+      "bytes": 69641,
+      "sha256": "826808b1504cee2d23d000119ba1063011335028d95c7adfbb862cfc5e6b86ed"
+    },
+    {
+      "path": "data/processed/analysis/candidates/scored_candidates.json",
+      "bytes": 597365,
+      "sha256": "40336365a108db81b7596dcbb2b9400c3fbe66cba3a2fff7cbf36563ab870ee8"
+    },
+    {
+      "path": "data/processed/analysis/candidates/screening_audit.json",
+      "bytes": 408514,
+      "sha256": "64ef4dd6a150a6d3dbf7751da6b207d39e9d03560026227c931368e479ecd2c0"
+    },
+    {
+      "path": "data/processed/analysis/candidates/shortlist.json",
+      "bytes": 28384,
+      "sha256": "6242ce2b0f4afbeab889f58fa56f79f7e47c1f2c30e8599b59f43ae35d3e638c"
+    },
+    {
+      "path": "data/processed/analysis/candidates/validation.json",
+      "bytes": 555,
+      "sha256": "8f5343cee902304cc3a14d18f3c05442019731bd6e7b4fe1927454301c187aff"
+    },
+    {
+      "path": "data/processed/analysis/current_export.json",
+      "bytes": 195,
+      "sha256": "2d822bf35de077a5150da4012c1fcc0058d2e6c28047608fd1b66317aebcc4c8"
+    },
+    {
+      "path": "data/processed/analysis/inputs/1640fa1fbe7cb66f8c529d4c0687244065440b730aa96bee4d15dacbb5f282e8/barriers.geojsonl",
+      "bytes": 2922987,
+      "sha256": "27d61a353dd62b4da4fb99f0ec0ae5fd4d963793d6c8d1a2ff6d311f8ef1015b"
+    },
+    {
+      "path": "data/processed/analysis/inputs/1640fa1fbe7cb66f8c529d4c0687244065440b730aa96bee4d15dacbb5f282e8/detroit_blockgroups.geojson",
+      "bytes": 1174865,
+      "sha256": "bbb61d78739085816aa3c01a24924d09cd96737025814e45d0ccc37c103320ed"
+    },
+    {
+      "path": "data/processed/analysis/inputs/1640fa1fbe7cb66f8c529d4c0687244065440b730aa96bee4d15dacbb5f282e8/detroit_blocks2020.json",
+      "bytes": 1696995,
+      "sha256": "2669e99b3570663d3a4f58f5a9fef1095927f97dba163c3f1daed129c28fc39e"
+    },
+    {
+      "path": "data/processed/analysis/inputs/1640fa1fbe7cb66f8c529d4c0687244065440b730aa96bee4d15dacbb5f282e8/detroit_boundary.geojson",
+      "bytes": 78078,
+      "sha256": "eec3e831696e41586b2cefb5a2f1b88a341c648327f8e5181a2977f5b0eb7ad1"
+    },
+    {
+      "path": "data/processed/analysis/inputs/1640fa1fbe7cb66f8c529d4c0687244065440b730aa96bee4d15dacbb5f282e8/export_manifest.json",
+      "bytes": 3504,
+      "sha256": "eb0803399133b975b6cde4f3029f18cfab2d18ba502481c34a2f2c9ce0706a0a"
+    },
+    {
+      "path": "data/processed/analysis/inputs/1640fa1fbe7cb66f8c529d4c0687244065440b730aa96bee4d15dacbb5f282e8/host_pois.geojsonl",
+      "bytes": 1140789,
+      "sha256": "03b29791044a1ca0f194ec5d1263f957f1e5cae7a4821917bb8deabdde77784e"
+    },
+    {
+      "path": "data/processed/analysis/inputs/1640fa1fbe7cb66f8c529d4c0687244065440b730aa96bee4d15dacbb5f282e8/household_origins.json",
+      "bytes": 473366,
+      "sha256": "13958fa2d2ba8b1afa633b5b79aedf48834adf560d595b01aa388f6585e9d15e"
+    },
+    {
+      "path": "data/processed/analysis/inputs/1640fa1fbe7cb66f8c529d4c0687244065440b730aa96bee4d15dacbb5f282e8/lockers.json",
+      "bytes": 78198,
+      "sha256": "fd3135252ec2240c0c20071689158207db9da0b76a4e9e5e2c289ad85dd9e704"
+    },
+    {
+      "path": "data/processed/analysis/inputs/1640fa1fbe7cb66f8c529d4c0687244065440b730aa96bee4d15dacbb5f282e8/neighborhoods.json",
+      "bytes": 206829,
+      "sha256": "6e51972bde42e563f6b6cf375a9cbf94ca0743f7f093dc299fc60ba9d2bbbf36"
+    },
+    {
+      "path": "data/processed/analysis/inputs/1640fa1fbe7cb66f8c529d4c0687244065440b730aa96bee4d15dacbb5f282e8/streets.geojsonl",
+      "bytes": 59669474,
+      "sha256": "624b63b39f6c134f6aa98c81e2d09cd52b1e076f01105a8bd04e714d72d3a4f5"
+    },
+    {
+      "path": "data/processed/analysis/publication.json",
+      "bytes": 651,
+      "sha256": "013e457dc47134c191760d131773a27d1243ac4bcf8bb89b31fd4ba5ea368227"
+    },
+    {
+      "path": "data/processed/reference/baseline.json",
+      "bytes": 16001,
+      "sha256": "1409f1dfedeb7dc0def47c6965f17d88101b13453d282f8b66b060d27f312258"
+    },
+    {
+      "path": "data/processed/reference/block_coverage.json",
+      "bytes": 3913078,
+      "sha256": "016ccba15fd39dcd5f9f289167dbe045f364aa5d9e9722a09e8ae106c67e4dd1"
+    },
+    {
+      "path": "data/processed/reference/shortlist.json",
+      "bytes": 28295,
+      "sha256": "89844977bb6f45235877eea58983f2bbd0c82f838e7645ba5e6d1f4d21fc64ed"
+    },
+    {
+      "path": "data/raw/census/wayne_blocks_geometry.geojson",
+      "bytes": 24465151,
+      "sha256": "34db9b8a246208fc53e5f480b4f5d6149da7dcd846ea7accc5dc1ada8bae7b01"
+    },
+    {
+      "path": "data/raw/census/wayne_blocks_geometry.source.json",
+      "bytes": 293,
+      "sha256": "39892a997b68df54fc754225614c3fe98a98dc6dc60570081d65e0a2ae76ba89"
+    },
+    {
+      "path": "data/raw/external/acs_wayne_blockgroups.json",
+      "bytes": 1938795,
+      "sha256": "a882d6bca10eb4ba6df33f789083781b4b494403d9b34d117aa1f8dd8046ce80"
+    },
+    {
+      "path": "data/raw/external/city_acs.json",
+      "bytes": 6476,
+      "sha256": "6c0a12209bdfc825be85dd740c1304813d4f14650aefdaeef8d744bdaeedad78"
+    },
+    {
+      "path": "data/raw/external/detroit_boundary.json",
+      "bytes": 81519,
+      "sha256": "50e2b5dbe6daec12c51657fe7d54d3961a1137c465cc3c0b8cde65b8ccf59282"
+    },
+    {
+      "path": "data/raw/external/michigan_download.json",
+      "bytes": 417,
+      "sha256": "8a675e8bf1b19f1038a535e0028d8bba613215871f7448835a21232bca233ea3"
+    },
+    {
+      "path": "data/raw/external/wayne_blockgroups.json",
+      "bytes": 3471419,
+      "sha256": "d21843d12a29460ac9d2bb322939c6faec5c426c78b284a9ff56623fbfbeba40"
+    },
+    {
+      "path": "data/raw/external/wayne_blocks2020.json",
+      "bytes": 3734524,
+      "sha256": "1ab9d09abac6d7028bb11819d34234de7bb0e45588429c1bb905a249c8cddbc2"
+    },
+    {
+      "path": "data/raw/lockers/grid_0_0.json",
+      "bytes": 42988,
+      "sha256": "147dba0a6d08c3f37d7a9b4bb5a0e6e57d70023d0be03fa2f40e83c89bec974b",
+      "mtime_ns": 1796523936352823482
+    },
+    {
+      "path": "data/raw/lockers/grid_0_1.json",
+      "bytes": 43349,
+      "sha256": "1388802361d78819d5edb2bd52a399245570e3dad61a73b8b1ea5fd577921128",
+      "mtime_ns": 1796523936334128444
+    },
+    {
+      "path": "data/raw/lockers/grid_0_2.json",
+      "bytes": 43122,
+      "sha256": "a9e2c7d5933a7de5873e5216a7bcfecbd7661a06ea2076eb5751768f55148426",
+      "mtime_ns": 1796523936366284293
+    },
+    {
+      "path": "data/raw/lockers/grid_0_3.json",
+      "bytes": 17551,
+      "sha256": "2a8077eba505f070b484cdcabcbc11d79f1054953f43efa6fd9f8712bf58ccd1",
+      "mtime_ns": 1796523936726802947
+    },
+    {
+      "path": "data/raw/lockers/grid_1_0.json",
+      "bytes": 43385,
+      "sha256": "6d9a41078474e871d9de60cb996e5ac782503827d8de21a8d76c74348420d294",
+      "mtime_ns": 1796523936843892575
+    },
+    {
+      "path": "data/raw/lockers/grid_1_1.json",
+      "bytes": 43266,
+      "sha256": "031af113a34b39d6cc1a7317d4968656347216c151fd936dfbe2a205594e20b4",
+      "mtime_ns": 1796523985401583985
+    },
+    {
+      "path": "data/raw/lockers/grid_1_2.json",
+      "bytes": 43261,
+      "sha256": "57f5ada027f75faf72a2424136453f522425bb97250e721618ed3d5f476a283e",
+      "mtime_ns": 1796523936946156920
+    },
+    {
+      "path": "data/raw/lockers/grid_1_3.json",
+      "bytes": 41191,
+      "sha256": "7b23b65b83730052b41d20da955f5b1e01180ddd5ba387c525d2369eebf97008",
+      "mtime_ns": 1796523937143176553
+    },
+    {
+      "path": "data/raw/lockers/grid_2_0.json",
+      "bytes": 43558,
+      "sha256": "f5795a66fd01b2256a3d1ff93ba84cf88b6fc8a6796fa58ea4abe6d4e7d19d75",
+      "mtime_ns": 1796523937225433761
+    },
+    {
+      "path": "data/raw/lockers/grid_2_1.json",
+      "bytes": 43308,
+      "sha256": "d00290035555a7042698f18c24c864d8563115757a99768c7e4257225ba5748c",
+      "mtime_ns": 1796523937309952757
+    },
+    {
+      "path": "data/raw/lockers/grid_2_2.json",
+      "bytes": 42672,
+      "sha256": "9b075b2b89d26251dff298db16d4311c7251f2960f50a06782270da145e9a768",
+      "mtime_ns": 1796523937676612162
+    },
+    {
+      "path": "data/raw/lockers/grid_2_3.json",
+      "bytes": 43233,
+      "sha256": "b5def090770d179307b21badc8ec69d2287fd8e7dd24e83710509e391dd79efa",
+      "mtime_ns": 1796523937542486213
+    },
+    {
+      "path": "data/raw/lockers/grid_3_0.json",
+      "bytes": 43789,
+      "sha256": "d4ef4fd803ce3e96bea470e2d506e3b80555c4dadf420c919f89066fdceace3c",
+      "mtime_ns": 1796523937798978141
+    },
+    {
+      "path": "data/raw/lockers/grid_3_1.json",
+      "bytes": 43439,
+      "sha256": "ac6c56301428c44345e70600b43ef8e97de270b7ddb8c87ec9ac2ade1d3e88f0",
+      "mtime_ns": 1796523985374785694
+    },
+    {
+      "path": "data/raw/lockers/grid_3_2.json",
+      "bytes": 42685,
+      "sha256": "fab5e11737919d616b1d7f43746db0247165569b8cc2c3ecf1333e752125c2f6",
+      "mtime_ns": 1796523938109943174
+    },
+    {
+      "path": "data/raw/lockers/grid_3_3.json",
+      "bytes": 43143,
+      "sha256": "cf8776d74503ba49d76ed4034a7ffc34ea8cf32bb4bf8ae5a5b25415a911b891",
+      "mtime_ns": 1796523938161603627
+    },
+    {
+      "path": "data/raw/lockers/offset_0_0.json",
+      "bytes": 42867,
+      "sha256": "c7937c0886e8546954d1c394ae9eb0663f870b7a2c3a10e4b2055bd54dd391ed",
+      "mtime_ns": 1796523938146727345
+    },
+    {
+      "path": "data/raw/lockers/offset_0_1.json",
+      "bytes": 43402,
+      "sha256": "d7f606c8e402a6d5255da2f6284fa3e5539ac7c52db7e8d8c8333c0a1f94fb91",
+      "mtime_ns": 1796523938453740292
+    },
+    {
+      "path": "data/raw/lockers/offset_0_2.json",
+      "bytes": 39156,
+      "sha256": "a28a425311ccba033aae3f235649bca89392bdf1b34e1c89f5c1869499a59314",
+      "mtime_ns": 1796523938513952739
+    },
+    {
+      "path": "data/raw/lockers/offset_1_0.json",
+      "bytes": 43176,
+      "sha256": "f19e4818057e4f1d793148ba5593e9577e2675c505cb72db010a8ef37fbe6cdf",
+      "mtime_ns": 1796523938516842306
+    },
+    {
+      "path": "data/raw/lockers/offset_1_1.json",
+      "bytes": 43216,
+      "sha256": "1284840f08c58ab20eb67b71f0c73778de19f092cde2bc80c687cd26894e8276",
+      "mtime_ns": 1796523938856980706
+    },
+    {
+      "path": "data/raw/lockers/offset_1_2.json",
+      "bytes": 43138,
+      "sha256": "3cb79427ef6cca6a9e8a122283dc496eae51dd0eadd0e676e1a429eb159c20e2",
+      "mtime_ns": 1796523938854122639
+    },
+    {
+      "path": "data/raw/lockers/offset_2_0.json",
+      "bytes": 43194,
+      "sha256": "575bec44a500dea79f1c83ac72b15c2347fb05097824fecab31eef66ec6443a2",
+      "mtime_ns": 1796523938874641598
+    },
+    {
+      "path": "data/raw/lockers/offset_2_1.json",
+      "bytes": 43070,
+      "sha256": "dd66448c5f27d7c74758857ca75b6873a2eadf2d2e8374bd514bbb11dd9a9ecf",
+      "mtime_ns": 1796523939318151695
+    },
+    {
+      "path": "data/raw/lockers/offset_2_2.json",
+      "bytes": 42854,
+      "sha256": "99d1d1f612982ea201b274bbb91aa3d196f7218c615e14b9a9f917843823d93a",
+      "mtime_ns": 1796523939332375740
+    },
+    {
+      "path": "data/raw/lockers/summary.json",
+      "bytes": 1803,
+      "sha256": "0cdcce53cdda9f93a48e22821726180f345fba0cc8afd3d0c43ea80edeb5b403",
+      "mtime_ns": 1796526877192069908
+    },
+    {
+      "path": "data/raw/lockers/verify_0_0.json",
+      "bytes": 43129,
+      "sha256": "fe6cd0ea44ac2fcfd9b81d651ce6570710a11165c4ee964e95d219d73c9262b6",
+      "mtime_ns": 1796524038377027723
+    },
+    {
+      "path": "data/raw/lockers/verify_0_1.json",
+      "bytes": 43154,
+      "sha256": "7674855945173e65c21564b8d0b2f9e1235771a9739009c81fff569f2f2ba090",
+      "mtime_ns": 1796524038384593695
+    },
+    {
+      "path": "data/raw/lockers/verify_0_2.json",
+      "bytes": 43663,
+      "sha256": "b3f0b370ae8d84af9b8a2b96ceac6f53e09e233e99db28ae5d342c2a51cff796",
+      "mtime_ns": 1796524038370974387
+    },
+    {
+      "path": "data/raw/lockers/verify_0_3.json",
+      "bytes": 17551,
+      "sha256": "64f752b7be561006cd9d5cf705fe02111ddb5f0b08125ea3b9e3a23e528a6226",
+      "mtime_ns": 1796524038758862321
+    },
+    {
+      "path": "data/raw/lockers/verify_1_0.json",
+      "bytes": 43579,
+      "sha256": "4bc68aac0f8ecd48497279059629c2c65c0a1fd3b22ba1b76b676808c27cc37e",
+      "mtime_ns": 1796524038826505200
+    },
+    {
+      "path": "data/raw/lockers/verify_1_1.json",
+      "bytes": 43240,
+      "sha256": "aca4386cb732e44fdd82ec97fd8a5d1cfad5d92ff5345bc4c5e064702e1f114c",
+      "mtime_ns": 1796524038945021757
+    },
+    {
+      "path": "data/raw/lockers/verify_1_2.json",
+      "bytes": 43189,
+      "sha256": "1d1f2b750e5becb87d11873482e6c0dfcaebcc2ca7885704c1bce90b015b920c",
+      "mtime_ns": 1796524039151525365
+    },
+    {
+      "path": "data/raw/lockers/verify_1_3.json",
+      "bytes": 38992,
+      "sha256": "aa9a551447e2eeb483a553d7723dbbb4cebcff6a52db2f7c9f8828d2ca81e1fa",
+      "mtime_ns": 1796524039210525794
+    },
+    {
+      "path": "data/raw/lockers/verify_2_0.json",
+      "bytes": 43447,
+      "sha256": "8220e066a448e2e0c2dc6fdeec7818cb325fe96c8f86e78fd40dffad57ec6ce8",
+      "mtime_ns": 1796524039303034628
+    },
+    {
+      "path": "data/raw/lockers/verify_2_1.json",
+      "bytes": 43197,
+      "sha256": "8f94b4ca8454ff0da935e39fe75f912b1d9747ab4e90278d0a97282e5bfb5d23",
+      "mtime_ns": 1796524039538129908
+    },
+    {
+      "path": "data/raw/lockers/verify_2_2.json",
+      "bytes": 42604,
+      "sha256": "3b8c7b032095923749578a8fd47ea61f79764a8f84f88d71403ebfb3f1ac0122",
+      "mtime_ns": 1796524059830733146
+    },
+    {
+      "path": "data/raw/lockers/verify_2_3.json",
+      "bytes": 43268,
+      "sha256": "2e418cf53afa2d8bfd38c777f436d039320c5c1d8a541894ccc23e9fb6f0264f",
+      "mtime_ns": 1796524039691969457
+    },
+    {
+      "path": "data/raw/lockers/verify_3_0.json",
+      "bytes": 43546,
+      "sha256": "176a44f491f24da1a75d69eed2d0dc580fd9baf32367975d59100b4af8f30112",
+      "mtime_ns": 1796524039796632795
+    },
+    {
+      "path": "data/raw/lockers/verify_3_1.json",
+      "bytes": 43246,
+      "sha256": "f3a4018e2b6f5f1a6a36ec37de38f4023e69409045afb1866262e1877d32737b",
+      "mtime_ns": 1796524039884730218
+    },
+    {
+      "path": "data/raw/lockers/verify_3_2.json",
+      "bytes": 42721,
+      "sha256": "5fa3228128e1e9c78b4b1c0eb6234438e10d082d546b449dc6b1b45e7da6cad5",
+      "mtime_ns": 1796524040403266254
+    },
+    {
+      "path": "data/raw/lockers/verify_3_3.json",
+      "bytes": 43128,
+      "sha256": "631b8bf1bbeb0c0c5670721539b10a2a9722235df13037b441b38520c6626913",
+      "mtime_ns": 1796524040157933975
+    },
+    {
+      "path": "reports/baseline/baseline_map.png",
+      "bytes": 389759,
+      "sha256": "66ea45e851eb90cf233da794c9c94312796395adfbabb890a877ac375cb40edd"
+    },
+    {
+      "path": "reports/baseline/baseline_report.html",
+      "bytes": 6859,
+      "sha256": "6edb5e3e52ea9b152ce2df5b5be73ed316168c824a0b837cb80bdcf758a80f15"
+    },
+    {
+      "path": "reports/baseline/sensitivity.png",
+      "bytes": 62519,
+      "sha256": "c1a010e7a13fa59daca3462cea67f7f79d8d12c07b2ce976f89e2e67afb369b5"
+    },
+    {
+      "path": "reports/candidates/portfolio_gain.png",
+      "bytes": 46870,
+      "sha256": "07f5bac372dce0e110b143223984386231032170bc9197a8788e05ca7a9a9901"
+    },
+    {
+      "path": "reports/candidates/report.html",
+      "bytes": 7994,
+      "sha256": "ac101f2406c5ecb17821d5594f73204bb7ef8d45ce92629d97db1a0a652c885f"
+    },
+    {
+      "path": "reports/candidates/shortlist_map.png",
+      "bytes": 121039,
+      "sha256": "e689fa7a4e74c28267db25f090780895327e3dded075d4af237b0bbe6217cb72"
+    },
+    {
+      "path": "reports/figures/02_expansion_map.png",
+      "bytes": 578566,
+      "sha256": "084bc68e18c603f4f11f804fc0d036821708fb60addb264c5c6b44aef4228919"
+    },
+    {
+      "path": "reports/figures/03_portfolio_value.png",
+      "bytes": 108894,
+      "sha256": "3cbae8a0ee0c8aa8bbd32825857ffca56685e9e51b4a16ee87e662124611c3b1"
+    },
+    {
+      "path": "reports/figures/04_sensitivity.png",
+      "bytes": 119745,
+      "sha256": "1a10e319840ecd455accabed9e483f2f4cb5892f176e69ac1a493b1190b74c08"
+    },
+    {
+      "path": "reports/figures/05_household_method.png",
+      "bytes": 70905,
+      "sha256": "4fbe094ad8d0149a69a47631c7dde011ee6fa0563afe4343e3fdb38ed4209903"
+    },
+    {
+      "path": "reports/figures/06_candidate_screening.png",
+      "bytes": 75537,
+      "sha256": "885e5beecdc9fd99b179028807d14146426a11c0b2a7fb352af60502003b6932"
+    },
+    {
+      "path": "reports/figures/07_pipeline.png",
+      "bytes": 174944,
+      "sha256": "4689ab4bd40ae6c89181f77bccbe52d08988aae987b51f809fe1cd7155c1b518"
+    },
+    {
+      "path": "reports/figures/08_source_schema.png",
+      "bytes": 315249,
+      "sha256": "8bf26205470bdbef7efe9cd4b5dfcdb61c1bdc8e9257ac5de0d481440c96092c"
+    },
+    {
+      "path": "reports/figures/09_analysis_schema.png",
+      "bytes": 439575,
+      "sha256": "4358a31c32bb35742cbac3d293acee1c44708f1f38f6cf1da86625e52a3472be"
+    },
+    {
+      "path": "reports/figures/10_walking_route.png",
+      "bytes": 130226,
+      "sha256": "14c163a81c9af6b4d06b1c1857646bc7b5574198ef88fa98dbf25108eb97812e"
+    },
+    {
+      "path": "reports/figures/report_metrics.json",
+      "bytes": 4432,
+      "sha256": "6767d0656039c8c86418923ba921c9ee3c68200c15427f41fd87eabe0fdf1e5b"
+    },
+    {
+      "path": "reports/origin_sensitivity/block_sizes.json",
+      "bytes": 2870617,
+      "sha256": "077b56f1680ce3eb7dfb87171995f5ece13b22d61f7d3618099f5183079e0d73"
+    },
+    {
+      "path": "reports/origin_sensitivity/block_sizes.png",
+      "bytes": 46634,
+      "sha256": "8a15c3ff73bd193917522f667a8c751213aecd3c344a8d89f4ef8a729736b6c7"
+    },
+    {
+      "path": "reports/origin_sensitivity/neighborhood_stability.json",
+      "bytes": 176744,
+      "sha256": "d2b35efcb13fc95863c96b9081ef84b273c9318598fd092275ced6bae2fb2425"
+    },
+    {
+      "path": "reports/origin_sensitivity/origin_sensitivity.png",
+      "bytes": 57705,
+      "sha256": "99a94d720ac502fb955b0c76b9f4adbea2a977adba571d1bba9d3a2399a5a550"
+    },
+    {
+      "path": "reports/origin_sensitivity/report.html",
+      "bytes": 4555,
+      "sha256": "3895c83dfd26d2e03161335ff9b8a17f986c122238acf5ce47b6442914104664"
+    },
+    {
+      "path": "reports/origin_sensitivity/sensitivity.json",
+      "bytes": 17210,
+      "sha256": "362c9c8f323cb296d7d011139eb9f9fbd3dc35947829b269420adb6232883ec3"
+    },
+    {
+      "path": "reports/validation/dbt_build.json",
+      "bytes": 8504,
+      "sha256": "710121fc3c810df83a2d7c26cdda51552c909cb43eb147a011ba66ad73039d78"
+    },
+    {
+      "path": "reports/validation/dbt_regression.json",
+      "bytes": 617,
+      "sha256": "8ec1a107d67ba33468cb486621ebe909f8cd985831e81733effe63e7b87d6a31"
+    },
+    {
+      "path": "reports/validation/ingestion.json",
+      "bytes": 1032,
+      "sha256": "38c8bb299c3b5d39ae66cc4fe6b068f017c9395ef2c101c93612640e202e237e"
+    },
+    {
+      "path": "reports/validation/locker_collection.json",
+      "bytes": 1421,
+      "sha256": "61cdf3815e3f1c987eb15607c0ce4d9c47cf92ee025f169a91b3159477edcf85"
+    },
+    {
+      "path": "reports/validation/spatial_ingestion.json",
+      "bytes": 1853,
+      "sha256": "10e61587c302e33f16fa0ee89ab3a4ede20db966cc5dd660060096546e393ce8"
+    },
+    {
+      "path": "reports/validation/workflow.json",
+      "bytes": 728,
+      "sha256": "809b5813448d7fedf10a7229d5d3a9dc2df7d2e0bd26fd9c9431489be3da2b1b"
+    }
+  ]
+}

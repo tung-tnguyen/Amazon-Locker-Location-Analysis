@@ -1,0 +1,4426 @@
+[
+  {
+    "id": "39376551",
+    "name": "Amazon Locker - Katelynn",
+    "longitude": -83.27195,
+    "latitude": 42.293152,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Dearborn",
+    "postal_code": "48124-2591",
+    "address": [
+      "7-Eleven",
+      "2600 S Telegraph Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store.  Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "64117591",
+    "name": "Amazon Locker - Baldo",
+    "longitude": -83.259944,
+    "latitude": 42.301422,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Dearborn",
+    "postal_code": "48124",
+    "address": [
+      "Staples",
+      "23131 Michigan Ave",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "9:00 AM - 7:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "10:00 AM - 6:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "73257951",
+    "name": "Amazon Locker - Desierto",
+    "longitude": -83.286897,
+    "latitude": 42.341356,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "DEARBORN HEIGHTS",
+    "postal_code": "48127",
+    "address": [
+      "PRO CELL - 25306 W WARREN ST",
+      "25306 W WARREN ST",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "10:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "10:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "10:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "10:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "10:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "10:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "CLOSED"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "53985001",
+    "name": "Amazon Locker - Login",
+    "longitude": -83.231331,
+    "latitude": 42.2706,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Dearborn Heights",
+    "postal_code": "48125-3155",
+    "address": [
+      "7-Eleven",
+      "5697 PELHAM",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "70547151",
+    "name": "Amazon Locker - Biome",
+    "longitude": -83.258217,
+    "latitude": 42.254474,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "TAYLOR",
+    "postal_code": "48180",
+    "address": [
+      "Family Dollar - 24851",
+      "22635 ECORSE RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "54390271",
+    "name": "Amazon Locker - Babu",
+    "longitude": -83.264458,
+    "latitude": 42.197987,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Taylor",
+    "postal_code": "48180-5227",
+    "address": [
+      "I Fix Taylor",
+      "23700 Eureka Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "10:00 AM - 7:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "10:00 AM - 7:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "10:00 AM - 7:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "10:00 AM - 7:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "10:00 AM - 7:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "10:00 AM - 7:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "10:00 AM - 6:00 PM"
+      }
+    ],
+    "directions": "You will find the locker left of the entrance."
+  },
+  {
+    "id": "43993321",
+    "name": "Amazon Locker - Credence",
+    "longitude": -83.1863052,
+    "latitude": 42.2829519,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Melvindale",
+    "postal_code": "48122-1572",
+    "address": [
+      "7-Eleven",
+      "18210 ALLEN RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker outside the Store.."
+  },
+  {
+    "id": "54241061",
+    "name": "Amazon Locker - Berrian",
+    "longitude": -83.2926244,
+    "latitude": 42.3257989,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Dearborn Heights",
+    "postal_code": "48127-2934",
+    "address": [
+      "Greenland Market",
+      "25853 Ford Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside the store."
+  },
+  {
+    "id": "49219941",
+    "name": "Amazon Locker - Pacifist",
+    "longitude": -83.1713511,
+    "latitude": 42.2488541,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Lincoln Park",
+    "postal_code": "48146-2604",
+    "address": [
+      "7-Eleven",
+      "1010 SOUTHFIELD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker outside the Store.."
+  },
+  {
+    "id": "75650021",
+    "name": "Amazon Locker - Depot",
+    "longitude": -83.2364708,
+    "latitude": 42.335059,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Dearborn heights",
+    "postal_code": "48127",
+    "address": [
+      "Everfresh Market\u00a0 - 20125 Ann Arbor Trail\u00a0",
+      "20125 Ann Arbor Trail\u00a0",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "49241611",
+    "name": "Amazon Locker - Heptathlon",
+    "longitude": -83.274079,
+    "latitude": 42.357396,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Redford Twp",
+    "postal_code": "48239-1220",
+    "address": [
+      "7-Eleven",
+      "8834 TELEGRAPH",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker outside the store.."
+  },
+  {
+    "id": "75373651",
+    "name": "Amazon Locker - Hathor",
+    "longitude": -83.3322234,
+    "latitude": 42.3253122,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Garden City",
+    "postal_code": "48135",
+    "address": [
+      "Everfresh Market\u00a0 - 29447 Ford Rd\u00a0",
+      "29447 Ford Rd\u00a0",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "46709581",
+    "name": "Amazon Locker - Certification",
+    "longitude": -83.215638,
+    "latitude": 42.358233,
+    "within_detroit_city": true,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635472002"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48228-1926",
+    "address": [
+      "Shell Gas Station",
+      "17690 Joy Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker at Shell Gas Station; inside to the right of the entrance; near the ice machine; on the ground level"
+  },
+  {
+    "id": "45685621",
+    "name": "Amazon Locker - Station",
+    "longitude": -83.200645,
+    "latitude": 42.213209,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Southgate",
+    "postal_code": "48195-2446",
+    "address": [
+      "7-Eleven",
+      "14515 Northline Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "46438271",
+    "name": "Amazon Locker - Flour",
+    "longitude": -83.349896,
+    "latitude": 42.3245176,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Garden City",
+    "postal_code": "48135-1825",
+    "address": [
+      "7-Eleven",
+      "2250 Merriman Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "40409361",
+    "name": "Amazon Locker - Fukuoka",
+    "longitude": -83.3309602,
+    "latitude": 42.3397108,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Garden City",
+    "postal_code": "48135-2144",
+    "address": [
+      "7-Eleven",
+      "29331 Warren Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "54302181",
+    "name": "Amazon Locker - Ramine",
+    "longitude": -83.1160501,
+    "latitude": 42.3306979,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635259002"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48210-3044",
+    "address": [
+      "Prince Valley Market",
+      "5931 Michigan Ave",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "7:30 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "7:30 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "7:30 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "7:30 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "7:30 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "7:30 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "7:30 AM - 8:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store, right upon entrance."
+  },
+  {
+    "id": "56674151",
+    "name": "Amazon Locker - Shir",
+    "longitude": -83.3113459,
+    "latitude": 42.3129969,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Garden City",
+    "postal_code": "48135",
+    "address": [
+      "Loud Cloudz",
+      "223 INKSTER RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "11:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "11:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "11:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "11:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "11:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "11:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "11:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "58241341",
+    "name": "Amazon Locker - Ruling",
+    "longitude": -83.1767891,
+    "latitude": 42.2515531,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Lincoln Park",
+    "postal_code": "48146-1904",
+    "address": [
+      "Save-A-Lot",
+      "1716 Fort St",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "9:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "9:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "9:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "9:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "9:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "9:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "9:00 AM - 7:00 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "53968221",
+    "name": "Amazon Locker - Soldier",
+    "longitude": -83.146553,
+    "latitude": 42.30179,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Dearborn",
+    "postal_code": "48120-1581",
+    "address": [
+      "EZ PAY",
+      "10547 Dix",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "10:00 AM - 6:45 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "10:00 AM - 6:45 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "10:00 AM - 6:45 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "10:00 AM - 6:45 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "10:00 AM - 6:45 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "10:00 AM - 5:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "10:00 AM - 5:00 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "49940371",
+    "name": "Amazon Locker - Anibal",
+    "longitude": -83.0800273,
+    "latitude": 42.3176444,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635211002"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48216-2048",
+    "address": [
+      "AMBASSADOR DUTY FREE",
+      "3400 W Fort St",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the building along the wall adjacent to the restrooms and the ATM."
+  },
+  {
+    "id": "70528971",
+    "name": "Amazon Locker - Juice",
+    "longitude": -83.1523361,
+    "latitude": 42.2434833,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "ECORSE",
+    "postal_code": "48229",
+    "address": [
+      "Family Dollar",
+      "174 SOUTHFIELD RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "50149441",
+    "name": "Amazon Locker - Drin",
+    "longitude": -83.126099,
+    "latitude": 42.331364,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635258002"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48210-2826",
+    "address": [
+      "Adalupana Mkt Gualalup    -   Garden Fresh Market Place",
+      "6680 Michigan Ave",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside of the store."
+  },
+  {
+    "id": "65147281",
+    "name": "Amazon Locker - Marlen",
+    "longitude": -83.1228242,
+    "latitude": 42.3784323,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635314002"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48206",
+    "address": [
+      "Food Farm Market",
+      "11550 DEXTER AVE",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 8:30 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 8:30 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 8:30 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 8:30 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 8:30 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 8:30 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:30 AM - 8:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "70473441",
+    "name": "Amazon Locker - Discourse",
+    "longitude": -83.1939956,
+    "latitude": 42.2466988,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "LINCOLN PARK",
+    "postal_code": "48146",
+    "address": [
+      "Family Dollar - 21271",
+      "2617 A DIX HWY",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "40408331",
+    "name": "Amazon Locker - Abram",
+    "longitude": -83.193695,
+    "latitude": 42.198875,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Southgate",
+    "postal_code": "48195-2059",
+    "address": [
+      "7-Eleven",
+      "13913 Eureka Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "81038371",
+    "name": "Amazon Locker - Cahir",
+    "longitude": -83.045846,
+    "latitude": 42.331149,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635172002"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48226",
+    "address": [
+      "First National Building",
+      "660 Woodward Avenue",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "6:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "6:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "6:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "6:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "6:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "6:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "7:00 AM - 5:00 PM"
+      }
+    ],
+    "directions": "You will find the amazon pickup point inside and through the front entry on Cadillac Sq. Between Central Kitchen + Bar and Roasting Plant coffee shop. Placement is straight ahead in mailroom area."
+  },
+  {
+    "id": "58922021",
+    "name": "Amazon Locker - Alsap",
+    "longitude": -83.0318635,
+    "latitude": 42.3391071,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635170001"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48207-2958",
+    "address": [
+      "Lafayette Foods",
+      "1565 E Lafayette St",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside the store."
+  },
+  {
+    "id": "66349951",
+    "name": "Amazon Locker - Dalian",
+    "longitude": -83.0975426,
+    "latitude": 42.3185727,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635233002"
+    ],
+    "city_label": "DETROIT",
+    "postal_code": "48209",
+    "address": [
+      "Family Dollar",
+      "4645 W VERNOR HIGHWAY",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "49940301",
+    "name": "Amazon Locker - Rhae",
+    "longitude": -83.0063311,
+    "latitude": 42.3933845,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635057005"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48213",
+    "address": [
+      "Farmer John Food Center",
+      "9731 Harper Ave",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside the store.."
+  },
+  {
+    "id": "70506821",
+    "name": "Amazon Locker - Chopstick",
+    "longitude": -83.078212,
+    "latitude": 42.378384,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635119002"
+    ],
+    "city_label": "DETROIT",
+    "postal_code": "48202",
+    "address": [
+      "Family Dollar",
+      "8500 WOODWARD AVE",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "7:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "7:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "7:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "7:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "7:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "7:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "7:00 AM - 8:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "48351261",
+    "name": "Amazon Locker - Paradiso",
+    "longitude": -83.0969968,
+    "latitude": 42.4084129,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Highland Park",
+    "postal_code": "48203-2936",
+    "address": [
+      "Glory Super Market",
+      "14100 Woodward Ave.",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "56646721",
+    "name": "Amazon Locker - Accursio",
+    "longitude": -82.9196284,
+    "latitude": 42.3974153,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Grosse Pointe",
+    "postal_code": "48230-6228",
+    "address": [
+      "Staples",
+      "17410 Mack Ave",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "9:00 AM - 7:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "10:00 AM - 6:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store, right upon entrance.. Use your smartphone to pick up from this locker."
+  },
+  {
+    "id": "49347491",
+    "name": "Amazon Locker - Sleigh",
+    "longitude": -82.9710177,
+    "latitude": 42.3652564,
+    "within_detroit_city": true,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635137002"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48214-3301",
+    "address": [
+      "Parkway Foods",
+      "11250 E Jefferson Ave",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "9:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "9:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "9:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "9:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "9:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "9:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "9:00 AM - 6:00 PM"
+      }
+    ],
+    "directions": "You will find the locker at Parkway Foods; inside to the right of the right entrance; near the pharmacy; on the ground level"
+  },
+  {
+    "id": "66464881",
+    "name": "Amazon Locker - Allie",
+    "longitude": -83.230255,
+    "latitude": 42.343406,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635459001"
+    ],
+    "city_label": "DETROIT",
+    "postal_code": "48228",
+    "address": [
+      "Family Dollar",
+      "19340 W WARREN AVENUE",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "49646331",
+    "name": "Amazon Locker - Vasyl",
+    "longitude": -83.2765798,
+    "latitude": 42.3622941,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Detroit",
+    "postal_code": "48239-1223",
+    "address": [
+      "Sun Valley Supermarket",
+      "9291 Telegraph Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store, opposite of the entrance."
+  },
+  {
+    "id": "64114141",
+    "name": "Amazon Locker - Dela",
+    "longitude": -83.220095,
+    "latitude": 42.371896,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635471002"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48228",
+    "address": [
+      "Advance America",
+      "18345 PLYMOUTH RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "51166481",
+    "name": "Amazon Locker - Balanced",
+    "longitude": -83.3216439,
+    "latitude": 42.3255509,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Garden City",
+    "postal_code": "48135-2843",
+    "address": [
+      "Speedway",
+      "28451 Ford Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the building.."
+  },
+  {
+    "id": "56470691",
+    "name": "Amazon Locker - Ilhan",
+    "longitude": -83.1779059,
+    "latitude": 42.3943815,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635371001"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48227-3668",
+    "address": [
+      "Imperial Fresh",
+      "14424 Schaefer Hwy",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store against front wall to the right of exit doors."
+  },
+  {
+    "id": "70506841",
+    "name": "Amazon Locker - Surname",
+    "longitude": -83.179568,
+    "latitude": 42.405045,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635370002"
+    ],
+    "city_label": "DETROIT",
+    "postal_code": "48227",
+    "address": [
+      "Family Dollar",
+      "15495 SCHAEFER HWY",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "74811201",
+    "name": "Amazon Locker - Colombo",
+    "longitude": -83.181165,
+    "latitude": 42.430929,
+    "within_detroit_city": true,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635394003"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48235",
+    "address": [
+      "Gasso Group 13635 W 7 Mile Rd",
+      "13635 W 7 MILE RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "75437851",
+    "name": "Amazon Locker - Corey",
+    "longitude": -83.023849,
+    "latitude": 42.441569,
+    "within_detroit_city": true,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635051001"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48234",
+    "address": [
+      "Gasso Group 19900 Van Dyke",
+      "19900 Van Dyke Avenue",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "59395991",
+    "name": "Amazon Locker - Dundrome",
+    "longitude": -83.083405,
+    "latitude": 42.46225,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Warren",
+    "postal_code": "48091-1818",
+    "address": [
+      "All Over Media",
+      "23008 Dequindre Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker outside the store, right of the entrance.."
+  },
+  {
+    "id": "51622061",
+    "name": "Amazon Locker - Livia",
+    "longitude": -83.0817092,
+    "latitude": 42.4464359,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635068002"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48234-1008",
+    "address": [
+      "Imperial Fresh Markets",
+      "1940 E 8 Mile Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      }
+    ],
+    "directions": "You will find the locker in the stores interior."
+  },
+  {
+    "id": "64112071",
+    "name": "Amazon Locker - Marcela",
+    "longitude": -82.9342671,
+    "latitude": 42.4506942,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Eastpointe",
+    "postal_code": "48021",
+    "address": [
+      "Gasso Group",
+      "18095 E 8 Mile Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "58718731",
+    "name": "Amazon Locker - Efficient",
+    "longitude": -82.9852773,
+    "latitude": 42.4642362,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Warren",
+    "postal_code": "48089-2606",
+    "address": [
+      "7-Eleven",
+      "23012 SCHOENHERR",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store.. Locker hours are subject to the locations Holiday hours."
+  },
+  {
+    "id": "65003471",
+    "name": "Amazon Locker - D\u00e1til",
+    "longitude": -82.978553,
+    "latitude": 42.4369178,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635034001"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48205",
+    "address": [
+      "MIKE'S FRESH MARKET",
+      "14383 Gratiot",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "79373601",
+    "name": "Amazon Locker - Oracle",
+    "longitude": -82.972544,
+    "latitude": 42.464616,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "warren",
+    "postal_code": "48089",
+    "address": [
+      "14463 E",
+      "14463 E 9 MILE Road",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside the building, to the right of the entrance."
+  },
+  {
+    "id": "49242141",
+    "name": "Amazon Locker - Keel",
+    "longitude": -82.9167276,
+    "latitude": 42.4512101,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Saint Clair Shores",
+    "postal_code": "48080-2204",
+    "address": [
+      "LA Fitness",
+      "20701 E 8 Mile Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "5:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "5:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "5:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "5:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "5:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 7:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 7:00 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the building, on the front side, right of the entrance. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "70732741",
+    "name": "Amazon Locker - Ligand",
+    "longitude": -83.0286814,
+    "latitude": 42.4634027,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "WARREN",
+    "postal_code": "48091",
+    "address": [
+      "Family Dollar - 24564",
+      "7517 E 9 MILE RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "54420781",
+    "name": "Amazon Locker - Elom",
+    "longitude": -83.241493,
+    "latitude": 42.430459,
+    "within_detroit_city": true,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635410001"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48219",
+    "address": [
+      "Apollo Supermarket",
+      "20250 W 7 Mile Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside, right of the entrance.."
+  },
+  {
+    "id": "51538761",
+    "name": "Amazon Locker - Leavitt",
+    "longitude": -83.2238142,
+    "latitude": 42.4026028,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635429001"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48223-2318",
+    "address": [
+      "Royal Fresh Market",
+      "18551 GRAND RIV AVE",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the building, along the right wall immediately upon entrance."
+  },
+  {
+    "id": "51174181",
+    "name": "Amazon Locker - Sew",
+    "longitude": -83.2173789,
+    "latitude": 42.4203764,
+    "within_detroit_city": true,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635404002"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48235-3210",
+    "address": [
+      "GLORY SUPER MARKET",
+      "8000 W Outer Dr",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "48495981",
+    "name": "Amazon Locker - Daily",
+    "longitude": -83.2485285,
+    "latitude": 42.4431301,
+    "within_detroit_city": true,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635409003"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48219-1333",
+    "address": [
+      "Save-A-Lot",
+      "20811 W 8 Mile Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "9:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "9:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "9:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "9:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "9:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "9:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "9:00 AM - 8:00 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "70344421",
+    "name": "Amazon Locker - Liron",
+    "longitude": -83.297844,
+    "latitude": 42.399143,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "REDFORD",
+    "postal_code": "48239",
+    "address": [
+      "Family Dollar - 32509",
+      "25905 5 MILE ROAD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "61455111",
+    "name": "Amazon Locker - Poker",
+    "longitude": -83.335679,
+    "latitude": 42.413151,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Livonia",
+    "postal_code": "48152",
+    "address": [
+      "BP",
+      "17151 MIDDLEBELT RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "6:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "6:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "6:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "6:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "6:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "7:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "7:00 AM - 11:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "54392441",
+    "name": "Amazon Locker - Carn",
+    "longitude": -83.357826,
+    "latitude": 42.470859,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Farmington Hills",
+    "postal_code": "48336",
+    "address": [
+      "Farmington Hills Wine & Liquor",
+      "24233 Orchard Lake Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "10:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "10:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "10:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "10:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "10:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "10:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "10:00 AM - 10:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store along the wall to the left of the built-in coolers."
+  },
+  {
+    "id": "70282701",
+    "name": "Amazon Locker - Curse",
+    "longitude": -83.219053,
+    "latitude": 42.386428,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635433004"
+    ],
+    "city_label": "DETROIT",
+    "postal_code": "48223",
+    "address": [
+      "Family Dollar",
+      "18201 SCHOOLCRAFT",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "73412701",
+    "name": "Amazon Locker - Carmelita",
+    "longitude": -83.136952,
+    "latitude": 42.414975,
+    "within_detroit_city": true,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635302003"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48221",
+    "address": [
+      "4001 W McNichols Rd",
+      "University of Detroit Mercy",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 PM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside the Facility Operations building on the west side of the building's exterior, right of the service door. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "64966421",
+    "name": "Amazon Locker - Ciretta",
+    "longitude": -83.142469,
+    "latitude": 42.432827,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635389002"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48221",
+    "address": [
+      "MIKE'S FRESH MARKET",
+      "19195 Livernois",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "47057841",
+    "name": "Amazon Locker - Tazlina",
+    "longitude": -83.1721048,
+    "latitude": 42.4450373,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635392001"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48235-1113",
+    "address": [
+      "Exxon",
+      "12711 W 8 Mile Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside the store.."
+  },
+  {
+    "id": "644803",
+    "name": "Amazon Locker - Ganges",
+    "longitude": -83.147486,
+    "latitude": 42.460593,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Ferndale",
+    "postal_code": "48220-1269",
+    "address": [
+      "7-Eleven",
+      "1040 W 9 Mile Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store.. Locker hours are subject to the locations Holiday hours."
+  },
+  {
+    "id": "70281821",
+    "name": "Amazon Locker - Mussel",
+    "longitude": -83.199361,
+    "latitude": 42.4312623,
+    "within_detroit_city": true,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [
+      "261635397001"
+    ],
+    "city_label": "Detroit",
+    "postal_code": "48235",
+    "address": [
+      "Family Dollar - 26240",
+      "19160 GREENFIELD RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "75077861",
+    "name": "Amazon Locker - Oday",
+    "longitude": -83.0632787,
+    "latitude": 42.4614616,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Warren",
+    "postal_code": "48091",
+    "address": [
+      "Gasso Group 4126 E 9 Mile Rd",
+      "4126 E 9 MILE RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "46818461",
+    "name": "Amazon Locker - Logo",
+    "longitude": -83.026532,
+    "latitude": 42.470433,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Center Line",
+    "postal_code": "48015-1340",
+    "address": [
+      "7-Eleven",
+      "24012 VAN DYKE AVE.",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker outside the store.."
+  },
+  {
+    "id": "53192291",
+    "name": "Amazon Locker - Tolerant",
+    "longitude": -83.0844465,
+    "latitude": 42.49148,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Warren",
+    "postal_code": "48092-2864",
+    "address": [
+      "7-Eleven",
+      "27010 DEQUINDRE",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store."
+  },
+  {
+    "id": "64112831",
+    "name": "Amazon Locker - Dya",
+    "longitude": -83.0696733,
+    "latitude": 42.5194,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Warren",
+    "postal_code": "48092",
+    "address": [
+      "Gasso Group",
+      "3836 E 13 MILE RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "56060701",
+    "name": "Amazon Locker - Concertina",
+    "longitude": -82.9368554,
+    "latitude": 42.5099761,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Roseville",
+    "postal_code": "48066-2563",
+    "address": [
+      "7-Eleven",
+      "17895 12 MILE RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store.."
+  },
+  {
+    "id": "45685631",
+    "name": "Amazon Locker - Sun",
+    "longitude": -82.9587557,
+    "latitude": 42.5086631,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Roseville",
+    "postal_code": "48066-2334",
+    "address": [
+      "7-Eleven",
+      "28991 Groesbeck Hwy",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "40503011",
+    "name": "Amazon Locker - Spoon",
+    "longitude": -82.9879734,
+    "latitude": 42.5080373,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Warren",
+    "postal_code": "48088-3674",
+    "address": [
+      "7-Eleven",
+      "13555 E 12 Mile Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "73112081",
+    "name": "Amazon Locker - Korinna",
+    "longitude": -83.006021,
+    "latitude": 42.4988094,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Warren",
+    "postal_code": "48093",
+    "address": [
+      "Prime Storage - Warren Hoover Rd",
+      "27900 Hoover Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "70533751",
+    "name": "Amazon Locker - Nagoya",
+    "longitude": -83.0269156,
+    "latitude": 42.4939349,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Warren",
+    "postal_code": "48093",
+    "address": [
+      "Circle K - #4706309",
+      "27248 VAN DYKE AVE",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "72590681",
+    "name": "Amazon Locker - Narrowboat",
+    "longitude": -83.2509262,
+    "latitude": 42.4766628,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Southfield",
+    "postal_code": "48075",
+    "address": [
+      "Lawrence Technological University - 21000 West 10 Mile Rd",
+      "21000 West 10 Mile Road",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the East Housing Lounge, across the entrance. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "10451301",
+    "name": "Amazon Locker - Kelby",
+    "longitude": -83.200874,
+    "latitude": 42.481434,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Oak Park",
+    "postal_code": "48237-3338",
+    "address": [
+      "7-Eleven",
+      "15350 Lincoln St",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "10128321",
+    "name": "Amazon Locker - Nursery",
+    "longitude": -83.2032,
+    "latitude": 42.51715,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Royal Oak",
+    "postal_code": "48073-6552",
+    "address": [
+      "7-Eleven",
+      "3380 Greenfield Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "52187081",
+    "name": "Amazon Locker - Nil",
+    "longitude": -83.1619083,
+    "latitude": 42.532161,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Clawson",
+    "postal_code": "48017-2801",
+    "address": [
+      "Staples",
+      "1129 W 14 Mile Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "9:00 AM - 6:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "10:00 AM - 6:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store, right upon entrance."
+  },
+  {
+    "id": "58357051",
+    "name": "Amazon Locker - Lead",
+    "longitude": -83.180273,
+    "latitude": 42.4590291,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Oak Park",
+    "postal_code": "48237-2813",
+    "address": [
+      "GLORY SUPER MARKET",
+      "22150 Coolidge Hwy",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 8:00 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "73044951",
+    "name": "Amazon Locker - Ephyna",
+    "longitude": -83.120179,
+    "latitude": 42.520074,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Madison heights",
+    "postal_code": "48071",
+    "address": [
+      "Kakoz3llc - 31015 stepheson hwy",
+      "31015 stepheson hwy",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "5:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "5:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "5:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "5:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "5:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "6:00 AM - 11:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "7:00 AM - 11:00 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "46817671",
+    "name": "Amazon Locker - Loggia",
+    "longitude": -83.106209,
+    "latitude": 42.527045,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Madison Heights",
+    "postal_code": "48071-4655",
+    "address": [
+      "7-Eleven",
+      "31752 JOHN R",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "70709991",
+    "name": "Amazon Locker - Cassava",
+    "longitude": -83.0635086,
+    "latitude": 42.4761686,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "WARREN",
+    "postal_code": "48091",
+    "address": [
+      "Family Dollar - 24542",
+      "4238 E 10 MILE RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 9:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "70596941",
+    "name": "Amazon Locker - Meme",
+    "longitude": -83.0194419,
+    "latitude": 42.477973,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "CENTERLINE",
+    "postal_code": "48015",
+    "address": [
+      "Family Dollar - 28398",
+      "8535 E 10 MILE RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "75563991",
+    "name": "Amazon Locker - Jeane",
+    "longitude": -83.067192,
+    "latitude": 42.506643,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Warren",
+    "postal_code": "48092",
+    "address": [
+      "Gasso Group 29100 Ryan Rd",
+      "29100 RYAN RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside of the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "49940541",
+    "name": "Amazon Locker - Ludmila",
+    "longitude": -83.008603,
+    "latitude": 42.52181,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Warren",
+    "postal_code": "48093-2588",
+    "address": [
+      "7-Eleven",
+      "11575 E 13 MILE RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker in front of the building, to the right of the entrance.."
+  },
+  {
+    "id": "52187911",
+    "name": "Amazon Locker - Foraker",
+    "longitude": -83.067306,
+    "latitude": 42.550635,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Sterling Heights",
+    "postal_code": "48310-5500",
+    "address": [
+      "7-Eleven",
+      "4191 15 MILE RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store along the left wall from entrance, toward the rear and to the right of freezer."
+  },
+  {
+    "id": "70732551",
+    "name": "Amazon Locker - Traction",
+    "longitude": -82.9569799,
+    "latitude": 42.4800956,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "EASTPOINTE",
+    "postal_code": "48021",
+    "address": [
+      "Family Dollar",
+      "16025 E 10 MILE RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "8:00 AM - 10:00 PM"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Locker hours are subject to the location's Holiday hours."
+  },
+  {
+    "id": "48467401",
+    "name": "Amazon Locker - Router",
+    "longitude": -82.907131,
+    "latitude": 42.4950717,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Saint Clair Shores",
+    "postal_code": "48081-1844",
+    "address": [
+      "7-Eleven",
+      "27630 LITTLE MACK AVE",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "5:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "5:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "5:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "5:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "5:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "5:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "5:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "43235931",
+    "name": "Amazon Locker - Ear",
+    "longitude": -82.9636913,
+    "latitude": 42.5234014,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Roseville",
+    "postal_code": "48066-1461",
+    "address": [
+      "Stop N Go",
+      "15610 E 13 Mile Rd",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "10:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "10:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "10:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "10:00 AM - 9:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "10:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "10:00 AM - 10:00 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "10:00 AM - 9:00 PM"
+      }
+    ],
+    "directions": "You will find the Locker inside the store. Locker hours are subject to the locations Holiday hours.."
+  },
+  {
+    "id": "46819561",
+    "name": "Amazon Locker - Opportunity",
+    "longitude": -82.9109132,
+    "latitude": 42.5540491,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Clinton Township",
+    "postal_code": "48035-3423",
+    "address": [
+      "7-Eleven",
+      "20690 15 MILE RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker outside the store.."
+  },
+  {
+    "id": "61032361",
+    "name": "Amazon Locker - Darter",
+    "longitude": -82.8787608,
+    "latitude": 42.5463144,
+    "within_detroit_city": false,
+    "source_isRestricted": true,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Clinton Township",
+    "postal_code": "48035-4218",
+    "address": [
+      "Storage Asset Management",
+      "33985 Harper Ave",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the locker outside the building, right of the entrance."
+  },
+  {
+    "id": "73345151",
+    "name": "Amazon Locker - Louies",
+    "longitude": -83.199631,
+    "latitude": 42.453132,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Oak Park",
+    "postal_code": "48237",
+    "address": [
+      "Dash Mail & Shipping - 21700 Greenfield Rd. Ste 150",
+      "21700 Greenfield Rd. Ste 121",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "7:00 AM - 3:30 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "7:00 AM - 3:30 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "7:00 AM - 3:30 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "7:00 AM - 3:30 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "7:00 AM - 3:30 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "CLOSED"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "CLOSED"
+      }
+    ],
+    "directions": "You will find the locker inside the store. Lockers are subject to the location's holiday hours."
+  },
+  {
+    "id": "49154711",
+    "name": "Amazon Locker - Opportunist",
+    "longitude": -82.9511738,
+    "latitude": 42.5833458,
+    "within_detroit_city": false,
+    "source_isRestricted": false,
+    "verified_public_access": null,
+    "blockgroup_matches": [],
+    "city_label": "Clinton Township",
+    "postal_code": "48038-3431",
+    "address": [
+      "7-Eleven",
+      "38950 GARFIELD RD",
+      " "
+    ],
+    "hours": [
+      {
+        "operationalDayOfWeek": "MONDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "TUESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "WEDNESDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "THURSDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "FRIDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SATURDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      },
+      {
+        "operationalDayOfWeek": "SUNDAY",
+        "operationalHours": "12:00 AM - 11:59 PM"
+      }
+    ],
+    "directions": "You will find the Locker outside the store.."
+  }
+]

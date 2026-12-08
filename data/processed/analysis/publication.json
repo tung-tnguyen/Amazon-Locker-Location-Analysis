@@ -1,0 +1,15 @@
+{
+  "status": "published",
+  "analysis_run_id": "a6deb2e35f6d708983702c2060f8cc51bfc804c5d537e653b3bfdd1a8f174cfc",
+  "inputs": {
+    "dataset_id": "4ffb1eb081298c6c60520a76e7a52c7f9a54aeba99f4a8e9596ad4260b238a9a",
+    "locker_snapshot_id": "eaf54f83b69733be0358ece4305c50ee4616127aa177b8ec8429efcaaf49d9ad",
+    "city_geoid": "2622000"
+  },
+  "reference_check": "passed: household coverage, block outcomes, portfolio gain, and ordered sites match",
+  "published_blocks": 14357,
+  "published_sites": 5,
+  "baseline_covered_households": 26329.59284442683,
+  "additional_households": 12354.792060431126,
+  "combined_coverage_pct": 15.061197636289931
+}

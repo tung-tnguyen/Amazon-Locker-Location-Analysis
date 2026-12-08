@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "synthetic_test_command": ".venv/bin/python -m unittest tests/test_parcel_baseline.py",
+  "runtime_checks": [
+    "Household allocation conserved within each modeled block group",
+    "Covered + resolved beyond threshold + unresolved equals modeled denominator",
+    "Network distances respect straight-line lower bounds",
+    "Coverage does not fall as speed or connector allowance increases",
+    "Adding source lockers cannot reduce coverage"
+  ],
+  "not_verified": [
+    "Physical route safety",
+    "Public locker access",
+    "Actual occupied-home locations",
+    "Revenue or demand"
+  ]
+}

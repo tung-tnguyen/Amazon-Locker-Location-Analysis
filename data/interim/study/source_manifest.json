@@ -1,0 +1,37 @@
+[
+  {
+    "file": "raw/detroit_boundary.json",
+    "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/28/query?where=GEOID%3D%272622000%27&outFields=GEOID%2CNAME%2CAREALAND%2CAREAWATER&returnGeometry=true&outSR=4326&f=geojson",
+    "sha256": "50e2b5dbe6daec12c51657fe7d54d3961a1137c465cc3c0b8cde65b8ccf59282",
+    "bytes": 81519,
+    "local_mtime_utc": "2026-12-06T03:49:19.778872+00:00"
+  },
+  {
+    "file": "raw/wayne_blockgroups.json",
+    "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/10/query?where=STATE%3D%2726%27+AND+COUNTY%3D%27163%27&outFields=GEOID%2CNAME%2CAREALAND%2CAREAWATER&returnGeometry=true&outSR=4326&f=geojson",
+    "sha256": "d21843d12a29460ac9d2bb322939c6faec5c426c78b284a9ff56623fbfbeba40",
+    "bytes": 3471419,
+    "local_mtime_utc": "2026-12-06T03:50:51.361602+00:00"
+  },
+  {
+    "file": "raw/wayne_blocks2020.json",
+    "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/tigerWMS_Census2020/MapServer/10/query?where=STATE%3D%2726%27+AND+COUNTY%3D%27163%27&outFields=GEOID%2CHU100%2CPOP100%2CINTPTLON%2CINTPTLAT&returnGeometry=false&f=json",
+    "sha256": "1ab9d09abac6d7028bb11819d34234de7bb0e45588429c1bb905a249c8cddbc2",
+    "bytes": 3734524,
+    "local_mtime_utc": "2026-12-06T03:50:34.228255+00:00"
+  },
+  {
+    "file": "raw/city_acs.json",
+    "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01003%2CB11001%2CB25001%2CB25002%2CB25003%2CB25024%2CB08201&geo_ids=16000US2622000",
+    "sha256": "6c0a12209bdfc825be85dd740c1304813d4f14650aefdaeef8d744bdaeedad78",
+    "bytes": 6476,
+    "local_mtime_utc": "2026-12-06T03:50:30.289116+00:00"
+  },
+  {
+    "file": "raw/acs_wayne_blockgroups.json",
+    "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01003%2CB11001%2CB25001%2CB25002%2CB25003%2CB25024&geo_ids=150%7C05000US26163",
+    "sha256": "a882d6bca10eb4ba6df33f789083781b4b494403d9b34d117aa1f8dd8046ce80",
+    "bytes": 1938795,
+    "local_mtime_utc": "2026-12-06T03:53:26.176654+00:00"
+  }
+]

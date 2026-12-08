@@ -1,0 +1,755 @@
+{
+  "status": "Conditional investigation shortlist; no host availability or investment return established",
+  "config": {
+    "analysis_version": "host-shortlist-v1",
+    "site_count": 5,
+    "shops": [
+      "convenience",
+      "supermarket",
+      "variety_store",
+      "grocery"
+    ],
+    "amenities": [
+      "fuel"
+    ],
+    "scope": "Commercial host proxies inside Detroit's official city boundary; frozen public map records, not confirmed operating/available businesses",
+    "minimum_distance_from_listed_locker_m": 100,
+    "same_address_merge_distance_m": 60,
+    "same_name_merge_distance_m": 20,
+    "coincident_merge_distance_m": 1,
+    "network_connector_limit_m": 75,
+    "walking_minutes": 10,
+    "walking_speeds_m_min": [
+      60,
+      80,
+      100
+    ],
+    "access_scenarios": [
+      "all_collected",
+      "source_flag_false_only"
+    ],
+    "primary_speed_m_min": 80,
+    "primary_access": "all_collected",
+    "selection_method": "Greedy maximum incremental household coverage: select the site with the largest remaining gain at each of five steps. Equal installation count, not equal actual costs; no global optimum claim.",
+    "gain_definition": "Previously covered household weights are excluded; baseline-unresolved weights are excluded from the primary objective and shown separately. Household allocation and street model remain as in the accepted baseline.",
+    "deduplication": "Merge coincident records, identical normalized full street addresses within 60 m, or identical normalized names within 20 m. Keep all source IDs and merge reasons. Physical identity and separate tenants remain unverified.",
+    "uncertainty": "No host approval, space, operational status, physical access, contract eligibility, capacity, site costs, parcel volumes or revenue verified. Existing source flags and reported opening hours do not establish public availability; hours are not enforced."
+  },
+  "screening": {
+    "map_records": 3035,
+    "inside_city_records": 2233,
+    "category_and_identity_eligible_records": 980,
+    "after_deduplication": 634,
+    "removed_near_existing_locker": 28,
+    "removed_network_connector": 0,
+    "final_scored_sites": 606,
+    "primary_positive_gain_sites": 594
+  },
+  "primary": {
+    "access": "all_collected",
+    "speed_m_min": 80,
+    "baseline_households": 26329.59284442683,
+    "baseline_pct": 10.251040632758219,
+    "selected_ids": [
+      "way/397500874",
+      "node/11771154019",
+      "way/442375980",
+      "node/9135726086",
+      "node/8786627125"
+    ],
+    "incremental_households": 12354.792060431126,
+    "combined_coverage_pct": 15.061197636289931,
+    "percentage_point_gain": 4.81015700353171,
+    "greedy_steps": [
+      {
+        "index": 563,
+        "marginal_households": 3464.498929485368,
+        "cumulative_households": 3464.498929485368
+      },
+      {
+        "index": 54,
+        "marginal_households": 2564.7943344120877,
+        "cumulative_households": 6029.293263897456
+      },
+      {
+        "index": 573,
+        "marginal_households": 2410.726317069528,
+        "cumulative_households": 8440.019580966986
+      },
+      {
+        "index": 524,
+        "marginal_households": 2156.992077129699,
+        "cumulative_households": 10597.011658096682
+      },
+      {
+        "index": 425,
+        "marginal_households": 1757.7804023344431,
+        "cumulative_households": 12354.792060431126
+      }
+    ],
+    "naive_top_five_unique_households": 9186.891370110003,
+    "naive_sum_individual_gains": 13310.269318638095,
+    "all_candidates_with_positive_primary_gain": 594
+  },
+  "shortlist": [
+    {
+      "candidate_id": "way/397500874",
+      "longitude": -82.99488734716311,
+      "latitude": 42.35213595,
+      "name": "Sunoco",
+      "category": "fuel",
+      "address": "8009 East Jefferson Avenue",
+      "postal_code": "48214",
+      "reported_hours": null,
+      "tags": {
+        "name": "Sunoco",
+        "brand": "Sunoco",
+        "amenity": "fuel",
+        "addr:street": "East Jefferson Avenue",
+        "addr:postcode": "48214",
+        "addr:housenumber": "8009"
+      },
+      "source_ids": [
+        "way/397500874"
+      ],
+      "merge_reasons": [],
+      "host_approval": null,
+      "available_space": null,
+      "operating_status_verified": false,
+      "installation_cost": null,
+      "parcel_volume": null,
+      "revenue": null,
+      "physical_identity_verified": false,
+      "nearest_listed_locker_m": 2447.1208837327436,
+      "nearest_listed_locker_id": "49347491",
+      "connector_m": 17.78551063981202,
+      "order": 1,
+      "standalone_incremental_households": 3464.498929485368,
+      "marginal_incremental_households": 3464.498929485368,
+      "cumulative_incremental_households": 3464.498929485368,
+      "contributing_block_points": 24,
+      "largest_single_block_households": 1079.0,
+      "largest_single_block_share_pct": 31.144474914306855,
+      "contributing_block_groups": {
+        "261635153001": 512.6228513650152,
+        "261635153002": 622.2137404580152,
+        "261635154002": 306.6623376623377,
+        "261635157002": 944.0,
+        "261635157003": 1079.0
+      },
+      "listing_review": {
+        "address_for_review": "8005 / 8009 East Jefferson Avenue",
+        "sources": [
+          "https://www.sunoco.com/locations/city/detroit-mi",
+          "https://detroitmi.gov/sites/detroitmi.localhost/files/2024-02/FEB.%2012%2C%202024.pdf"
+        ],
+        "finding": "Sunoco's directory lists 8005 E Jefferson. The frozen map says 8009. A February 2024 city board record identifies 8005 aka 8009; preserve the discrepancy for parcel/entrance review.",
+        "confidence_scope": "Brand/address corroborated; exact locker pad and current host participation unknown"
+      },
+      "high_household_moe_contribution_pct": 0.0,
+      "top_three_block_share_pct": 71.74693386597247
+    },
+    {
+      "candidate_id": "node/11771154019",
+      "longitude": -83.0656456,
+      "latitude": 42.3490821,
+      "name": "Seasons Market",
+      "category": "convenience",
+      "address": "4125 2nd Avenue",
+      "postal_code": "48201",
+      "reported_hours": "Su-Mo 08:00-20:00; We-Sa 08:00-20:00",
+      "tags": {
+        "name": "Seasons Market",
+        "shop": "convenience",
+        "addr:street": "2nd Avenue",
+        "addr:postcode": "48201",
+        "opening_hours": "Su-Mo 08:00-20:00; We-Sa 08:00-20:00",
+        "addr:housenumber": "4125"
+      },
+      "source_ids": [
+        "node/11771154019"
+      ],
+      "merge_reasons": [],
+      "host_approval": null,
+      "available_space": null,
+      "operating_status_verified": false,
+      "installation_cost": null,
+      "parcel_volume": null,
+      "revenue": null,
+      "physical_identity_verified": false,
+      "nearest_listed_locker_m": 2576.392583470341,
+      "nearest_listed_locker_id": "81038371",
+      "connector_m": 4.161130857817734,
+      "order": 2,
+      "standalone_incremental_households": 2564.7943344120877,
+      "marginal_incremental_households": 2564.7943344120877,
+      "cumulative_incremental_households": 6029.293263897456,
+      "contributing_block_points": 37,
+      "largest_single_block_households": 216.82692307692307,
+      "largest_single_block_share_pct": 8.453969200092802,
+      "contributing_block_groups": {
+        "261635175002": 138.17344398340248,
+        "261635202001": 328.7098765432099,
+        "261635203001": 261.2034782608696,
+        "261635203002": 421.0,
+        "261635203003": 380.47791798107255,
+        "261635204001": 492.0,
+        "261635204002": 322.0,
+        "261635204003": 165.0,
+        "261635225001": 55.18640776699029,
+        "261635225002": 1.0432098765432098
+      },
+      "listing_review": {
+        "address_for_review": "4125 Second Avenue",
+        "sources": [
+          "https://www.seasonsmarketdetroit.com/"
+        ],
+        "finding": "The business's website corroborates the address and lists daily 8 am to 8 pm. The map hours omit Tuesday. Neither schedule has been enforced in the coverage model.",
+        "confidence_scope": "Business listing corroborated; host space and participation unknown"
+      },
+      "high_household_moe_contribution_pct": 0.040674211672505844,
+      "top_three_block_share_pct": 23.18271920864193
+    },
+    {
+      "candidate_id": "way/442375980",
+      "longitude": -83.12726664932907,
+      "latitude": 42.3116786,
+      "name": "La Mexicana Supermercado",
+      "category": "convenience",
+      "address": "",
+      "postal_code": null,
+      "reported_hours": null,
+      "tags": {
+        "name": "La Mexicana Supermercado",
+        "shop": "convenience"
+      },
+      "source_ids": [
+        "way/442375980"
+      ],
+      "merge_reasons": [],
+      "host_approval": null,
+      "available_space": null,
+      "operating_status_verified": false,
+      "installation_cost": null,
+      "parcel_volume": null,
+      "revenue": null,
+      "physical_identity_verified": false,
+      "nearest_listed_locker_m": 1930.9469235171366,
+      "nearest_listed_locker_id": "53968221",
+      "connector_m": 16.596625606719925,
+      "order": 3,
+      "standalone_incremental_households": 2410.7263170695282,
+      "marginal_incremental_households": 2410.726317069528,
+      "cumulative_incremental_households": 8440.019580966986,
+      "contributing_block_points": 54,
+      "largest_single_block_households": 265.16582914572865,
+      "largest_single_block_share_pct": 10.999416535513804,
+      "contributing_block_groups": {
+        "261635240011": 205.07042253521126,
+        "261635240012": 345.2493887530562,
+        "261635240013": 58.618473895582326,
+        "261635241011": 544.0,
+        "261635241012": 591.9175704989153,
+        "261635242001": 127.77330895795248,
+        "261635242003": 538.0971524288107
+      },
+      "listing_review": {
+        "address_for_review": "7934 West Vernor Highway",
+        "sources": [
+          "https://swdetroitbid.com/business-directory-2/wpbdp_category/grocery-store-es/"
+        ],
+        "finding": "A district business directory lists La Mexicana Supermercado at 7934 W Vernor, supplying an address absent from the map record. Listing update date is unclear; current operation is not independently established.",
+        "confidence_scope": "Directory address corroboration; current business and entrance require review"
+      },
+      "high_household_moe_contribution_pct": 22.320955664636372,
+      "top_three_block_share_pct": 20.70197901019712
+    },
+    {
+      "candidate_id": "node/9135726086",
+      "longitude": -83.0739913,
+      "latitude": 42.3442597,
+      "name": "Trumbull & Selden Market",
+      "category": "convenience",
+      "address": "3714 Trumbull Street",
+      "postal_code": "48208",
+      "reported_hours": null,
+      "tags": {
+        "name": "Trumbull & Selden Market",
+        "shop": "convenience",
+        "addr:street": "Trumbull Street",
+        "addr:postcode": "48208",
+        "addr:housenumber": "3714"
+      },
+      "source_ids": [
+        "node/9135726086"
+      ],
+      "merge_reasons": [],
+      "host_approval": null,
+      "available_space": null,
+      "operating_status_verified": false,
+      "installation_cost": null,
+      "parcel_volume": null,
+      "revenue": null,
+      "physical_identity_verified": false,
+      "nearest_listed_locker_m": 2736.7921538090914,
+      "nearest_listed_locker_id": "81038371",
+      "connector_m": 6.715517948213868,
+      "order": 4,
+      "standalone_incremental_households": 2156.992077129699,
+      "marginal_incremental_households": 2156.992077129699,
+      "cumulative_incremental_households": 10597.011658096682,
+      "contributing_block_points": 67,
+      "largest_single_block_households": 339.9622641509434,
+      "largest_single_block_share_pct": 15.760941718586647,
+      "contributing_block_groups": {
+        "261635215001": 85.65055762081784,
+        "261635218001": 1071.0000000000002,
+        "261635219001": 508.00000000000006,
+        "261635219004": 112.62337662337663,
+        "261635219005": 53.49896480331263,
+        "261635220001": 326.2191780821917
+      },
+      "listing_review": {
+        "address_for_review": "3714 Trumbull Street",
+        "sources": [
+          "https://pub-detroitmi.escribemeetings.com/filestream.ashx?DocumentId=77341",
+          "https://www.loc8nearme.com/michigan/detroit/trumbull-and-selden-market/2436064/"
+        ],
+        "finding": "An older historic inventory reproduced in city records and a third-party listing corroborate the name/address. The historic record does not establish present operation; direct owner confirmation is absent.",
+        "confidence_scope": "Address corroboration only; present operation and eligibility unverified"
+      },
+      "high_household_moe_contribution_pct": 0.0,
+      "top_three_block_share_pct": 36.586552370500144
+    },
+    {
+      "candidate_id": "node/8786627125",
+      "longitude": -83.1992094,
+      "latitude": 42.4017253,
+      "name": "Mobil",
+      "category": "fuel",
+      "address": "15510 Fenkell Street",
+      "postal_code": "48227",
+      "reported_hours": "05:00-24:00",
+      "tags": {
+        "name": "Mobil",
+        "brand": "Mobil",
+        "amenity": "fuel",
+        "addr:street": "Fenkell Street",
+        "addr:postcode": "48227",
+        "opening_hours": "05:00-24:00",
+        "addr:housenumber": "15510"
+      },
+      "source_ids": [
+        "node/8786627125",
+        "node/8786627126"
+      ],
+      "merge_reasons": [
+        "same_address_nearby"
+      ],
+      "host_approval": null,
+      "available_space": null,
+      "operating_status_verified": false,
+      "installation_cost": null,
+      "parcel_volume": null,
+      "revenue": null,
+      "physical_identity_verified": false,
+      "nearest_listed_locker_m": 1657.372126909291,
+      "nearest_listed_locker_id": "70506841",
+      "connector_m": 7.869913100984596,
+      "order": 5,
+      "standalone_incremental_households": 1757.780402334443,
+      "marginal_incremental_households": 1757.7804023344431,
+      "cumulative_incremental_households": 12354.792060431126,
+      "contributing_block_points": 46,
+      "largest_single_block_households": 148.45949926362297,
+      "largest_single_block_share_pct": 8.445850179377322,
+      "contributing_block_groups": {
+        "261635375001": 63.16161616161616,
+        "261635375003": 370.0040160642571,
+        "261635377002": 1.0501567398119123,
+        "261635377003": 358.01181683899557,
+        "261635422001": 370.4102564102564,
+        "261635423001": 71.69482288828337,
+        "261635423002": 523.4477172312223
+      },
+      "listing_review": {
+        "address_for_review": "15510 Fenkell Street",
+        "sources": [
+          "https://www.exxonmobilfuels.com/en/find-gas-station/fenkell-gas-mart-detroit-mi-200312090"
+        ],
+        "finding": "The brand's station page lists Mobil / Fenkell Gas Mart at the same address, with daily 5 am to midnight hours, consistent with the map schedule.",
+        "confidence_scope": "Brand/address listing corroborated; host space and participation unknown"
+      },
+      "high_household_moe_contribution_pct": 0.0,
+      "top_three_block_share_pct": 20.675910164105932
+    }
+  ],
+  "scenario_results": [
+    {
+      "access": "all_collected",
+      "speed_m_min": 60,
+      "baseline_households": 12073.869233443911,
+      "baseline_pct": 4.70078382290067,
+      "selected_ids": [
+        "way/397500874",
+        "node/11771154019",
+        "way/442530511",
+        "node/5964393831",
+        "node/9135726086"
+      ],
+      "incremental_households": 8724.744970793452,
+      "combined_coverage_pct": 8.097635256742262,
+      "percentage_point_gain": 3.3968514338415923,
+      "greedy_steps": [
+        {
+          "index": 563,
+          "marginal_households": 2793.6570107339485,
+          "cumulative_households": 2793.6570107339485
+        },
+        {
+          "index": 54,
+          "marginal_households": 1704.5418450399443,
+          "cumulative_households": 4498.198855773893
+        },
+        {
+          "index": 576,
+          "marginal_households": 1525.4359022555063,
+          "cumulative_households": 6023.634758029399
+        },
+        {
+          "index": 111,
+          "marginal_households": 1405.2733589365084,
+          "cumulative_households": 7428.9081169659075
+        },
+        {
+          "index": 524,
+          "marginal_households": 1295.8368538275472,
+          "cumulative_households": 8724.744970793452
+        }
+      ],
+      "naive_top_five_unique_households": 6872.503095046395,
+      "naive_sum_individual_gains": 9061.735216855337,
+      "all_candidates_with_positive_primary_gain": 592
+    },
+    {
+      "access": "all_collected",
+      "speed_m_min": 80,
+      "baseline_households": 26329.59284442683,
+      "baseline_pct": 10.251040632758219,
+      "selected_ids": [
+        "way/397500874",
+        "node/11771154019",
+        "way/442375980",
+        "node/9135726086",
+        "node/8786627125"
+      ],
+      "incremental_households": 12354.792060431126,
+      "combined_coverage_pct": 15.061197636289931,
+      "percentage_point_gain": 4.81015700353171,
+      "greedy_steps": [
+        {
+          "index": 563,
+          "marginal_households": 3464.498929485368,
+          "cumulative_households": 3464.498929485368
+        },
+        {
+          "index": 54,
+          "marginal_households": 2564.7943344120877,
+          "cumulative_households": 6029.293263897456
+        },
+        {
+          "index": 573,
+          "marginal_households": 2410.726317069528,
+          "cumulative_households": 8440.019580966986
+        },
+        {
+          "index": 524,
+          "marginal_households": 2156.992077129699,
+          "cumulative_households": 10597.011658096682
+        },
+        {
+          "index": 425,
+          "marginal_households": 1757.7804023344431,
+          "cumulative_households": 12354.792060431126
+        }
+      ],
+      "naive_top_five_unique_households": 9186.891370110003,
+      "naive_sum_individual_gains": 13310.269318638095,
+      "all_candidates_with_positive_primary_gain": 594
+    },
+    {
+      "access": "all_collected",
+      "speed_m_min": 100,
+      "baseline_households": 41962.32524384286,
+      "baseline_pct": 16.33741560917074,
+      "selected_ids": [
+        "node/11432353479",
+        "way/69217012",
+        "way/442364920",
+        "node/8786627125",
+        "node/5961507159"
+      ],
+      "incremental_households": 16340.945288320592,
+      "combined_coverage_pct": 22.699522882079464,
+      "percentage_point_gain": 6.362107272908721,
+      "greedy_steps": [
+        {
+          "index": 49,
+          "marginal_households": 4535.13746115719,
+          "cumulative_households": 4535.13746115719
+        },
+        {
+          "index": 595,
+          "marginal_households": 3632.3238090751424,
+          "cumulative_households": 8167.461270232333
+        },
+        {
+          "index": 572,
+          "marginal_households": 2969.0390500693593,
+          "cumulative_households": 11136.500320301693
+        },
+        {
+          "index": 425,
+          "marginal_households": 2665.4925095152153,
+          "cumulative_households": 13801.992829816907
+        },
+        {
+          "index": 110,
+          "marginal_households": 2538.952458503686,
+          "cumulative_households": 16340.945288320592
+        }
+      ],
+      "naive_top_five_unique_households": 10110.560907110894,
+      "naive_sum_individual_gains": 19433.479051027785,
+      "all_candidates_with_positive_primary_gain": 593
+    },
+    {
+      "access": "source_flag_false_only",
+      "speed_m_min": 60,
+      "baseline_households": 3027.240835884472,
+      "baseline_pct": 1.1786117999301036,
+      "selected_ids": [
+        "way/397500874",
+        "node/5964393831",
+        "node/11771154019",
+        "way/442530511",
+        "node/9135726086"
+      ],
+      "incremental_households": 10111.692799448361,
+      "combined_coverage_pct": 5.1154510197988055,
+      "percentage_point_gain": 3.9368392198687014,
+      "greedy_steps": [
+        {
+          "index": 563,
+          "marginal_households": 2793.6570107339485,
+          "cumulative_households": 2793.6570107339485
+        },
+        {
+          "index": 111,
+          "marginal_households": 2792.221187591415,
+          "cumulative_households": 5585.878198325364
+        },
+        {
+          "index": 54,
+          "marginal_households": 1704.5418450399443,
+          "cumulative_households": 7290.420043365309
+        },
+        {
+          "index": 576,
+          "marginal_households": 1525.4359022555063,
+          "cumulative_households": 8815.855945620813
+        },
+        {
+          "index": 524,
+          "marginal_households": 1295.8368538275472,
+          "cumulative_households": 10111.692799448361
+        }
+      ],
+      "naive_top_five_unique_households": 9557.492680906209,
+      "naive_sum_individual_gains": 10432.209735034174,
+      "all_candidates_with_positive_primary_gain": 593
+    },
+    {
+      "access": "source_flag_false_only",
+      "speed_m_min": 80,
+      "baseline_households": 6012.423680906324,
+      "baseline_pct": 2.3408489382460926,
+      "selected_ids": [
+        "way/397500874",
+        "node/5964393831",
+        "node/11771154019",
+        "way/442375980",
+        "node/9135726086"
+      ],
+      "incremental_households": 13700.83432090675,
+      "combined_coverage_pct": 7.675067745052746,
+      "percentage_point_gain": 5.3342188068066525,
+      "greedy_steps": [
+        {
+          "index": 563,
+          "marginal_households": 3464.498929485368,
+          "cumulative_households": 3464.498929485368
+        },
+        {
+          "index": 111,
+          "marginal_households": 3103.8226628100674,
+          "cumulative_households": 6568.321592295436
+        },
+        {
+          "index": 54,
+          "marginal_households": 2564.7943344120877,
+          "cumulative_households": 9133.115926707525
+        },
+        {
+          "index": 573,
+          "marginal_households": 2410.726317069528,
+          "cumulative_households": 11543.842243777051
+        },
+        {
+          "index": 524,
+          "marginal_households": 2156.992077129699,
+          "cumulative_households": 13700.83432090675
+        }
+      ],
+      "naive_top_five_unique_households": 12288.926845080765,
+      "naive_sum_individual_gains": 14086.120283776827,
+      "all_candidates_with_positive_primary_gain": 595
+    },
+    {
+      "access": "source_flag_false_only",
+      "speed_m_min": 100,
+      "baseline_households": 11293.382892406113,
+      "baseline_pct": 4.396912918304255,
+      "selected_ids": [
+        "node/11432353479",
+        "way/69217012",
+        "node/5964393831",
+        "way/442364920",
+        "node/9758632886"
+      ],
+      "incremental_households": 17321.469791654446,
+      "combined_coverage_pct": 11.140773019085437,
+      "percentage_point_gain": 6.743860100781181,
+      "greedy_steps": [
+        {
+          "index": 49,
+          "marginal_households": 4535.13746115719,
+          "cumulative_households": 4535.13746115719
+        },
+        {
+          "index": 595,
+          "marginal_households": 3632.3238090751424,
+          "cumulative_households": 8167.461270232333
+        },
+        {
+          "index": 111,
+          "marginal_households": 3495.4270728064184,
+          "cumulative_households": 11662.88834303875
+        },
+        {
+          "index": 572,
+          "marginal_households": 2969.0390500693593,
+          "cumulative_households": 14631.92739310811
+        },
+        {
+          "index": 541,
+          "marginal_households": 2689.5423985463353,
+          "cumulative_households": 17321.469791654446
+        }
+      ],
+      "naive_top_five_unique_households": 13362.474738642497,
+      "naive_sum_individual_gains": 19499.089677147524,
+      "all_candidates_with_positive_primary_gain": 595
+    }
+  ],
+  "fixed_portfolio_sensitivity": [
+    {
+      "access": "all_collected",
+      "speed_m_min": 60,
+      "fixed_primary_five_gain_households": 7987.572688099452,
+      "fixed_primary_five_combined_coverage_pct": 7.810628045203141,
+      "reselected_gain_households": 8724.744970793452,
+      "fixed_gain_pct_of_reselected_greedy": 91.55078704120609,
+      "shared_sites_with_primary": 3,
+      "baseline_unresolved_households_potentially_reached_excluded_from_gain": 0.0
+    },
+    {
+      "access": "all_collected",
+      "speed_m_min": 80,
+      "fixed_primary_five_gain_households": 12354.792060431126,
+      "fixed_primary_five_combined_coverage_pct": 15.061197636289931,
+      "reselected_gain_households": 12354.792060431126,
+      "fixed_gain_pct_of_reselected_greedy": 100.0,
+      "shared_sites_with_primary": 5,
+      "baseline_unresolved_households_potentially_reached_excluded_from_gain": 0.0
+    },
+    {
+      "access": "all_collected",
+      "speed_m_min": 100,
+      "fixed_primary_five_gain_households": 15981.102184176852,
+      "fixed_primary_five_combined_coverage_pct": 22.55942324955605,
+      "reselected_gain_households": 16340.945288320592,
+      "fixed_gain_pct_of_reselected_greedy": 97.79790521420489,
+      "shared_sites_with_primary": 1,
+      "baseline_unresolved_households_potentially_reached_excluded_from_gain": 0.0
+    },
+    {
+      "access": "source_flag_false_only",
+      "speed_m_min": 60,
+      "fixed_primary_five_gain_households": 7987.572688099452,
+      "fixed_primary_five_combined_coverage_pct": 4.288456022232575,
+      "reselected_gain_households": 10111.692799448361,
+      "fixed_gain_pct_of_reselected_greedy": 78.99342717902991,
+      "shared_sites_with_primary": 3,
+      "baseline_unresolved_households_potentially_reached_excluded_from_gain": 0.0
+    },
+    {
+      "access": "source_flag_false_only",
+      "speed_m_min": 80,
+      "fixed_primary_five_gain_households": 12354.792060431126,
+      "fixed_primary_five_combined_coverage_pct": 7.151005941777804,
+      "reselected_gain_households": 13700.83432090675,
+      "fixed_gain_pct_of_reselected_greedy": 90.1754723183417,
+      "shared_sites_with_primary": 4,
+      "baseline_unresolved_households_potentially_reached_excluded_from_gain": 0.0
+    },
+    {
+      "access": "source_flag_false_only",
+      "speed_m_min": 100,
+      "fixed_primary_five_gain_households": 15981.102184176852,
+      "fixed_primary_five_combined_coverage_pct": 10.618920558689563,
+      "reselected_gain_households": 17321.469791654446,
+      "fixed_gain_pct_of_reselected_greedy": 92.26181367055013,
+      "shared_sites_with_primary": 0,
+      "baseline_unresolved_households_potentially_reached_excluded_from_gain": 0.0
+    }
+  ],
+  "public_listing_review_date": "2026-12-06",
+  "financial": {
+    "costs_or_site_revenues_obtained": false,
+    "equal_site_count_assumed": true,
+    "payback_or_profit_estimated": false
+  },
+  "limitations": [
+    "Greedy selection is a heuristic; no proof of the best possible five-site combination",
+    "Host map records may be stale; merged physical sites, entrances, parcel space, approvals and contracts need verification",
+    "Modeled household points and occupancy weights remain approximate; concentrated gains need closer validation",
+    "Public locker access, host availability, opening hours, capacity and competition from other operators are not verified",
+    "Baseline-unresolved households are excluded from the main gain objective; their potential reach is separate",
+    "Equal number of sites does not mean equal costs; no revenue, utilization or ROI is inferred"
+  ],
+  "checks": [
+    "Published baseline reproduced",
+    "Portfolio gain excludes baseline-covered and unresolved weights",
+    "Household coverage counted once across sites",
+    "Merged records keep every source ID",
+    "Selected source IDs are distinct"
+  ],
+  "inputs_sha256": {
+    "locker_location/analysis/portfolio.py": "3a97800658796d883914836b2264ea80d3e89a5f27c6113532d49b019b9c691c",
+    "configs/parcel_candidate_v1.json": "7b69ce7e963edcf5f936908f33d2daec3b44c028315c485af6507f90b4c06e38",
+    "configs/parcel_candidate_reviews_v1.json": "383d23666823bcfcadaa1ec1f397becce361c29fe508cba4f7ba46f5623fce52",
+    "data/processed/analysis/inputs/1640fa1fbe7cb66f8c529d4c0687244065440b730aa96bee4d15dacbb5f282e8/host_pois.geojsonl": "03b29791044a1ca0f194ec5d1263f957f1e5cae7a4821917bb8deabdde77784e",
+    "data/processed/analysis/baseline/baseline.json": "8719722e664ad7166f78f3fc4a4ec9a2f623628e22cbb86d9603e28091b9e12f"
+  }
+}

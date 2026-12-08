@@ -1,0 +1,156 @@
+{
+  "B01003": {
+    "columns": {
+      "B01003001": {
+        "indent": 0,
+        "name": "Total"
+      }
+    },
+    "denominator_column_id": null,
+    "title": "Total Population",
+    "universe": "Total population"
+  },
+  "B11001": {
+    "columns": {
+      "B11001001": {
+        "indent": 0,
+        "name": "Total:"
+      },
+      "B11001002": {
+        "indent": 1,
+        "name": "Family households:"
+      },
+      "B11001003": {
+        "indent": 2,
+        "name": "Married-couple family"
+      },
+      "B11001004": {
+        "indent": 2,
+        "name": "Other family:"
+      },
+      "B11001005": {
+        "indent": 3,
+        "name": "Male householder, no spouse present"
+      },
+      "B11001006": {
+        "indent": 3,
+        "name": "Female householder, no spouse present"
+      },
+      "B11001007": {
+        "indent": 1,
+        "name": "Nonfamily households:"
+      },
+      "B11001008": {
+        "indent": 2,
+        "name": "Householder living alone"
+      },
+      "B11001009": {
+        "indent": 2,
+        "name": "Householder not living alone"
+      }
+    },
+    "denominator_column_id": "B11001001",
+    "title": "Household Type (Including Living Alone)",
+    "universe": "Households"
+  },
+  "B25001": {
+    "columns": {
+      "B25001001": {
+        "indent": 0,
+        "name": "Total"
+      }
+    },
+    "denominator_column_id": null,
+    "title": "Housing Units",
+    "universe": "Housing units"
+  },
+  "B25002": {
+    "columns": {
+      "B25002001": {
+        "indent": 0,
+        "name": "Total:"
+      },
+      "B25002002": {
+        "indent": 1,
+        "name": "Occupied"
+      },
+      "B25002003": {
+        "indent": 1,
+        "name": "Vacant"
+      }
+    },
+    "denominator_column_id": "B25002001",
+    "title": "Occupancy Status",
+    "universe": "Housing units"
+  },
+  "B25003": {
+    "columns": {
+      "B25003001": {
+        "indent": 0,
+        "name": "Total:"
+      },
+      "B25003002": {
+        "indent": 1,
+        "name": "Owner occupied"
+      },
+      "B25003003": {
+        "indent": 1,
+        "name": "Renter occupied"
+      }
+    },
+    "denominator_column_id": "B25003001",
+    "title": "Tenure",
+    "universe": "Occupied housing units"
+  },
+  "B25024": {
+    "columns": {
+      "B25024001": {
+        "indent": 0,
+        "name": "Total:"
+      },
+      "B25024002": {
+        "indent": 1,
+        "name": "1, detached"
+      },
+      "B25024003": {
+        "indent": 1,
+        "name": "1, attached"
+      },
+      "B25024004": {
+        "indent": 1,
+        "name": "2"
+      },
+      "B25024005": {
+        "indent": 1,
+        "name": "3 or 4"
+      },
+      "B25024006": {
+        "indent": 1,
+        "name": "5 to 9"
+      },
+      "B25024007": {
+        "indent": 1,
+        "name": "10 to 19"
+      },
+      "B25024008": {
+        "indent": 1,
+        "name": "20 to 49"
+      },
+      "B25024009": {
+        "indent": 1,
+        "name": "50 or more"
+      },
+      "B25024010": {
+        "indent": 1,
+        "name": "Mobile home"
+      },
+      "B25024011": {
+        "indent": 1,
+        "name": "Boat, RV, van, etc."
+      }
+    },
+    "denominator_column_id": "B25024001",
+    "title": "Units in Structure",
+    "universe": "Housing units"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/tigerWMS_Census2020/MapServer/10/query?where=STATE%3D%2726%27+AND+COUNTY%3D%27163%27&outFields=GEOID%2CHU100%2CAREALAND%2CAREAWATER&returnGeometry=true&outSR=4326&f=geojson",
+  "bytes": 24465151,
+  "features": 32022
+}

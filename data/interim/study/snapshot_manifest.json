@@ -1,0 +1,318 @@
+{
+  "created_at_utc": "2026-12-06T04:06:39.335731+00:00",
+  "files": [
+    {
+      "path": "reports/parcel_dataset/barriers.geojsonl",
+      "bytes": 2922987,
+      "sha256": "8f67cf71b5a2060eec38f959afb2cf82ef71fbb6299b7e6a1c6aa0da30af42cd"
+    },
+    {
+      "path": "reports/parcel_dataset/blockgroup_demographics.json",
+      "bytes": 1449719,
+      "sha256": "cfb2f758bdd8897b14e1ddacb47cab36ce1e2940be896425888862ef4e369501"
+    },
+    {
+      "path": "reports/parcel_dataset/city_demographics.json",
+      "bytes": 11159,
+      "sha256": "c41e1125f0de14376ad1dda98f7a0f5b244791e63ca907b13796b7271fa68d0b"
+    },
+    {
+      "path": "reports/parcel_dataset/dataset_overview.json",
+      "bytes": 8198,
+      "sha256": "b4af237dbba3d946a70515b9d8f53e26c213a868a42a43608b43a7ca140b7357"
+    },
+    {
+      "path": "reports/parcel_dataset/demographic_table_dictionary.json",
+      "bytes": 3228,
+      "sha256": "15622b2058bf0bf889f6efca18a35db9f9a1bbfb9c446d3fc036952f826c4804"
+    },
+    {
+      "path": "reports/parcel_dataset/detroit_blockgroups.geojson",
+      "bytes": 2737027,
+      "sha256": "81d40416fe67afefa76f133797ce6457035320a2dea435b7228450ab25fb3e3b"
+    },
+    {
+      "path": "reports/parcel_dataset/detroit_blocks2020.json",
+      "bytes": 2213847,
+      "sha256": "3b252850a037d74ffedafad9f8e0aa43f45be464cbdaf1e441254b3e95e7d069"
+    },
+    {
+      "path": "reports/parcel_dataset/detroit_boundary.geojson",
+      "bytes": 189914,
+      "sha256": "6138e325a89526ff08e79f7c0ddc261ec68e0a60605e6ecef3f7bd8dd24a8725"
+    },
+    {
+      "path": "reports/parcel_dataset/host_pois.geojsonl",
+      "bytes": 1140789,
+      "sha256": "d73594115074f16fc3f872dbce31b5e278bc07304ce72bc898c92b38a069c651"
+    },
+    {
+      "path": "reports/parcel_dataset/inventory_city_audit.json",
+      "bytes": 468,
+      "sha256": "5ee309b25ae9b0aa5ea6f0f943b0528b874cfa6bea3d9fa545002f718fbf2d5d"
+    },
+    {
+      "path": "reports/parcel_dataset/lockers.json",
+      "bytes": 119751,
+      "sha256": "eaf410123dcae9f5490d424fc28932bba43f3b83cc1f750641a04ee397dd35f3"
+    },
+    {
+      "path": "reports/parcel_dataset/map_context_boundary.geojson",
+      "bytes": 63009,
+      "sha256": "11851b898680af523b770fa80753805e23ac881ccd746a4b5343204c32d8d764"
+    },
+    {
+      "path": "reports/parcel_dataset/map_extract_summary.json",
+      "bytes": 3871,
+      "sha256": "bb192f51e1a2c20b39064aaa8796b2a601514c1aced27f2b1b93f5c447cb1b0a"
+    },
+    {
+      "path": "reports/parcel_dataset/neighborhoods.json",
+      "bytes": 255579,
+      "sha256": "8b677673c00fab954be093924a67b9c1381d8f67d0eb8ede9424f11e1955f7bb"
+    },
+    {
+      "path": "reports/parcel_dataset/osm_lockers.geojsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/parcel_dataset/source_manifest.json",
+      "bytes": 2098,
+      "sha256": "f36328e38be6734af3f7e75b24f2fbf30e3e3d9602c013cc5d6601e424c671f8"
+    },
+    {
+      "path": "reports/parcel_dataset/streets.geojsonl",
+      "bytes": 59669474,
+      "sha256": "3900b736cba6363d193ee9b2f3070f60f87b09698257f9c20c3548f2be64ec71"
+    },
+    {
+      "path": "reports/parcel_dataset/validation.json",
+      "bytes": 814,
+      "sha256": "3d91fefd69334aa37cfe913cc7de5bea46e73c987872edfc1bcf80e629ca56e5"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_0_0.json",
+      "bytes": 42988,
+      "sha256": "147dba0a6d08c3f37d7a9b4bb5a0e6e57d70023d0be03fa2f40e83c89bec974b"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_0_1.json",
+      "bytes": 43349,
+      "sha256": "1388802361d78819d5edb2bd52a399245570e3dad61a73b8b1ea5fd577921128"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_0_2.json",
+      "bytes": 43122,
+      "sha256": "a9e2c7d5933a7de5873e5216a7bcfecbd7661a06ea2076eb5751768f55148426"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_0_3.json",
+      "bytes": 17551,
+      "sha256": "2a8077eba505f070b484cdcabcbc11d79f1054953f43efa6fd9f8712bf58ccd1"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_1_0.json",
+      "bytes": 43385,
+      "sha256": "6d9a41078474e871d9de60cb996e5ac782503827d8de21a8d76c74348420d294"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_1_1.json",
+      "bytes": 43266,
+      "sha256": "031af113a34b39d6cc1a7317d4968656347216c151fd936dfbe2a205594e20b4"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_1_2.json",
+      "bytes": 43261,
+      "sha256": "57f5ada027f75faf72a2424136453f522425bb97250e721618ed3d5f476a283e"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_1_3.json",
+      "bytes": 41191,
+      "sha256": "7b23b65b83730052b41d20da955f5b1e01180ddd5ba387c525d2369eebf97008"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_2_0.json",
+      "bytes": 43558,
+      "sha256": "f5795a66fd01b2256a3d1ff93ba84cf88b6fc8a6796fa58ea4abe6d4e7d19d75"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_2_1.json",
+      "bytes": 43308,
+      "sha256": "d00290035555a7042698f18c24c864d8563115757a99768c7e4257225ba5748c"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_2_2.json",
+      "bytes": 42672,
+      "sha256": "9b075b2b89d26251dff298db16d4311c7251f2960f50a06782270da145e9a768"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_2_3.json",
+      "bytes": 43233,
+      "sha256": "b5def090770d179307b21badc8ec69d2287fd8e7dd24e83710509e391dd79efa"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_3_0.json",
+      "bytes": 43789,
+      "sha256": "d4ef4fd803ce3e96bea470e2d506e3b80555c4dadf420c919f89066fdceace3c"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_3_1.json",
+      "bytes": 43439,
+      "sha256": "ac6c56301428c44345e70600b43ef8e97de270b7ddb8c87ec9ac2ade1d3e88f0"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_3_2.json",
+      "bytes": 42685,
+      "sha256": "fab5e11737919d616b1d7f43746db0247165569b8cc2c3ecf1333e752125c2f6"
+    },
+    {
+      "path": "reports/parcel_feasibility/grid_3_3.json",
+      "bytes": 43143,
+      "sha256": "cf8776d74503ba49d76ed4034a7ffc34ea8cf32bb4bf8ae5a5b25415a911b891"
+    },
+    {
+      "path": "reports/parcel_feasibility/offset_0_0.json",
+      "bytes": 42867,
+      "sha256": "c7937c0886e8546954d1c394ae9eb0663f870b7a2c3a10e4b2055bd54dd391ed"
+    },
+    {
+      "path": "reports/parcel_feasibility/offset_0_1.json",
+      "bytes": 43402,
+      "sha256": "d7f606c8e402a6d5255da2f6284fa3e5539ac7c52db7e8d8c8333c0a1f94fb91"
+    },
+    {
+      "path": "reports/parcel_feasibility/offset_0_2.json",
+      "bytes": 39156,
+      "sha256": "a28a425311ccba033aae3f235649bca89392bdf1b34e1c89f5c1869499a59314"
+    },
+    {
+      "path": "reports/parcel_feasibility/offset_1_0.json",
+      "bytes": 43176,
+      "sha256": "f19e4818057e4f1d793148ba5593e9577e2675c505cb72db010a8ef37fbe6cdf"
+    },
+    {
+      "path": "reports/parcel_feasibility/offset_1_1.json",
+      "bytes": 43216,
+      "sha256": "1284840f08c58ab20eb67b71f0c73778de19f092cde2bc80c687cd26894e8276"
+    },
+    {
+      "path": "reports/parcel_feasibility/offset_1_2.json",
+      "bytes": 43138,
+      "sha256": "3cb79427ef6cca6a9e8a122283dc496eae51dd0eadd0e676e1a429eb159c20e2"
+    },
+    {
+      "path": "reports/parcel_feasibility/offset_2_0.json",
+      "bytes": 43194,
+      "sha256": "575bec44a500dea79f1c83ac72b15c2347fb05097824fecab31eef66ec6443a2"
+    },
+    {
+      "path": "reports/parcel_feasibility/offset_2_1.json",
+      "bytes": 43070,
+      "sha256": "dd66448c5f27d7c74758857ca75b6873a2eadf2d2e8374bd514bbb11dd9a9ecf"
+    },
+    {
+      "path": "reports/parcel_feasibility/offset_2_2.json",
+      "bytes": 42854,
+      "sha256": "99d1d1f612982ea201b274bbb91aa3d196f7218c615e14b9a9f917843823d93a"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_0_0.json",
+      "bytes": 43129,
+      "sha256": "fe6cd0ea44ac2fcfd9b81d651ce6570710a11165c4ee964e95d219d73c9262b6"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_0_1.json",
+      "bytes": 43154,
+      "sha256": "7674855945173e65c21564b8d0b2f9e1235771a9739009c81fff569f2f2ba090"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_0_2.json",
+      "bytes": 43663,
+      "sha256": "b3f0b370ae8d84af9b8a2b96ceac6f53e09e233e99db28ae5d342c2a51cff796"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_0_3.json",
+      "bytes": 17551,
+      "sha256": "64f752b7be561006cd9d5cf705fe02111ddb5f0b08125ea3b9e3a23e528a6226"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_1_0.json",
+      "bytes": 43579,
+      "sha256": "4bc68aac0f8ecd48497279059629c2c65c0a1fd3b22ba1b76b676808c27cc37e"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_1_1.json",
+      "bytes": 43240,
+      "sha256": "aca4386cb732e44fdd82ec97fd8a5d1cfad5d92ff5345bc4c5e064702e1f114c"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_1_2.json",
+      "bytes": 43189,
+      "sha256": "1d1f2b750e5becb87d11873482e6c0dfcaebcc2ca7885704c1bce90b015b920c"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_1_3.json",
+      "bytes": 38992,
+      "sha256": "aa9a551447e2eeb483a553d7723dbbb4cebcff6a52db2f7c9f8828d2ca81e1fa"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_2_0.json",
+      "bytes": 43447,
+      "sha256": "8220e066a448e2e0c2dc6fdeec7818cb325fe96c8f86e78fd40dffad57ec6ce8"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_2_1.json",
+      "bytes": 43197,
+      "sha256": "8f94b4ca8454ff0da935e39fe75f912b1d9747ab4e90278d0a97282e5bfb5d23"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_2_2.json",
+      "bytes": 42604,
+      "sha256": "3b8c7b032095923749578a8fd47ea61f79764a8f84f88d71403ebfb3f1ac0122"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_2_3.json",
+      "bytes": 43268,
+      "sha256": "2e418cf53afa2d8bfd38c777f436d039320c5c1d8a541894ccc23e9fb6f0264f"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_3_0.json",
+      "bytes": 43546,
+      "sha256": "176a44f491f24da1a75d69eed2d0dc580fd9baf32367975d59100b4af8f30112"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_3_1.json",
+      "bytes": 43246,
+      "sha256": "f3a4018e2b6f5f1a6a36ec37de38f4023e69409045afb1866262e1877d32737b"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_3_2.json",
+      "bytes": 42721,
+      "sha256": "5fa3228128e1e9c78b4b1c0eb6234438e10d082d546b449dc6b1b45e7da6cad5"
+    },
+    {
+      "path": "reports/parcel_feasibility/verify_3_3.json",
+      "bytes": 43128,
+      "sha256": "631b8bf1bbeb0c0c5670721539b10a2a9722235df13037b441b38520c6626913"
+    }
+  ],
+  "raw_map": {
+    "url": "https://data.bbbike.org/osm/pbf/region/north-america/us/michigan.osm.pbf",
+    "bytes": 351319873,
+    "sha256": "f9b5964531789313f6b2c4141f404e998d279d61b9bdc4674194cb2fee524af4",
+    "last_modified": "Sun, 06 Dec 2026 02:50:04 GMT",
+    "etag": "\"1162519199\"",
+    "seconds": 429.7,
+    "provider": "BBBike; OpenStreetMap data",
+    "provider_page": "https://data.bbbike.org/osm/region/north-america/us/michigan/"
+  },
+  "census_source_manifest": "source_manifest.json",
+  "financial_reference_manifest": "raw/financial/manifest.json",
+  "collection_status": "Public core inputs collected; no site-level financial or usage data",
+  "validation_file": "validation.json",
+  "updated_at_utc": "2026-12-06T18:27:44.150252+00:00",
+  "transformation_note": "Retained area, locked, and conditional-access tags from the same raw OSM snapshot for walking analysis",
+  "superseded_manifest": "reports/parcel_dataset/history/snapshot_before_access_tag_expansion.json",
+  "extractor_sha256": "5ad5f88c1a11655152a58c33eca3d49255106b57ed57c9b2e95d826e190a7c41"
+}
