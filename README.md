@@ -7,7 +7,7 @@ verification before investment.
 
 **[Project report](PROJECT_REPORT.md)**: findings, methodology, pipeline and schema.
 
-**[Tableau dashboard](reports/tableau/Locker_expansion_1.twbx)**: packaged workbook
+**[Tableau dashboard](https://public.tableau.com/app/profile/tung.nguyen2901/viz/Locker_expansion_1/Lockerexpansion?publish=yes)**: interactive dashboard
 with household coverage, proposed locations and site comparisons.
 
 ## Structure
